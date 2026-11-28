@@ -223,7 +223,7 @@ body.playing #mechip{display:none}
 @keyframes crashin{0%{transform:scale(.6) rotate(-4deg);opacity:0}60%{transform:scale(1.06) rotate(1deg);opacity:1}100%{transform:none}}
 .same{margin-top:6px;font-size:15px;opacity:.85}
 .streak{display:inline-block;margin:8px 0 2px;padding:6px 12px;border-radius:999px;background:#fff3cd;border:2px solid #14213d;font-size:16px}
-.rep{margin-left:6px;padding:4px 10px;font-size:13px}.rep.sm{padding:2px 8px;font-size:12px}.samesm{font-size:13px;opacity:.75;font-weight:400}
+.repst{display:block;font-size:13px;margin-top:3px;font-weight:400}.repst.no{color:var(--red)}.repst.ok{color:var(--grass)}.rep{margin-left:6px;padding:4px 10px;font-size:13px}.rep.sm{padding:2px 8px;font-size:12px}.samesm{font-size:13px;opacity:.75;font-weight:400}
 .admt{width:100%;font-size:13px}.admt th{text-align:left;font-size:11px;opacity:.7}
 /* night mode: floodlit pitch, dark cards */
 body.dark{color-scheme:dark;--txt:#eef1f8;--txt-soft:#aeb8cc;--paper:#19223a;--line:#2e3a58;--sea:#17324d;--sea-deep:#122a40;--land:#3b4a60;--land-edge:#55657c;
@@ -704,7 +704,7 @@ function lock(name,label,why){
   const top=mostCommon(c),last=idx===CATS.length-1;
   stage.innerHTML=`<div class="eyebrow">Question ${idx+1} of ${CATS.length}</div>
   <div class="verdict ${ok?"ok":"no"}">${ok?(isJoker(c,name)?"Correct · JOKER!":"Correct"):why==="time"?"Out of time":why==="skip"?"Skipped":"Wrong"}</div>${ok&&isJoker(c,name)?`<div class="joker">Cult pick! Joker answers always launch SIUUU, however many players give them.</div>`:""}
-  <div>${name===null?"":"<b>"+esc(label)+"</b>"+(ok?"":` is not on the list. <button type="button" class="ghost rep" id="rep">🚩 I think it's right</button>`)}</div>
+  <div>${name===null?"":"<b>"+esc(label)+"</b>"+(ok?"":` is not on the list. `+(noteFor(GAME_KEY||todayKey(),c.title,label)?noteHtml(noteFor(GAME_KEY||todayKey(),c.title,label)):`<button type="button" class="ghost rep" id="rep">🚩 I think it's right</button>`))}</div>
   <div class="row" style="justify-content:flex-start;gap:14px;margin-top:8px"><div class="plus">${crash?"0":"+"+km}<span style="font-size:22px"> km</span></div>${ok?`<span class="chip" style="background:${tr[3]}">${esc(tr[2])}</span>`:""}</div>${rkNote}${ok?`<div class="same" id="same">${sameText(c.title,label)}</div>`:""}${ok&&!crash&&lastMult!==1?`<div class="speed ${lastMult>1?"fast":"slow"}">${lastMult>1?"Speed bonus ⚡ ×"+lastMult.toFixed(1):"Too slow 🐢 ×"+lastMult.toFixed(1)}</div>`:""}
   <div class="row"><span></span><button type="button" id="go">${last?"End of the road":"Next"}</button></div>`;
   const go=document.getElementById("go");go.focus({preventScroll:true});
@@ -834,6 +834,11 @@ setInterval(()=>{if(todayKey()!==PAGE_DAY&&!ranked&&!document.body.classList.con
 /* daily sets added after launch live in the "data" branch on GitHub (sets.json, keyed by date), so a new set needs no new deploy */
 let REMOTE_SETS={};
 const SETS_READY=Promise.race([fetch("https://raw.githubusercontent.com/franebilus6-bit/road-to-the-final/data/sets.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{if(j&&typeof j==="object")REMOTE_SETS=j;}).catch(()=>{}),new Promise(r=>setTimeout(r,4000))]);
+/* owner's verdicts on reported answers, also in the data branch: {"day|question|answer":{"v":"ok"|"wrong","n":"explanation"}} */
+let NOTES={};
+const NOTES_READY=fetch("https://raw.githubusercontent.com/franebilus6-bit/road-to-the-final/data/notes.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{if(j&&typeof j==="object")NOTES=j;}).catch(()=>{});
+const noteFor=(day,title,label)=>NOTES[day+"|"+title+"|"+label]||null;
+const noteHtml=x=>`<span class="repst ${x.v==="ok"?"ok":"no"}">${x.v==="ok"?"✅ Checked: this answer is now accepted":"❌ Checked: not correct"}${x.n?" · "+esc(x.n):""}</span>`;
 function pickDaily(){const d=dayNo(),r=REMOTE_SETS[todayKey()];CATS=(Array.isArray(r)&&r.length===8&&r)||(d>=0&&SETS[d])||SETS[((d%SETS.length)+SETS.length)%SETS.length];}
 function saveRanked(fin){const h=store.get("rtf_hist",{}),k=GAME_KEY||todayKey();if(h[k]&&h[k].done)return;h[k]={km:total,correct:log.filter(x=>x.ok).length,answered:log.length,done:fin,day:GAME_DAY||dayNo()+1,at:(h[k]&&h[k].at)||Date.now(),log:log.map(x=>({t:x.title,l:x.label,k:x.km,ok:x.ok,ti:x.ti,r:x.r||0}))};store.set("rtf_hist",h);pushScore(k);if(fin){liveOff();logPlay(k);}}
 /* ljestvica prijatelja: svatko piše samo svoj dokument scores/<id>, svi čitaju sve */
@@ -1085,7 +1090,7 @@ function resultView(h){
   const d=new Date(),done=h.km>=FINISH,r=reached(h.km),t=ST[r];
   stage.innerHTML=`<div class="eyebrow">Daily set #${dayNo()+1} · ${d.getDate()}.${d.getMonth()+1}.${d.getFullYear()}. · already played</div><h2>${done?"You reached the final today 🏆":"Today's result"}</h2>
   <div class="row" style="justify-content:flex-start;gap:14px"><div class="plus">${h.km}<span style="font-size:22px"> km</span></div><span class="chip" style="background:${done?"var(--red)":"var(--ink)"}">${h.correct}/8 correct${done?" · Final reached":" · "+esc(t.n)}</span></div>
-  ${h.log?`<table>${h.log.map((x,i)=>`<tr><td>${esc(x.t)}<br><b>${esc(x.l)}</b>${x.ok?` <span class="samesm" data-i="${i}"></span>`:/^\(/.test(x.l)?"":` <button type="button" class="ghost rep sm" data-r="${i}">🚩 report</button>`}</td><td class="n" style="color:${x.ok&&!x.r?"var(--grass)":"var(--red)"}">${x.r?"💥 back to 0":x.k+" km"}</td></tr>`).join("")}</table>`:""}
+  ${h.log?`<table>${h.log.map((x,i)=>`<tr><td>${esc(x.t)}<br><b>${esc(x.l)}</b>${x.ok?` <span class="samesm" data-i="${i}"></span>`:/^\(/.test(x.l)?"":noteFor(todayKey(),x.t,x.l)?noteHtml(noteFor(todayKey(),x.t,x.l)):` <button type="button" class="ghost rep sm" data-r="${i}">🚩 report</button>`}</td><td class="n" style="color:${x.ok&&!x.r?"var(--grass)":"var(--red)"}">${x.r?"💥 back to 0":x.k+" km"}</td></tr>`).join("")}</table>`:""}
   <div id="streak"></div>
   <p class="rule" style="margin-top:8px">Next quiz in <b class="cdclock">${clock()}</b>. One attempt per day.</p>
   <div class="row" style="flex-wrap:wrap;gap:8px"><button type="button" id="share2">Share</button><button type="button" class="ghost" id="replay2">▶ Replay route</button><button type="button" class="ghost" id="bestbtn2">SIUUU answers</button><button type="button" class="ghost" id="past2">📅 Past days</button></div>`;
@@ -1124,7 +1129,7 @@ document.querySelectorAll(".sets button[data-s]").forEach(b=>b.onclick=()=>{CATS
 (function(){const pref=store.get("rtf_theme",null),on=pref?pref==="dark":matchMedia("(prefers-color-scheme: dark)").matches;const b=document.getElementById("themebtn");
   const set=v=>{document.body.classList.toggle("dark",v);if(b)b.textContent=v?"☀️ Day":"🌙 Night";};set(on);
   if(b)b.onclick=()=>{const v=!document.body.classList.contains("dark");set(v);store.set("rtf_theme",v?"dark":"light");};})();
-drawMap();setBall(0);hud(0);pickDaily();markSet();SETS_READY.then(()=>{for(const k in REMOTE_SETS)addSetToDB(REMOTE_SETS[k]);pickDaily();markSet();intro();});
+drawMap();setBall(0);hud(0);pickDaily();markSet();SETS_READY.then(()=>Promise.race([NOTES_READY,new Promise(r=>setTimeout(r,1500))])).then(()=>{for(const k in REMOTE_SETS)addSetToDB(REMOTE_SETS[k]);pickDaily();markSet();intro();});
 
 
 /* uvodni ekran: cijela Europa s prvacima i finalom, veliki START, pa zum na rutu */
