@@ -1740,5 +1740,156 @@
     "Lionel Messi": 72708936
    }
   }
+ ],
+ "2026-12-01": [
+  {
+   "type": "player",
+   "title": "FIFA World Player of the Year or The Best FIFA Men's Player winner",
+   "rule": "FIFA World Player of the Year (1991–2009), FIFA Ballon d'Or (2010–2015) and The Best FIFA Men's Player (2016–2025). The 2026 award has not been presented yet.",
+   "a": {
+    "Lothar Matthäus": 2368901,
+    "Marco van Basten": 3242591,
+    "Roberto Baggio": 3924036,
+    "Romário": 3838660,
+    "George Weah": 5637820,
+    "Ronaldo (Brazil)": 17117979,
+    "Zinédine Zidane": 13868893,
+    "Rivaldo": 3386423,
+    "Luís Figo": 4295477,
+    "Ronaldinho": 12756554,
+    "Fabio Cannavaro": 2998119,
+    "Kaká": 6721887,
+    "Cristiano Ronaldo": 85085416,
+    "Lionel Messi": 72708936,
+    "Luka Modrić": 12440344,
+    "Robert Lewandowski": 15147457,
+    "Vinícius Júnior": 10499485,
+    "Ousmane Dembélé": 8695560
+   }
+  },
+  {
+   "type": "player",
+   "title": "La Liga top scorer (Pichichi) since 2000",
+   "rule": "Marca's Pichichi Trophy, seasons 2000/01 to 2025/26.",
+   "a": {
+    "Raúl": 2793503,
+    "Diego Tristán": 257704,
+    "Roy Makaay": 920203,
+    "Ronaldo (Brazil)": 17117979,
+    "Diego Forlán": 2868398,
+    "Samuel Eto'o": 4786103,
+    "Ruud van Nistelrooy": 5652884,
+    "Dani Güiza": 257856,
+    "Lionel Messi": 72708936,
+    "Cristiano Ronaldo": 85085416,
+    "Luis Suárez (Uruguay)": 11602987,
+    "Karim Benzema": 13228782,
+    "Robert Lewandowski": 15147457,
+    "Artem Dovbyk": 1319172,
+    "Kylian Mbappé": 39627548
+   }
+  },
+  {
+   "type": "player",
+   "title": "World Cup Golden Glove winner",
+   "rule": "Best goalkeeper award (Lev Yashin Award until 2006), 1994 to 2026.",
+   "a": {
+    "Michel Preud'homme": 289744,
+    "Fabien Barthez": 1366009,
+    "Oliver Kahn": 2269062,
+    "Gianluigi Buffon": 5816461,
+    "Iker Casillas": 3578821,
+    "Manuel Neuer": 5349253,
+    "Thibaut Courtois": 6178648,
+    "Emiliano Martínez": 7981253,
+    "Unai Simón": 2161541
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club Cristiano Ronaldo or Lionel Messi played for",
+   "rule": "Senior first teams only, up to today; youth, B and C teams do not count.",
+   "a": {
+    "Sporting CP": 5203825,
+    "Manchester United": 34479376,
+    "Real Madrid": 28891662,
+    "Juventus": 5966327,
+    "Al Nassr": 2726515,
+    "Barcelona": 26356375,
+    "PSG": 13431001,
+    "Inter Miami": 15208392
+   }
+  },
+  {
+   "type": "country",
+   "title": "European nation that played at the 2026 World Cup",
+   "rule": "The 16 UEFA teams at the 2026 World Cup in Canada, Mexico and the USA.",
+   "a": {
+    "Austria": 2191420,
+    "Belgium": 5371419,
+    "Bosnia and Herzegovina": 2248192,
+    "Croatia": 5411352,
+    "Czech Republic": 2052124,
+    "England": 15542162,
+    "France": 12481809,
+    "Germany": 10049029,
+    "Netherlands": 7393955,
+    "Norway": 4674027,
+    "Portugal": 10316924,
+    "Scotland": 3590898,
+    "Spain": 11605926,
+    "Sweden": 1882651,
+    "Switzerland": 3398547,
+    "Turkey": 2941536
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year Bayern Munich won the European Cup or Champions League",
+   "rule": "Finals from 1956 to 2026.",
+   "a": {
+    "1974": 136826,
+    "1975": 209648,
+    "1976": 109711,
+    "2001": 468375,
+    "2013": 1017901,
+    "2020": 1156404
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Stadium that hosted a match at the 2022 World Cup",
+   "rule": "The eight venues of the 2022 World Cup in Qatar.",
+   "a": {
+    "Lusail": 937807,
+    "Al Bayt Stadium": 967578,
+    "Stadium 974": 1131812,
+    "Al Thumama Stadium": 564255,
+    "Khalifa International Stadium": 731300,
+    "Education City Stadium": 457337,
+    "Ahmad bin Ali Stadium": 601250,
+    "Al Janoub Stadium": 517692
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Croatia head coach since 1990",
+   "rule": "Everyone who led independent Croatia's national team from 1990 to today, caretakers included.",
+   "a": {
+    "Dražan Jerković": 73765,
+    "Stanko Poklepović": 22050,
+    "Vlatko Marković": 28567,
+    "Miroslav Blažević": 217787,
+    "Tomislav Ivić": 103595,
+    "Mirko Jozić": 40857,
+    "Otto Barić": 43987,
+    "Zlatko Kranjčar": 90261,
+    "Slaven Bilić": 987122,
+    "Igor Štimac": 658236,
+    "Niko Kovač": 1227834,
+    "Ante Čačić": 83247,
+    "Zlatko Dalić": 690727
+   }
+  }
  ]
 }
