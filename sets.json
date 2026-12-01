@@ -1939,5 +1939,15 @@
     "Achraf Hakimi": 7547638
    }
   }
+ ],
+ "_names": [
+  {
+   "type": "player",
+   "title": "Extra names players can type (never a question)",
+   "rule": "",
+   "a": {
+    "Harvey Barnes": 1000
+   }
+  }
  ]
 }
