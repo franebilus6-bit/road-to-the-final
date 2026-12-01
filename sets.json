@@ -1949,5 +1949,166 @@
     "Harvey Barnes": 1000
    }
   }
+ ],
+ "2026-12-02": [
+  {
+   "type": "player",
+   "title": "Kopa Trophy top-three finisher",
+   "rule": "Top three in the Kopa Trophy (Ballon d'Or award for the best player aged under 21), 2018 to 2026; no award in 2020.",
+   "a": {
+    "Kylian Mbappé": 39627548,
+    "Christian Pulisic": 9416507,
+    "Justin Kluivert": 2238681,
+    "Matthijs de Ligt": 3254413,
+    "Jadon Sancho": 6682069,
+    "João Félix": 6726512,
+    "Pedri": 4815870,
+    "Jude Bellingham": 22901049,
+    "Jamal Musiala": 7379392,
+    "Gavi": 5330018,
+    "Eduardo Camavinga": 4104665,
+    "Lamine Yamal": 27181955,
+    "Arda Güler": 4139582,
+    "Kobbie Mainoo": 4028832,
+    "Désiré Doué": 2846691,
+    "João Neves": 1356482,
+    "Pau Cubarsí": 2384932,
+    "Warren Zaïre-Emery": 1520852
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who played for both Arsenal and Barcelona",
+   "rule": "Competitive first-team appearances for both clubs, in any order, up to today (incl. loans; youth or B-team only doesn't count).",
+   "a": {
+    "Marc Overmars": 1009670,
+    "Emmanuel Petit": 1172009,
+    "Giovanni van Bronckhorst": 2040207,
+    "Sylvinho": 835276,
+    "Thierry Henry": 12773832,
+    "Alexander Hleb": 584532,
+    "Cesc Fàbregas": 5528991,
+    "Alex Song": 983452,
+    "Thomas Vermaelen": 671212,
+    "Pierre-Emerick Aubameyang": 7715157,
+    "Héctor Bellerín": 2566814,
+    "Alexis Sánchez": 4879389,
+    "Denis Suárez": 489440,
+    "Wojciech Szczęsny": 3520587,
+    "Neto": 918517,
+    "Gabriel Jesus": 4857686
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that reached a Champions League semi-final since 2015",
+   "rule": "Semi-finalists from 2014/15 to 2025/26.",
+   "a": {
+    "Barcelona": 26356375,
+    "Juventus": 5966327,
+    "Real Madrid": 28891662,
+    "Bayern Munich": 15277923,
+    "Manchester City": 26274079,
+    "Atlético Madrid": 8180077,
+    "Monaco": 4591091,
+    "Liverpool": 26449840,
+    "Roma": 3848250,
+    "Tottenham": 17865772,
+    "Ajax": 6981366,
+    "PSG": 13431001,
+    "RB Leipzig": 4949455,
+    "Lyon": 3955657,
+    "Chelsea": 26566270,
+    "Villarreal": 3808089,
+    "Inter": 11623850,
+    "Milan": 6641248,
+    "Borussia Dortmund": 9390545,
+    "Arsenal": 24736609
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that played in a Conference League final",
+   "rule": "Winners and runners-up of the UEFA (Europa) Conference League finals, 2022 to 2026.",
+   "a": {
+    "Roma": 3848250,
+    "Feyenoord": 4098038,
+    "West Ham": 9065925,
+    "Fiorentina": 3840111,
+    "Olympiacos": 4137285,
+    "Chelsea": 26566270,
+    "Real Betis": 3871811,
+    "Crystal Palace": 8618667,
+    "Rayo Vallecano": 2416229
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played at the UEFA Nations League Finals",
+   "rule": "The four-team finals tournaments of 2019, 2021, 2023 and 2025.",
+   "a": {
+    "Portugal": 10316924,
+    "Netherlands": 7393955,
+    "England": 15542162,
+    "Switzerland": 3398547,
+    "France": 12481809,
+    "Spain": 11605926,
+    "Belgium": 5371419,
+    "Italy": 7469126,
+    "Croatia": 5411352,
+    "Germany": 10049029
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that reached the 2026 World Cup quarter-finals",
+   "rule": "The last eight of the 2026 FIFA World Cup.",
+   "a": {
+    "France": 12481809,
+    "Morocco": 6505302,
+    "Spain": 11605926,
+    "Belgium": 5371419,
+    "Norway": 4674027,
+    "England": 15542162,
+    "Argentina": 17360569,
+    "Switzerland": 3398547
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Germany national team head coach",
+   "rule": "Every permanent head coach (incl. 'team chiefs') since the post was created in 1926, up to today.",
+   "a": {
+    "Otto Nerz": 33017,
+    "Sepp Herberger": 118925,
+    "Helmut Schön": 151250,
+    "Jupp Derwall": 78017,
+    "Franz Beckenbauer": 4076245,
+    "Berti Vogts": 357629,
+    "Erich Ribbeck": 67001,
+    "Rudi Völler": 1084811,
+    "Jürgen Klinsmann": 2562995,
+    "Joachim Löw": 1565013,
+    "Hansi Flick": 4826608,
+    "Julian Nagelsmann": 4223179,
+    "Jürgen Klopp": 10557532
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a European Cup or Champions League final was played in England",
+   "rule": "Finals at Wembley (old and new) and Old Trafford, 1956 to 2026.",
+   "a": {
+    "1963": 93171,
+    "1968": 290964,
+    "1971": 133935,
+    "1978": 163773,
+    "1992": 324342,
+    "2003": 569492,
+    "2011": 999454,
+    "2013": 1017901,
+    "2024": 12000000
+   }
+  }
  ]
 }
