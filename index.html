@@ -833,7 +833,11 @@ const otherTabPlaying=k=>{const l=store.get("rtf_live",null);return !!(l&&l.k===
 setInterval(()=>{if(todayKey()!==PAGE_DAY&&!ranked&&!document.body.classList.contains("playing"))location.reload();},20000);
 /* daily sets added after launch live in the "data" branch on GitHub (sets.json, keyed by date), so a new set needs no new deploy */
 let REMOTE_SETS={};
-const SETS_READY=Promise.race([fetch("https://raw.githubusercontent.com/franebilus6-bit/road-to-the-final/data/sets.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{if(j&&typeof j==="object")REMOTE_SETS=j;}).catch(()=>{}),new Promise(r=>setTimeout(r,4000))]);
+/* today's set comes from the data branch; retry a few times and never fall back to an old built-in set for a ranked game */
+let REMOTE_OK=false;
+async function loadRemoteSets(){for(let i=0;i<3;i++){try{const ac=new AbortController(),t=setTimeout(()=>ac.abort(),6000);const r=await fetch("https://raw.githubusercontent.com/franebilus6-bit/road-to-the-final/data/sets.json?t="+Date.now(),{cache:"no-store",signal:ac.signal});clearTimeout(t);if(r.ok){const j=await r.json();if(j&&typeof j==="object"){REMOTE_SETS=j;REMOTE_OK=true;return;}}}catch(e){}await new Promise(r=>setTimeout(r,800*(i+1)));}}
+const SETS_READY=loadRemoteSets();
+const todaySetOK=()=>{const r=REMOTE_SETS[todayKey()];return Array.isArray(r)&&r.length===8;};
 /* owner's verdicts on reported answers, also in the data branch: {"day|question|answer":{"v":"ok"|"wrong","n":"explanation"}} */
 let NOTES={};
 const NOTES_READY=fetch("https://raw.githubusercontent.com/franebilus6-bit/road-to-the-final/data/notes.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{if(j&&typeof j==="object")NOTES=j;}).catch(()=>{});
@@ -1111,6 +1115,7 @@ function intro(){
     if(!hh.done){hh.done=true;store.set("rtf_hist",all);pushScore(todayKey());}pickDaily();resultView(hh);return;}}
   pickDaily();
   const h=store.get("rtf_hist",{})[todayKey()],d=new Date();
+  if(!todaySetOK()){stage.innerHTML=`<div class="eyebrow">Daily set #${dayNo()+1} · ${d.getDate()}.${d.getMonth()+1}.${d.getFullYear()}.</div><h2>Today's set didn't load</h2><p class="rule">${REMOTE_OK?"Today's questions aren't ready yet. Try again in a few minutes.":"Couldn't reach the server. Check your connection and try again."} Nothing has been used up: your attempt is still waiting for you.</p><div class="row"><button type="button" class="ghost" id="past0">📅 Past days</button><button type="button" id="retry">↻ Try again</button></div>`;renderBoard();document.getElementById("past0").onclick=()=>pastList(intro);document.getElementById("retry").onclick=()=>location.reload();return;}
   stage.innerHTML=`<div class="eyebrow">Daily set #${dayNo()+1} · ${d.getDate()}.${d.getMonth()+1}.${d.getFullYear()}.</div><h2>Eight questions to the final</h2>
   <p class="rule">A new set every day at midnight. You get <b>one attempt</b> per day, so make it count.</p>
   ${h?`<p class="rule"><b>Today's saved result: ${h.km} km${h.done?"":" (unfinished)"}.</b> This run is practice and won't be saved.</p>`:""}
@@ -1118,7 +1123,7 @@ function intro(){
   renderBoard();
   {const p0=document.getElementById("past0");if(p0)p0.onclick=()=>pastList(intro);}
   const b=document.getElementById("start");
-  b.onclick=()=>{if(todayKey()!==PAGE_DAY){location.reload();return;}const all=store.get("rtf_hist",{}),k=todayKey();ranked=!all[k];if(ranked){GAME_KEY=k;GAME_DAY=dayNo()+1;all[k]={km:0,correct:0,answered:0,done:false,day:GAME_DAY,at:Date.now()};store.set("rtf_hist",all);liveOn();pushScore(k);loadSame();}ask();};
+  b.onclick=()=>{if(todayKey()!==PAGE_DAY||!todaySetOK()){location.reload();return;}const all=store.get("rtf_hist",{}),k=todayKey();ranked=!all[k];if(ranked){GAME_KEY=k;GAME_DAY=dayNo()+1;all[k]={km:0,correct:0,answered:0,done:false,day:GAME_DAY,at:Date.now()};store.set("rtf_hist",all);liveOn();pushScore(k);loadSame();}ask();};
   b.focus({preventScroll:true});
 }
 function restart(){if(ranked){saveRanked(false);ranked=false;}if(ARCH){ARCH=null;GAME_KEY=null;SAME=null;}stopTimer();idx=0;total=0;log=[];vehicle(0);hideAll();clearTrails();travel(0,0);intro();}
