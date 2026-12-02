@@ -2288,26 +2288,18 @@
   },
   {
    "type": "club",
-   "title": "Club that lost a European Cup/Champions League final and has never won one",
-   "rule": "Runners-up only, 1956 to 2026.",
+   "title": "Club that won the European Cup or Champions League with a Croatian player in the squad",
+   "rule": "At least one Croatian player in the winning squad, 1956 to 2026.",
    "a": {
-    "Reims": 1749716,
-    "Fiorentina": 3840111,
-    "Eintracht Frankfurt": 3470367,
-    "Partizan": 1552287,
-    "Panathinaikos": 2534697,
-    "Atlético Madrid": 8180077,
-    "Leeds United": 7751328,
-    "Saint-Étienne": 1788475,
-    "Club Brugge": 2202202,
-    "Malmö": 1231429,
-    "Roma": 3848250,
-    "Sampdoria": 993864,
-    "Valencia": 3642483,
-    "Bayer Leverkusen": 7247889,
-    "Monaco": 4591091,
-    "Arsenal": 24736609,
-    "Tottenham": 17865772
+    "Real Madrid": 28891662,
+    "Barcelona": 26356375,
+    "Bayern Munich": 15277923,
+    "Liverpool": 26449840,
+    "Chelsea": 26566270,
+    "Manchester City": 26274079,
+    "Milan": 6641248,
+    "Marseille": 4795797,
+    "Red Star Belgrade": 3003426
    }
   },
   {
