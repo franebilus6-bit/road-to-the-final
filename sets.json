@@ -1940,6 +1940,160 @@
    }
   }
  ],
+ "2026-12-04": [
+  {
+   "type": "player",
+   "title": "Player who was a club teammate of both Cristiano Ronaldo and Neymar",
+   "rule": "Played for the same club first team as Ronaldo in one season and as Neymar in another (or the same) season.",
+   "a": {
+    "Sergio Ramos": 8680230,
+    "Keylor Navas": 3176405,
+    "Ángel Di María": 7331960,
+    "Achraf Hakimi": 7552361,
+    "Edinson Cavani": 4480524,
+    "Gianluigi Buffon": 5765404,
+    "Moise Kean": 1983186,
+    "Adrien Rabiot": 2754207,
+    "João Cancelo": 4824202,
+    "Danilo": 1761704,
+    "Alex Sandro": 893045,
+    "Gerard Piqué": 10767952,
+    "Jesé": 849116,
+    "Blaise Matuidi": 1151270
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player with 500+ Premier League appearances",
+   "rule": "All 13 members of the 500 club, 1992/93 to today.",
+   "a": {
+    "James Milner": 5623764,
+    "Gareth Barry": 2260781,
+    "Ryan Giggs": 4587486,
+    "Frank Lampard": 7650282,
+    "David James": 1621760,
+    "Gary Speed": 1966262,
+    "Emile Heskey": 1530640,
+    "Mark Schwarzer": 810068,
+    "Jamie Carragher": 3603141,
+    "Phil Neville": 2516845,
+    "Rio Ferdinand": 3891422,
+    "Steven Gerrard": 6991708,
+    "Sol Campbell": 2147950
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored in both a World Cup final and a European Cup or Champions League final",
+   "rule": "Goals in normal or extra time; shoot-outs and own goals don't count. Finals up to 2026.",
+   "a": {
+    "Ferenc Puskás": 3014393,
+    "Zoltán Czibor": 116794,
+    "Gerd Müller": 2510657,
+    "Zinédine Zidane": 13655076,
+    "Lionel Messi": 72211886,
+    "Mario Mandžukić": 1452312
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who won the European Cup or Champions League with two different clubs",
+   "rule": "Winning head coaches, 1956 to 2026.",
+   "a": {
+    "Carlo Ancelotti": 12586255,
+    "Ernst Happel": 247843,
+    "Ottmar Hitzfeld": 393956,
+    "José Mourinho": 15363568,
+    "Jupp Heynckes": 979923,
+    "Pep Guardiola": 15841836,
+    "Luis Enrique": 6606037
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that won the UEFA Super Cup",
+   "rule": "Every official winner from 1973 to 2026.",
+   "a": {
+    "Real Madrid": 28838137,
+    "Barcelona": 26063754,
+    "Milan": 6743685,
+    "Liverpool": 26329891,
+    "Atlético Madrid": 8157183,
+    "Chelsea": 26353180,
+    "Bayern Munich": 15190806,
+    "Ajax": 6883682,
+    "PSG": 5215782,
+    "Anderlecht": 233651,
+    "Valencia": 3634326,
+    "Juventus": 6054007,
+    "Sevilla": 4974097,
+    "Porto": 4285779,
+    "Manchester United": 34143940,
+    "Dynamo Kyiv": 1388873,
+    "Nottingham Forest": 9981734,
+    "Aston Villa": 10777313,
+    "Aberdeen": 2244585,
+    "Steaua București": 642869,
+    "KV Mechelen": 161287,
+    "Parma": 2156559,
+    "Lazio": 2249988,
+    "Galatasaray": 5085400,
+    "Zenit": 1785705,
+    "Manchester City": 26162139
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that beat Brazil at a World Cup",
+   "rule": "Every World Cup from 1930 to 2026; wins on penalties count.",
+   "a": {
+    "Yugoslavia": 913554,
+    "Spain": 11589592,
+    "Italy": 7430658,
+    "Uruguay": 4998285,
+    "Hungary": 2104218,
+    "Portugal": 10296377,
+    "Netherlands": 7354489,
+    "Poland": 3070911,
+    "France": 12427430,
+    "Argentina": 17309082,
+    "Norway": 4658907,
+    "Germany": 10016280,
+    "Belgium": 5354156,
+    "Cameroon": 2453257,
+    "Croatia": 5387159
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a World Cup final went to extra time",
+   "rule": "Type the year of the final, e.g. 1998. Finals from 1930 to 2026.",
+   "a": {
+    "1934": 182743,
+    "1966": 1369362,
+    "1978": 472756,
+    "1994": 912668,
+    "2006": 1465103,
+    "2010": 1666181,
+    "2014": 1675327,
+    "2022": 3591113,
+    "2026": 3099684
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Stadium named after a footballer",
+   "rule": "Home ground of a 2026/27 club in the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 or HNL whose official name honours someone who played football.",
+   "a": {
+    "Santiago Bernabéu": 373897,
+    "San Siro": 2837199,
+    "Stadio Diego Armando Maradona": 664693,
+    "Stadio Luigi Ferraris": 371156,
+    "Stade Raymond Kopa": 59956,
+    "Stadion Aldo Drosina": 38120
+   }
+  }
+ ],
  "_names": [
   {
    "type": "player",
