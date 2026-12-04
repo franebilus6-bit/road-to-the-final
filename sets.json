@@ -2561,5 +2561,173 @@
     "Leandro Paredes": 3190399
    }
   }
+ ],
+ "2026-12-05": [
+  {
+   "type": "player",
+   "title": "Player who played for both Liverpool and Real Madrid",
+   "rule": "Senior first-team players of both clubs, in any order, up to today; loans count.",
+   "a": {
+    "Steve McManaman": 2232492,
+    "Michael Owen": 7327750,
+    "Fernando Morientes": 1061131,
+    "Xabi Alonso": 8961736,
+    "Álvaro Arbeloa": 2251774,
+    "Jerzy Dudek": 690080,
+    "Antonio Núñez": 69968,
+    "Nicolas Anelka": 3399992,
+    "Nuri Şahin": 1447540,
+    "Fabinho": 2265296,
+    "Trent Alexander-Arnold": 5943991,
+    "Ibrahima Konaté": 2961592,
+    "Víctor Muñoz": 1252508
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that won the FIFA U-20 World Cup",
+   "rule": "All editions 1977–2025, including the old FIFA World Youth Championship; West Germany counts as Germany.",
+   "a": {
+    "Soviet Union": 751708,
+    "Argentina": 17360569,
+    "Germany": 10049029,
+    "Brazil": 14872978,
+    "Yugoslavia": 919970,
+    "Portugal": 10316924,
+    "Spain": 11605926,
+    "Ghana": 3176603,
+    "France": 12481809,
+    "Serbia": 2763359,
+    "England": 15542162,
+    "Ukraine": 1881391,
+    "Uruguay": 5020822,
+    "Morocco": 6505302
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club Real Madrid beat in a European Cup or Champions League final",
+   "rule": "Every final Real Madrid won, 1956–2024.",
+   "a": {
+    "Reims": 1749716,
+    "Fiorentina": 3840111,
+    "Milan": 6743685,
+    "Eintracht Frankfurt": 3470367,
+    "Partizan": 1552287,
+    "Juventus": 6054007,
+    "Valencia": 3642483,
+    "Bayer Leverkusen": 7247889,
+    "Atlético Madrid": 8180077,
+    "Liverpool": 26449840,
+    "Borussia Dortmund": 9390545
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Head coach at Euro 2024",
+   "rule": "The head coaches of all 24 teams at Euro 2024 in Germany.",
+   "a": {
+    "Julian Nagelsmann": 4223179,
+    "Steve Clarke": 1012368,
+    "Marco Rossi": 369730,
+    "Murat Yakin": 1493289,
+    "Luis de la Fuente": 2760381,
+    "Zlatko Dalić": 686917,
+    "Luciano Spalletti": 2162375,
+    "Sylvinho": 835276,
+    "Matjaž Kek": 117355,
+    "Kasper Hjulmand": 578227,
+    "Dragan Stojković": 846197,
+    "Gareth Southgate": 4885020,
+    "Michał Probierz": 170021,
+    "Ronald Koeman": 2625686,
+    "Ralf Rangnick": 5382729,
+    "Didier Deschamps": 3938682,
+    "Domenico Tedesco": 1372348,
+    "Francesco Calzona": 300081,
+    "Edward Iordănescu": 224626,
+    "Serhiy Rebrov": 333878,
+    "Vincenzo Montella": 975661,
+    "Willy Sagnol": 654933,
+    "Roberto Martínez": 3251575,
+    "Ivan Hašek": 93996
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won the World Cup, the Champions League and the Ballon d'Or",
+   "rule": "Won all three during his career, up to the 2026 World Cup and the 2026 Ballon d'Or; the European Cup counts as the Champions League.",
+   "a": {
+    "Bobby Charlton": 4758363,
+    "Franz Beckenbauer": 4076245,
+    "Gerd Müller": 2523994,
+    "Paolo Rossi": 1222873,
+    "Zinédine Zidane": 13868893,
+    "Rivaldo": 3386423,
+    "Ronaldinho": 12756554,
+    "Kaká": 6721887,
+    "Lionel Messi": 72708936,
+    "Ousmane Dembélé": 8695560,
+    "Rodri": 28000000
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club relegated from the Premier League since 2016/17",
+   "rule": "Every club relegated at the end of the 2016/17 to 2025/26 seasons.",
+   "a": {
+    "Hull City": 3271151,
+    "Middlesbrough": 3606221,
+    "Sunderland": 6185011,
+    "Swansea": 2619592,
+    "Stoke City": 2526303,
+    "West Brom": 2982271,
+    "Cardiff": 2358787,
+    "Fulham": 5769870,
+    "Huddersfield Town": 2031095,
+    "Bournemouth": 5689203,
+    "Watford": 3257863,
+    "Norwich": 2958412,
+    "Sheffield United": 3796867,
+    "Burnley": 5267983,
+    "Leicester City": 8677352,
+    "Leeds United": 7751328,
+    "Southampton": 5021706,
+    "Luton": 4823346,
+    "Ipswich Town": 4679184,
+    "West Ham": 9065925,
+    "Wolves": 6601430
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year the host nation won the World Cup",
+   "rule": "Men's World Cups 1930–2026 won by a host or co-host.",
+   "a": {
+    "1930": 4281733,
+    "1934": 2304658,
+    "1966": 4180997,
+    "1974": 3116479,
+    "1978": 472756,
+    "1998": 20000000
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Stadium that hosted a FIFA Club World Cup final",
+   "rule": "Every final from 2000 to 2025 (the separate FIFA Intercontinental Cup does not count).",
+   "a": {
+    "Maracanã": 1695652,
+    "Yokohama International Stadium": 343462,
+    "Zayed Sports City Stadium": 136929,
+    "Marrakesh Stadium": 122650,
+    "Khalifa International Stadium": 723872,
+    "Education City Stadium": 450527,
+    "Mohammed bin Zayed Stadium": 138909,
+    "Prince Moulay Abdellah Stadium": 442729,
+    "King Abdullah Sports City": 172888,
+    "MetLife Stadium": 4787971
+   }
+  }
  ]
 }
