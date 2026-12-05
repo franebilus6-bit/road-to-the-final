@@ -2729,5 +2729,188 @@
     "MetLife Stadium": 4787971
    }
   }
+ ],
+ "2026-12-06": [
+  {
+   "type": "coach",
+   "title": "Manager who coached Cristiano Ronaldo at club level",
+   "rule": "Head coaches of Sporting CP, Manchester United, Real Madrid, Juventus and Al-Nassr in a competitive match Ronaldo played, up to today. Caretakers and interim managers count (e.g. Michael Carrick, Dinko Jeličić); assistants do not.",
+   "a": {
+    "László Bölöni": 245503,
+    "Alex Ferguson": 8494944,
+    "Manuel Pellegrini": 1809691,
+    "José Mourinho": 15410684,
+    "Carlo Ancelotti": 12622773,
+    "Rafael Benítez": 3194607,
+    "Zinédine Zidane": 13868893,
+    "Massimiliano Allegri": 1697688,
+    "Maurizio Sarri": 1552264,
+    "Andrea Pirlo": 3594849,
+    "Ole Gunnar Solskjær": 3865930,
+    "Michael Carrick": 5439818,
+    "Ralf Rangnick": 5382729,
+    "Erik ten Hag": 8190588,
+    "Rudi Garcia": 1692926,
+    "Dinko Jeličić": 67201,
+    "Luís Castro": 524600,
+    "Stefano Pioli": 1241407,
+    "Jorge Jesus": 1773954,
+    "Ange Postecoglou": 6923150
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Premier League Manager of the Season winner",
+   "rule": "The official Premier League award, 1993/94 to 2025/26. It does not always go to the champion's manager.",
+   "a": {
+    "Alex Ferguson": 8494944,
+    "Kenny Dalglish": 3525013,
+    "Arsène Wenger": 3894448,
+    "George Burley": 257236,
+    "José Mourinho": 15410684,
+    "Harry Redknapp": 2121544,
+    "Alan Pardew": 889270,
+    "Tony Pulis": 733019,
+    "Claudio Ranieri": 2476291,
+    "Antonio Conte": 5254207,
+    "Pep Guardiola": 15948138,
+    "Jürgen Klopp": 10557532,
+    "Arne Slot": 5615971,
+    "Mikel Arteta": 9575290
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who missed in a World Cup final penalty shoot-out",
+   "rule": "Shoot-outs in the 1994, 2006 and 2022 finals (the 2026 final was won in extra time). Saved or off target both count.",
+   "a": {
+    "Franco Baresi": 1917904,
+    "Daniele Massaro": 230524,
+    "Roberto Baggio": 3924036,
+    "Márcio Santos": 59926,
+    "David Trezeguet": 1521395,
+    "Kingsley Coman": 2671771,
+    "Aurélien Tchouaméni": 3522348
+   }
+  },
+  {
+   "type": "player",
+   "title": "UEFA Men's Player of the Year winner",
+   "rule": "UEFA's own award (called Best Player in Europe until 2016), given 2011 to 2023 before it was merged into the Ballon d'Or. Not the Ballon d'Or itself.",
+   "a": {
+    "Lionel Messi": 72708936,
+    "Andrés Iniesta": 5697014,
+    "Franck Ribéry": 3209889,
+    "Cristiano Ronaldo": 85085416,
+    "Luka Modrić": 12440344,
+    "Virgil van Dijk": 7770853,
+    "Robert Lewandowski": 15147457,
+    "Jorginho": 3937772,
+    "Karim Benzema": 13228782,
+    "Erling Haaland": 38315469
+   }
+  },
+  {
+   "type": "player",
+   "title": "Goalkeeper who played in a Champions League-winning final",
+   "rule": "Goalkeepers who were on the pitch for the winning team in a Champions League final, 2000 to 2026 (substitute keepers who came on count).",
+   "a": {
+    "Iker Casillas": 3578821,
+    "César Sánchez": 142741,
+    "Oliver Kahn": 2269062,
+    "Dida": 944747,
+    "Vítor Baía": 315316,
+    "Jerzy Dudek": 690080,
+    "Víctor Valdés": 1299001,
+    "Edwin van der Sar": 2602648,
+    "Júlio César": 892976,
+    "Petr Čech": 2538873,
+    "Manuel Neuer": 5349253,
+    "Marc-André ter Stegen": 2932745,
+    "Keylor Navas": 3193834,
+    "Alisson": 3272109,
+    "Édouard Mendy": 2750093,
+    "Thibaut Courtois": 6178648,
+    "Ederson": 2889016,
+    "Gianluigi Donnarumma": 4520250,
+    "Matvey Safonov": 959943
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that made its World Cup debut since 1998",
+   "rule": "First World Cup appearance at the 1998 to 2026 tournaments, as FIFA counts it: successor teams such as Czech Republic, Serbia, Slovakia or DR Congo do not count as debutants.",
+   "a": {
+    "Croatia": 5411352,
+    "Jamaica": 1685905,
+    "Japan": 5706153,
+    "South Africa": 2233824,
+    "China": 1866946,
+    "Ecuador": 2846818,
+    "Senegal": 3927572,
+    "Slovenia": 1320874,
+    "Angola": 648908,
+    "Ivory Coast": 2888746,
+    "Ghana": 3176603,
+    "Togo": 481723,
+    "Trinidad and Tobago": 741507,
+    "Ukraine": 1881391,
+    "Bosnia and Herzegovina": 2248192,
+    "Iceland": 1312151,
+    "Panama": 1248561,
+    "Qatar": 3350777,
+    "Cape Verde": 3164621,
+    "Curaçao": 2585243,
+    "Jordan": 1488181,
+    "Uzbekistan": 1958886
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that played in the first Premier League season (1992/93)",
+   "rule": "The 22 clubs of the inaugural 1992/93 Premier League season.",
+   "a": {
+    "Arsenal": 24736609,
+    "Aston Villa": 10900775,
+    "Blackburn Rovers": 4434968,
+    "Chelsea": 26566270,
+    "Coventry City": 4032317,
+    "Crystal Palace": 8618667,
+    "Everton": 8313707,
+    "Ipswich Town": 4679184,
+    "Leeds United": 7751328,
+    "Liverpool": 26449840,
+    "Manchester City": 26274079,
+    "Manchester United": 34479376,
+    "Middlesbrough": 3606221,
+    "Norwich City": 2958412,
+    "Nottingham Forest": 9981734,
+    "Oldham Athletic": 1530032,
+    "Queens Park Rangers": 3445038,
+    "Sheffield United": 3796867,
+    "Sheffield Wednesday": 4248392,
+    "Southampton": 5021706,
+    "Tottenham": 17865772,
+    "Wimbledon": 1399219
+   }
+  },
+  {
+   "type": "club",
+   "title": "English club that played in a major UEFA final since 2000",
+   "rule": "Finals of the Champions League, UEFA Cup/Europa League and Conference League from 2000 to 2026, won or lost. Super Cup does not count.",
+   "a": {
+    "Arsenal": 24736609,
+    "Liverpool": 26449840,
+    "Manchester United": 34479376,
+    "Chelsea": 26566270,
+    "Tottenham": 17865772,
+    "Manchester City": 26274079,
+    "Middlesbrough": 3606221,
+    "Fulham": 5769870,
+    "West Ham": 9065925,
+    "Aston Villa": 10900775,
+    "Crystal Palace": 8618667
+   }
+  }
  ]
 }
