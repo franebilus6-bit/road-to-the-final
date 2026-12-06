@@ -2912,5 +2912,181 @@
     "Crystal Palace": 8618667
    }
   }
+ ],
+ "2026-12-07": [
+  {
+   "type": "player",
+   "title": "Player who played for both Ajax and Barcelona",
+   "rule": "Senior first-team spells only (loans count, youth and B teams don't), up to today – includes Marc-André ter Stegen's 2026 loan at Ajax.",
+   "a": {
+    "Johan Cruyff": 6002085,
+    "Johan Neeskens": 506560,
+    "Ronald Koeman": 2540089,
+    "Michael Laudrup": 1427059,
+    "Richard Witschge": 104616,
+    "Jari Litmanen": 904976,
+    "Frank de Boer": 1040659,
+    "Ronald de Boer": 400524,
+    "Patrick Kluivert": 2880807,
+    "Marc Overmars": 1009670,
+    "Michael Reiziger": 374721,
+    "Winston Bogarde": 410790,
+    "Edgar Davids": 2404472,
+    "Roger García": 31652,
+    "Gabri": 53157,
+    "Oleguer": 150262,
+    "Maxwell": 560398,
+    "Zlatan Ibrahimović": 19909761,
+    "Bojan Krkić": 2314920,
+    "Isaac Cuenca": 144845,
+    "Luis Suárez (Uruguay)": 11602987,
+    "Thomas Vermaelen": 671212,
+    "Jasper Cillessen": 565092,
+    "Frenkie de Jong": 3480690,
+    "Sergiño Dest": 2676811,
+    "Marc-André ter Stegen": 2932745,
+    "Jofre Torrents": 82831
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored four or more goals in a Premier League match",
+   "rule": "Four or five goals in a single Premier League game, 1992/93 to today.",
+   "a": {
+    "Efan Ekoku": 202464,
+    "Andy Cole": 2645272,
+    "Robbie Fowler": 2333101,
+    "Gianluca Vialli": 2207090,
+    "Jürgen Klinsmann": 2562995,
+    "Michael Owen": 7327750,
+    "Ole Gunnar Solskjær": 3292966,
+    "Alan Shearer": 24273104,
+    "Jimmy Floyd Hasselbaink": 2401371,
+    "Mark Viduka": 1089706,
+    "Thierry Henry": 12773832,
+    "Yakubu": 775995,
+    "Dimitar Berbatov": 2742992,
+    "Frank Lampard": 7733930,
+    "Andrey Arshavin": 1445114,
+    "Robbie Keane": 3266521,
+    "Jermain Defoe": 2732806,
+    "Wayne Rooney": 12213622,
+    "Louis Saha": 1371596,
+    "Edin Džeko": 4461616,
+    "Luis Suárez (Uruguay)": 11602987,
+    "Sergio Agüero": 6423124,
+    "Georginio Wijnaldum": 2199614,
+    "Romelu Lukaku": 10717636,
+    "Harry Kane": 24273104,
+    "Mohamed Salah": 16953722,
+    "Michail Antonio": 2202718,
+    "Son Heung-min": 10339474,
+    "Gabriel Jesus": 4857686,
+    "Kevin De Bruyne": 10088440,
+    "Erling Haaland": 38315469,
+    "Cole Palmer": 9013089
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored for Spain at the 2026 World Cup",
+   "rule": "Goals for Spain on their way to winning the 2026 World Cup (own goals and shoot-out penalties don't count).",
+   "a": {
+    "Mikel Oyarzabal": 2604003,
+    "Mikel Merino": 3176642,
+    "Pedro Porro": 2339925,
+    "Álex Baena": 1074816,
+    "Fabián Ruiz": 2355499,
+    "Ferran Torres": 5631210,
+    "Lamine Yamal": 27181955
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that won the UEFA Women's Champions League",
+   "rule": "Women's club competition, including the UEFA Women's Cup era (2001/02–2008/09), up to the 2025/26 final. Lyon = OL Lyonnes, Eintracht Frankfurt includes 1. FFC Frankfurt.",
+   "a": {
+    "Lyon": 3955657,
+    "Barcelona": 26356375,
+    "Eintracht Frankfurt": 3470367,
+    "Wolfsburg": 1992799,
+    "Umeå": 130891,
+    "Turbine Potsdam": 170120,
+    "Arsenal": 24736609,
+    "Duisburg": 36187
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation Cristiano Ronaldo scored against at a World Cup or Euro",
+   "rule": "Goals at World Cup or European Championship finals tournaments only (qualifiers don't count), 2004–2026.",
+   "a": {
+    "Greece": 2163898,
+    "Netherlands": 7393955,
+    "Iran": 3557528,
+    "Czech Republic": 2052124,
+    "North Korea": 1476946,
+    "Ghana": 3176603,
+    "Hungary": 2111318,
+    "Wales": 3148956,
+    "Spain": 11605926,
+    "Morocco": 6505302,
+    "Germany": 10049029,
+    "France": 12481809,
+    "Uzbekistan": 1958886,
+    "Croatia": 5411352
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played at the first World Cup (1930)",
+   "rule": "All 13 teams at the 1930 World Cup in Uruguay.",
+   "a": {
+    "Uruguay": 5020822,
+    "Argentina": 17360569,
+    "USA": 9000408,
+    "Yugoslavia": 919970,
+    "Chile": 1739506,
+    "Brazil": 14872978,
+    "France": 12481809,
+    "Romania": 1787077,
+    "Paraguay": 1812424,
+    "Peru": 1338667,
+    "Belgium": 5371419,
+    "Bolivia": 1084757,
+    "Mexico": 6067598
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Juventus head coach since 2010",
+   "rule": "Everyone who took charge of Juventus from 2010 to today, caretakers included.",
+   "a": {
+    "Alberto Zaccheroni": 154996,
+    "Luigi Delneri": 82569,
+    "Antonio Conte": 5254207,
+    "Massimiliano Allegri": 1697688,
+    "Maurizio Sarri": 1552264,
+    "Andrea Pirlo": 3594849,
+    "Thiago Motta": 2031462,
+    "Igor Tudor": 2393652,
+    "Massimo Brambilla": 60088,
+    "Luciano Spalletti": 2162375
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year Chelsea won a UEFA trophy",
+   "rule": "Year of the final: Champions League, Europa League, Conference League, Cup Winners' Cup or UEFA Super Cup (FIFA Club World Cup doesn't count).",
+   "a": {
+    "1971": 133935,
+    "1998": 20000000,
+    "2012": 20000000,
+    "2013": 1017901,
+    "2019": 3000000,
+    "2021": 5000000,
+    "2025": 529238
+   }
+  }
  ]
 }
