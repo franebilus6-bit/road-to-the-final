@@ -3113,5 +3113,194 @@
     "2025": 529238
    }
   }
+ ],
+ "2026-12-08": [
+  {
+   "type": "player",
+   "title": "Player who played for both Manchester City and Manchester United",
+   "rule": "Any senior spell at both clubs, in any order and in any era (loans count). Youth-only spells don't count, so Jadon Sancho is out.",
+   "a": {
+    "Denis Law": 2194589,
+    "Brian Kidd": 527358,
+    "Carlos Tevez": 3766712,
+    "Andy Cole": 2645272,
+    "Peter Schmeichel": 3283568,
+    "Owen Hargreaves": 1984072,
+    "Billy Meredith": 160123,
+    "Sandy Turnbull": 34972,
+    "Wyn Davies": 88312,
+    "Sammy McIlroy": 184900,
+    "Peter Barnes": 123044,
+    "John Gidman": 56348,
+    "Peter Beardsley": 1068244,
+    "Mark Robins": 912926,
+    "Shaun Goater": 309460,
+    "Andrei Kanchelskis": 698692,
+    "Terry Cooke": 194788,
+    "Tony Coton": 100439,
+    "Jon Macken": 110828,
+    "Len Langford": 2455,
+    "Bill Ridding": 8052,
+    "Harry Rowley": 2877,
+    "Bill Dale": 2672,
+    "Mickey Hamill": 4559,
+    "Wilf Woodcock": 1559,
+    "George Albinson": 1423,
+    "Herbert Burgess": 9332,
+    "Jimmy Bannister": 3670,
+    "George Livingstone": 1000,
+    "Horace Blew": 5289,
+    "Herbert Broomfield": 1477,
+    "Bert Read": 1008,
+    "John Christie": 1000,
+    "Bob Milarvie": 1747,
+    "Joe Cassidy": 6881,
+    "Frank Barrett": 2817,
+    "Hugh Morgan": 1000,
+    "Adam Carson": 1000,
+    "Alf Edge": 1613,
+    "William Douglas": 1000,
+    "Danny Hurst": 1000,
+    "Stockport Smith": 1000
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won the European Cup or Champions League five or more times",
+   "rule": "Winners' medals as a player, European Cup era included. Being in the winning squad counts even without playing in the final.",
+   "a": {
+    "Paco Gento": 481298,
+    "Luka Modrić": 12440344,
+    "Toni Kroos": 6460399,
+    "Dani Carvajal": 3357222,
+    "Nacho": 2199213,
+    "Alfredo Di Stéfano": 3238505,
+    "Héctor Rial": 57451,
+    "José María Zárraga": 51891,
+    "Marquitos": 1694,
+    "Rafael Lesmes": 20901,
+    "Juan Alonso": 26508,
+    "Enrique Mateos": 19386,
+    "Paolo Maldini": 5271610,
+    "Alessandro Costacurta": 676501,
+    "Cristiano Ronaldo": 85085416,
+    "Karim Benzema": 13228782,
+    "Gareth Bale": 10100146,
+    "Marcelo": 4167954,
+    "Casemiro": 6929206,
+    "Isco": 2986495,
+    "Lucas Vázquez": 1722773
+   }
+  },
+  {
+   "type": "player",
+   "title": "Goalkeeper who scored in a Champions League match",
+   "rule": "Champions League proper (group/league phase or knockouts) since 1992/93; qualifying rounds don't count. Penalties count.",
+   "a": {
+    "Hans-Jörg Butt": 266485,
+    "Sinan Bolat": 65075,
+    "Vincent Enyeama": 302595,
+    "Ivan Provedel": 466097,
+    "Anatoliy Trubin": 498849
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won the Premier League with two different clubs",
+   "rule": "Premier League era only (since 1992/93), up to and including 2025/26. Being in the title-winning squad counts.",
+   "a": {
+    "Henning Berg": 411960,
+    "Nicolas Anelka": 3399992,
+    "Ashley Cole": 3657502,
+    "Kolo Touré": 1666817,
+    "Carlos Tevez": 3766712,
+    "Gaël Clichy": 756319,
+    "Mark Schwarzer": 810068,
+    "Robert Huth": 633173,
+    "N'Golo Kanté": 6438797,
+    "Riyad Mahrez": 4602399,
+    "James Milner": 5623764,
+    "Gabriel Jesus": 4857686
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who was in the squad at five or more World Cups",
+   "rule": "Men's World Cup, 2026 included. Being named in the squad counts, even without playing.",
+   "a": {
+    "Lionel Messi": 72708936,
+    "Cristiano Ronaldo": 85085416,
+    "Guillermo Ochoa": 4036124,
+    "Luka Modrić": 12440344,
+    "Manuel Neuer": 5349253,
+    "Fernando Muslera": 1199582,
+    "Yuto Nagatomo": 432772,
+    "Lothar Matthäus": 2368901,
+    "Gianluigi Buffon": 5816461,
+    "Rafael Márquez": 1595871,
+    "Andrés Guardado": 1152310,
+    "Antonio Carbajal": 161826
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored a hat-trick in El Clásico",
+   "rule": "Three or more goals in one competitive Real Madrid v Barcelona match, any competition, any era (up to today).",
+   "a": {
+    "Lionel Messi": 72708936,
+    "Kylian Mbappé": 39627548,
+    "Vinícius Júnior": 10499485,
+    "Karim Benzema": 13228782,
+    "Luis Suárez (Uruguay)": 11602987,
+    "Iván Zamorano": 793465,
+    "Romário": 3838660,
+    "Gary Lineker": 6626315,
+    "Ferenc Puskás": 3014393,
+    "Amancio": 55711,
+    "Evaristo": 42479,
+    "Eulogio Martínez": 20942,
+    "César Rodríguez": 37982,
+    "Santiago Bernabéu": 2684642,
+    "Paulino Alcántara": 441543,
+    "Josep Samitier": 78131,
+    "Jaime Lazcano": 8872,
+    "Juan Ramón": 1000,
+    "Martí Ventolrà": 11925,
+    "Ildefonso Sañudo": 1000,
+    "Sabino Barinaga": 22237,
+    "Pruden": 19924,
+    "Luis Belaunde": 1597,
+    "Jesús Narro": 1273
+   }
+  },
+  {
+   "type": "player",
+   "title": "Men's player with 80+ international goals",
+   "rule": "Official senior international goals for a men's national team, up to today.",
+   "a": {
+    "Cristiano Ronaldo": 85085416,
+    "Lionel Messi": 72708936,
+    "Ali Daei": 1267808,
+    "Sunil Chhetri": 4383097,
+    "Romelu Lukaku": 10717636,
+    "Harry Kane": 24273104,
+    "Robert Lewandowski": 15147457,
+    "Mokhtar Dahari": 427301,
+    "Ali Mabkhout": 496419,
+    "Ferenc Puskás": 3014393,
+    "Neymar": 26403550
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who managed both Real Madrid and Chelsea",
+   "rule": "Head coach of both first teams at any time, caretaker or interim spells included.",
+   "a": {
+    "José Mourinho": 15410684,
+    "Carlo Ancelotti": 12622773,
+    "Rafael Benítez": 3194607,
+    "Guus Hiddink": 965149
+   }
+  }
  ]
 }
