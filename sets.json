@@ -2132,69 +2132,6 @@
    }
   }
  ],
- "_names": [
-  {
-   "type": "player",
-   "title": "Extra names players can type (never a question)",
-   "rule": "",
-   "a": {
-    "Harvey Barnes": 1000
-   }
-  },
-  {
-   "type": "stadium",
-   "title": "Extra stadium names players can type (never a question)",
-   "rule": "",
-   "a": {
-    "Anfield": 1000,
-    "Wembley Stadium": 1000,
-    "Stadion Maksimir": 1000,
-    "Stadion Poljud": 1000,
-    "Signal Iduna Park": 1000,
-    "Allianz Stadium": 1000,
-    "Maracanã": 1000,
-    "Estadio Centenario": 1000,
-    "Allianz Stadion (Vienna)": 1000,
-    "Estadio Pedro Escartín": 1000,
-    "Stadio Artemio Franchi": 1000,
-    "Stadion Ivan Kušek-Apaš": 1000,
-    "Stadion Rujevica": 1000,
-    "Opus Arena": 1000,
-    "Estadio Monumental": 1000,
-    "La Bombonera": 1000,
-    "Mestalla": 1000,
-    "Metropolitano Stadium": 1000,
-    "Stadio Renato Dall'Ara": 1000,
-    "Stade Vélodrome": 1000,
-    "Luzhniki Stadium": 1000,
-    "Celtic Park": 1000,
-    "Ibrox Stadium": 1000,
-    "Estádio José Alvalade": 1000,
-    "Stamford Bridge": 1000,
-    "Goodison Park": 1000,
-    "Stadio Ennio Tardini": 1000,
-    "Stadion Gradski vrt": 1000,
-    "Stade Louis II": 1000,
-    "Philips Stadion": 1000,
-    "Olympiastadion Berlin": 1000,
-    "Estadio Benito Villamarín": 1000,
-    "Estadio Martínez Valero": 1000,
-    "Stadio Giuseppe Sinigaglia": 1000,
-    "Rams Park": 1000,
-    "Şükrü Saracoğlu Stadium": 1000,
-    "Karaiskakis Stadium": 1000,
-    "Stadion Kantrida": 1000,
-    "Stadion Šubićevac": 1000,
-    "Stadion Stanovi": 1000,
-    "Stade Geoffroy-Guichard": 1000,
-    "Estadio Alberto J. Armando": 1000,
-    "Estádio do Morumbi": 1000,
-    "Estadio José Amalfitani": 1000,
-    "Neo Química Arena": 1000,
-    "Stadion Gerhard Hanappi": 1000
-   }
-  }
- ],
  "2026-12-02": [
   {
    "type": "player",
@@ -3300,6 +3237,226 @@
     "Carlo Ancelotti": 12622773,
     "Rafael Benítez": 3194607,
     "Guus Hiddink": 965149
+   }
+  }
+ ],
+ "2026-12-09": [
+  {
+   "type": "player",
+   "title": "Player who scored 30+ goals in a single Premier League season",
+   "rule": "Premier League goals in one season, from 1992/93 to 2025/26. Harry Kane counts (30 in 2017/18 and 2022/23) even though he didn't win the Golden Boot those seasons.",
+   "a": {
+    "Andy Cole": 2645272,
+    "Alan Shearer": 24273104,
+    "Kevin Phillips": 482593,
+    "Thierry Henry": 12773832,
+    "Cristiano Ronaldo": 85085416,
+    "Robin van Persie": 4602320,
+    "Luis Suárez (Uruguay)": 11602987,
+    "Mohamed Salah": 16953722,
+    "Harry Kane": 24273104,
+    "Erling Haaland": 38315469
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored at three or more different World Cups",
+   "rule": "Men's World Cup finals tournaments, 1930 to 2026. At least one goal at three separate tournaments; own goals and shoot-out penalties don't count.",
+   "a": {
+    "Pelé": 18461923,
+    "Uwe Seeler": 496001,
+    "Andrzej Szarmach": 63814,
+    "Grzegorz Lato": 293422,
+    "Joe Jordan": 432724,
+    "Dominique Rocheteau": 101839,
+    "Karl-Heinz Rummenigge": 1308575,
+    "Michel Platini": 2448061,
+    "Diego Maradona": 16528048,
+    "Julio Salinas": 135600,
+    "Lothar Matthäus": 2368901,
+    "Rudi Völler": 1084811,
+    "Jürgen Klinsmann": 2562995,
+    "Roberto Baggio": 3924036,
+    "Fernando Hierro": 1009199,
+    "Gabriel Batistuta": 2857766,
+    "Henrik Larsson": 2452226,
+    "Sami Al-Jaber": 276702,
+    "Cuauhtémoc Blanco": 670360,
+    "David Beckham": 27903808,
+    "Raúl": 2793503,
+    "Ronaldo (Brazil)": 17117979,
+    "Miroslav Klose": 3411638,
+    "Park Ji-sung": 2505018,
+    "Arjen Robben": 3368044,
+    "Asamoah Gyan": 1222906,
+    "Clint Dempsey": 2580291,
+    "Cristiano Ronaldo": 85085416,
+    "David Villa": 2870697,
+    "Lionel Messi": 72708936,
+    "Rafael Márquez": 1595871,
+    "Robin van Persie": 4602320,
+    "Tim Cahill": 1494819,
+    "Edinson Cavani": 4525572,
+    "Javier Hernández": 4584070,
+    "Keisuke Honda": 1223837,
+    "Luis Suárez (Uruguay)": 11602987,
+    "Granit Xhaka": 4599317,
+    "Ivan Perišić": 3313349,
+    "Kevin De Bruyne": 10088440,
+    "Neymar": 26403550,
+    "Romelu Lukaku": 10717636,
+    "Xherdan Shaqiri": 3811106,
+    "Ángel Di María": 7342604,
+    "Harry Kane": 24273104,
+    "Kylian Mbappé": 39627548
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who won Premier League Manager of the Month 10 or more times",
+   "rule": "Awards up to and including October 2026.",
+   "a": {
+    "Alex Ferguson": 8494944,
+    "Arsène Wenger": 3894448,
+    "Pep Guardiola": 15948138,
+    "David Moyes": 4023757,
+    "Jürgen Klopp": 10557532
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that won the Women's World Cup",
+   "rule": "FIFA Women's World Cup, 1991 to 2023. Germany counts once as one nation.",
+   "a": {
+    "USA": 3351744,
+    "Germany": 944553,
+    "Norway": 504043,
+    "Japan": 705084,
+    "Spain": 1481779
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year an African nation reached a World Cup quarter-final",
+   "rule": "Men's World Cup. Cameroon 1990, Senegal 2002, Ghana 2010 and Morocco (2022 and 2026).",
+   "a": {
+    "1990": 5411940,
+    "2002": 9880132,
+    "2010": 11897736,
+    "2022": 64220006,
+    "2026": 76957637
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that won a top-five league title unbeaten",
+   "rule": "Won the top-flight title in England, Spain, Italy, Germany or France without losing a league match, any era (German championship finals count).",
+   "a": {
+    "Preston North End": 2504768,
+    "Pro Vercelli": 179074,
+    "Genoa": 1290628,
+    "Athletic Bilbao": 4404678,
+    "Real Madrid": 28891662,
+    "Dresdner SC": 109533,
+    "Milan": 6743685,
+    "Arsenal": 24736609,
+    "Juventus": 6054007,
+    "Bayer Leverkusen": 7247889
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Football stadium in Europe with a capacity of 80,000+",
+   "rule": "Current permanent capacity for football. Signal Iduna Park counts (81,365 for league matches). Rugby-only grounds like Twickenham don't count.",
+   "a": {
+    "Camp Nou": 3585575,
+    "Wembley": 5983029,
+    "Santiago Bernabéu": 2684642,
+    "Stade de France": 2414542,
+    "Luzhniki": 786279,
+    "Signal Iduna Park": 1319465
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player with 50 or more Champions League goals",
+   "rule": "European Cup era included, qualifying rounds excluded. Goals up to 25 November 2026.",
+   "a": {
+    "Cristiano Ronaldo": 85085416,
+    "Lionel Messi": 72708936,
+    "Robert Lewandowski": 15147457,
+    "Karim Benzema": 13228782,
+    "Kylian Mbappé": 39627548,
+    "Raúl": 2793503,
+    "Erling Haaland": 38315469,
+    "Harry Kane": 24273104,
+    "Thomas Müller": 6798460,
+    "Ruud van Nistelrooy": 5652884,
+    "Mohamed Salah": 16953722,
+    "Thierry Henry": 12773832
+   }
+  }
+ ],
+ "_names": [
+  {
+   "type": "player",
+   "title": "Extra names players can type (never a question)",
+   "rule": "",
+   "a": {
+    "Harvey Barnes": 1000
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Extra stadium names players can type (never a question)",
+   "rule": "",
+   "a": {
+    "Anfield": 1000,
+    "Wembley Stadium": 1000,
+    "Stadion Maksimir": 1000,
+    "Stadion Poljud": 1000,
+    "Signal Iduna Park": 1000,
+    "Allianz Stadium": 1000,
+    "Maracanã": 1000,
+    "Estadio Centenario": 1000,
+    "Allianz Stadion (Vienna)": 1000,
+    "Estadio Pedro Escartín": 1000,
+    "Stadio Artemio Franchi": 1000,
+    "Stadion Ivan Kušek-Apaš": 1000,
+    "Stadion Rujevica": 1000,
+    "Opus Arena": 1000,
+    "Estadio Monumental": 1000,
+    "La Bombonera": 1000,
+    "Mestalla": 1000,
+    "Metropolitano Stadium": 1000,
+    "Stadio Renato Dall'Ara": 1000,
+    "Stade Vélodrome": 1000,
+    "Luzhniki Stadium": 1000,
+    "Celtic Park": 1000,
+    "Ibrox Stadium": 1000,
+    "Estádio José Alvalade": 1000,
+    "Stamford Bridge": 1000,
+    "Goodison Park": 1000,
+    "Stadio Ennio Tardini": 1000,
+    "Stadion Gradski vrt": 1000,
+    "Stade Louis II": 1000,
+    "Philips Stadion": 1000,
+    "Olympiastadion Berlin": 1000,
+    "Estadio Benito Villamarín": 1000,
+    "Estadio Martínez Valero": 1000,
+    "Stadio Giuseppe Sinigaglia": 1000,
+    "Rams Park": 1000,
+    "Şükrü Saracoğlu Stadium": 1000,
+    "Karaiskakis Stadium": 1000,
+    "Stadion Kantrida": 1000,
+    "Stadion Šubićevac": 1000,
+    "Stadion Stanovi": 1000,
+    "Stade Geoffroy-Guichard": 1000,
+    "Estadio Alberto J. Armando": 1000,
+    "Estádio do Morumbi": 1000,
+    "Estadio José Amalfitani": 1000,
+    "Neo Química Arena": 1000,
+    "Stadion Gerhard Hanappi": 1000
    }
   }
  ]
