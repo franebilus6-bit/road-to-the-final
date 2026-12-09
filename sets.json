@@ -3477,5 +3477,186 @@
     "Stadion Gerhard Hanappi": 1000
    }
   }
+ ],
+ "2026-12-10": [
+  {
+   "type": "player",
+   "title": "Player in Greece's Euro 2004-winning squad",
+   "rule": "The full 23-man squad Greece named for Euro 2004 in Portugal, including players who did not play a minute.",
+   "a": {
+    "Antonios Nikopolidis": 140673,
+    "Giourkas Seitaridis": 99340,
+    "Stelios Venetidis": 22950,
+    "Nikos Dabizas": 119660,
+    "Traianos Dellas": 160977,
+    "Angelos Basinas": 104107,
+    "Theodoros Zagorakis": 373969,
+    "Stelios Giannakopoulos": 163622,
+    "Angelos Charisteas": 393508,
+    "Vasilios Tsiartas": 70561,
+    "Demis Nikolaidis": 129226,
+    "Kostas Chalkias": 45602,
+    "Fanis Katergiannakis": 27855,
+    "Takis Fyssas": 79571,
+    "Zisis Vryzas": 78492,
+    "Pantelis Kafes": 36460,
+    "Georgios Georgiadis": 38660,
+    "Giannis Goumas": 30178,
+    "Michalis Kapsis": 48866,
+    "Giorgos Karagounis": 390157,
+    "Kostas Katsouranis": 151974,
+    "Dimitrios Papadopoulos": 52189,
+    "Vasilios Lakis": 23347
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player with 50+ Champions League goals",
+   "rule": "All-time European Cup/Champions League goals in the main competition (qualifying rounds not counted), as of 9 December 2026.",
+   "a": {
+    "Cristiano Ronaldo": 85085416,
+    "Lionel Messi": 72708936,
+    "Robert Lewandowski": 15147457,
+    "Karim Benzema": 13228782,
+    "Kylian Mbappé": 39627548,
+    "Raúl": 2793503,
+    "Erling Haaland": 38315469,
+    "Harry Kane": 24273104,
+    "Thomas Müller": 6798460,
+    "Ruud van Nistelrooy": 5652884,
+    "Mohamed Salah": 16953722,
+    "Thierry Henry": 12773832
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player with 10+ World Cup goals",
+   "rule": "Goals at World Cup finals tournaments only (no qualifiers), 1930 to 2026 inclusive.",
+   "a": {
+    "Kylian Mbappé": 39627548,
+    "Lionel Messi": 72708936,
+    "Miroslav Klose": 3411638,
+    "Ronaldo (Brazil)": 17117979,
+    "Gerd Müller": 2523994,
+    "Harry Kane": 24273104,
+    "Just Fontaine": 1393519,
+    "Pelé": 18461923,
+    "Sándor Kocsis": 522933,
+    "Jürgen Klinsmann": 2562995,
+    "Cristiano Ronaldo": 85085416,
+    "Helmut Rahn": 178931,
+    "Gary Lineker": 6626315,
+    "Gabriel Batistuta": 2857766,
+    "Teófilo Cubillas": 337368,
+    "Thomas Müller": 6798460,
+    "Grzegorz Lato": 293596
+   }
+  },
+  {
+   "type": "player",
+   "title": "PFA Young Player of the Year winner since 2000",
+   "rule": "PFA = Professional Footballers' Association, the English players' union; its young player award is voted by fellow players. Seasons 2000/01 to 2025/26.",
+   "a": {
+    "Steven Gerrard": 7343767,
+    "Craig Bellamy": 1789302,
+    "Jermaine Jenas": 1770919,
+    "Scott Parker": 2582476,
+    "Wayne Rooney": 12213622,
+    "Cristiano Ronaldo": 85085416,
+    "Cesc Fàbregas": 5528991,
+    "Ashley Young": 3362998,
+    "James Milner": 5623764,
+    "Jack Wilshere": 2526610,
+    "Kyle Walker": 5637866,
+    "Gareth Bale": 10100146,
+    "Eden Hazard": 7884245,
+    "Harry Kane": 24273104,
+    "Dele Alli": 6928468,
+    "Leroy Sané": 3526160,
+    "Raheem Sterling": 8727012,
+    "Trent Alexander-Arnold": 5943991,
+    "Phil Foden": 7884178,
+    "Bukayo Saka": 9493396,
+    "Cole Palmer": 9013089,
+    "Morgan Rogers": 3405292,
+    "Nico O'Reilly": 1675229
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that played in a UEFA Youth League final",
+   "rule": "Winners and runners-up of the under-19 UEFA Youth League, 2013/14 to 2025/26 (the 2020/21 edition was cancelled).",
+   "a": {
+    "Barcelona": 26356375,
+    "Benfica": 5669381,
+    "Chelsea": 26566270,
+    "Shakhtar Donetsk": 3071254,
+    "PSG": 13431001,
+    "Red Bull Salzburg": 3542211,
+    "Porto": 4302880,
+    "Real Madrid": 28891662,
+    "AZ Alkmaar": 2289351,
+    "Hajduk Split": 1383394,
+    "Olympiacos": 4137285,
+    "Milan": 6743685,
+    "Trabzonspor": 2297147,
+    "Club Brugge": 2202202
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played in a Confederations Cup final",
+   "rule": "Winners and runners-up of every final, including the 1992 and 1995 King Fahd Cup editions, up to the last tournament in 2017.",
+   "a": {
+    "Argentina": 17360569,
+    "Saudi Arabia": 3159831,
+    "Denmark": 2979464,
+    "Brazil": 14872978,
+    "Australia": 3950375,
+    "Mexico": 6067598,
+    "France": 12481809,
+    "Japan": 5706153,
+    "Cameroon": 2476649,
+    "USA": 9000408,
+    "Spain": 11605926,
+    "Germany": 10049029,
+    "Chile": 1739506
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Winner of FIFA's men's coach of the year award",
+   "rule": "FIFA World Coach of the Year (2010–2015) and The Best FIFA Men's Coach (2016–2025); the 2026 award has not been presented yet.",
+   "a": {
+    "José Mourinho": 15410684,
+    "Pep Guardiola": 15948138,
+    "Vicente del Bosque": 1204198,
+    "Jupp Heynckes": 989331,
+    "Joachim Löw": 1565013,
+    "Luis Enrique": 6657904,
+    "Claudio Ranieri": 2476291,
+    "Zinédine Zidane": 13868893,
+    "Didier Deschamps": 3938682,
+    "Jürgen Klopp": 10557532,
+    "Thomas Tuchel": 8328448,
+    "Lionel Scaloni": 4201562,
+    "Carlo Ancelotti": 12622773
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year England reached a World Cup or Euro semi-final",
+   "rule": "Men's World Cup and European Championship only, up to the 2026 World Cup; use the tournament's name year (Euro 2020, played in 2021, is 2020).",
+   "a": {
+    "1966": 4180997,
+    "1968": 290964,
+    "1990": 5426250,
+    "1996": 1984521,
+    "2018": 30000000,
+    "2020": 1156404,
+    "2024": 12000000,
+    "2026": 76957637
+   }
+  }
  ]
 }
