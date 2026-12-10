@@ -3668,5 +3668,196 @@
     "2026": 76957637
    }
   }
+ ],
+ "2026-12-11": [
+  {
+   "type": "player",
+   "title": "Player in Spain's 2010 World Cup-winning squad",
+   "rule": "The full 23-man squad Spain named for the 2010 World Cup in South Africa, including players who did not play a minute.",
+   "a": {
+    "Iker Casillas": 3578821,
+    "Raúl Albiol": 739590,
+    "Gerard Piqué": 10812482,
+    "Carlos Marchena": 203227,
+    "Carles Puyol": 2343572,
+    "Andrés Iniesta": 5697014,
+    "David Villa": 2870697,
+    "Xavi": 6500000,
+    "Fernando Torres": 4986814,
+    "Cesc Fàbregas": 5528991,
+    "Joan Capdevila": 605812,
+    "Víctor Valdés": 1299001,
+    "Juan Mata": 3667474,
+    "Xabi Alonso": 8961736,
+    "Sergio Ramos": 8734208,
+    "Sergio Busquets": 3784984,
+    "Álvaro Arbeloa": 2251774,
+    "Pedro": 3200000,
+    "Fernando Llorente": 743422,
+    "Javi Martínez": 830277,
+    "David Silva": 2744030,
+    "Jesús Navas": 2014353,
+    "Pepe Reina": 1815084
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player whose transfer set a new world record fee",
+   "rule": "Every player whose move broke the world transfer record, from Johan Cruyff's move to Barcelona (1973) up to today. Neymar's 2017 move to PSG is still the record. Diego Maradona and Ronaldo (Brazil) did it twice but count once.",
+   "a": {
+    "Johan Cruyff": 6002085,
+    "Giuseppe Savoldi": 50176,
+    "Paolo Rossi": 1222873,
+    "Diego Maradona": 16528048,
+    "Ruud Gullit": 3408209,
+    "Enzo Scifo": 328107,
+    "Roberto Baggio": 3924036,
+    "Jean-Pierre Papin": 1104347,
+    "Gianluca Vialli": 2207090,
+    "Gianluigi Lentini": 258667,
+    "Ronaldo (Brazil)": 17117979,
+    "Alan Shearer": 24273104,
+    "Denílson": 547752,
+    "Christian Vieri": 1642744,
+    "Hernán Crespo": 2072036,
+    "Luís Figo": 4295477,
+    "Zinédine Zidane": 13868893,
+    "Kaká": 6721887,
+    "Cristiano Ronaldo": 85085416,
+    "Gareth Bale": 10100146,
+    "Paul Pogba": 9139739,
+    "Neymar": 26403550
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who played for both Chelsea and Real Madrid",
+   "rule": "Senior first-team spells at both clubs, loans included, up to today (Marc Cucurella joined Real Madrid in 2026). Youth and Real Madrid Castilla spells do not count.",
+   "a": {
+    "Arjen Robben": 3368044,
+    "Claude Makélélé": 1760020,
+    "Eden Hazard": 7884245,
+    "Mateo Kovačić": 3145127,
+    "Thibaut Courtois": 6178648,
+    "Álvaro Morata": 5194222,
+    "Lassana Diarra": 991511,
+    "Michael Essien": 1499665,
+    "Ricardo Carvalho": 1085310,
+    "Antonio Rüdiger": 4751291,
+    "Kepa Arrizabalaga": 3300792,
+    "Gonzalo Higuaín": 3132103,
+    "Samuel Eto'o": 4786103,
+    "Christian Panucci": 406961,
+    "Geremi": 362582,
+    "Nicolas Anelka": 3399992,
+    "Marcos Alonso": 2424309,
+    "Marc Cucurella": 5653925
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who lost a Champions League final",
+   "rule": "Head coach of the losing team in a Champions League final, 1993 to 2026 (older European Cup finals don't count). Assistants don't count.",
+   "a": {
+    "Fabio Capello": 1707202,
+    "Johan Cruyff": 6002085,
+    "Louis van Gaal": 2857691,
+    "Marcello Lippi": 776550,
+    "Ottmar Hitzfeld": 397302,
+    "Héctor Cúper": 390004,
+    "Klaus Toppmöller": 121645,
+    "Didier Deschamps": 3938682,
+    "Carlo Ancelotti": 12622773,
+    "Arsène Wenger": 3894448,
+    "Rafael Benítez": 3194607,
+    "Avram Grant": 720945,
+    "Alex Ferguson": 8494944,
+    "Jupp Heynckes": 989331,
+    "Jürgen Klopp": 10557532,
+    "Diego Simeone": 4863084,
+    "Massimiliano Allegri": 1697688,
+    "Mauricio Pochettino": 7169439,
+    "Thomas Tuchel": 8328448,
+    "Pep Guardiola": 15948138,
+    "Simone Inzaghi": 3365094,
+    "Edin Terzić": 455495,
+    "Mikel Arteta": 9575290
+   }
+  },
+  {
+   "type": "country",
+   "title": "National team coached by Carlos Queiroz",
+   "rule": "Senior national teams he has been head coach of, up to today (Ghana at the 2026 World Cup included). Youth teams don't count; Iran counts once.",
+   "a": {
+    "Portugal": 10316924,
+    "United Arab Emirates": 1117387,
+    "South Africa": 2233824,
+    "Iran": 3557528,
+    "Colombia": 3193976,
+    "Egypt": 3514597,
+    "Qatar": 3350777,
+    "Oman": 1248561,
+    "Ghana": 3176603
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a non-European player won the Ballon d'Or",
+   "rule": "Judged by the winner's national team; includes the FIFA Ballon d'Or years 2010–2015; not awarded in 2020. Di Stéfano (1957, 1959) and Sívori (1961) won as Spain and Italy internationals, so those years don't count.",
+   "a": {
+    "1995": 270161,
+    "1997": 249715,
+    "1999": 343996,
+    "2002": 9880132,
+    "2005": 1705521,
+    "2007": 360846,
+    "2009": 1067326,
+    "2010": 11954308,
+    "2011": 999454,
+    "2012": 20000000,
+    "2015": 923396,
+    "2019": 3000000,
+    "2021": 5000000,
+    "2023": 30000000
+   }
+  },
+  {
+   "type": "club",
+   "title": "London club that has played in the Premier League",
+   "rule": "Clubs based in Greater London that played at least one Premier League season, 1992/93 to 2026/27. Wimbledon means the old Wimbledon FC (1992–2000). Watford is outside London.",
+   "a": {
+    "Arsenal": 24736609,
+    "Chelsea": 26566270,
+    "Tottenham": 17865772,
+    "West Ham": 9065925,
+    "Crystal Palace": 8618667,
+    "Fulham": 5769870,
+    "Brentford": 5594263,
+    "Queens Park Rangers": 3445038,
+    "Charlton": 2434059,
+    "Wimbledon": 1399219
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Stadium where England played a home match while Wembley was rebuilt",
+   "rule": "England's 34 'home' games between February 2001 and February 2007 were played around the country while the new Wembley was built. Name the grounds used.",
+   "a": {
+    "Old Trafford": 2518312,
+    "Villa Park": 1058778,
+    "Anfield": 2294465,
+    "St James' Park": 1099650,
+    "Etihad Stadium": 2379342,
+    "Pride Park": 347394,
+    "White Hart Lane": 871110,
+    "Elland Road": 738610,
+    "St Mary's Stadium": 433437,
+    "Boleyn Ground": 805887,
+    "Stadium of Light": 842792,
+    "King Power Stadium": 489799,
+    "Riverside Stadium": 347224,
+    "Portman Road": 464301
+   }
+  }
  ]
 }
