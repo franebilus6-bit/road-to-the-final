@@ -4050,5 +4050,124 @@
     "Pau Cubarsí": 2384932
    }
   }
+ ],
+ "2026-12-13": [
+  {
+   "type": "player",
+   "title": "Premier League Golden Glove winner",
+   "rule": "Goalkeeper who won the award for the most clean sheets (matches without conceding) in a Premier League season, 2004/05 to 2025/26. Shared winners count.",
+   "a": {
+    "Petr Čech": 2538873,
+    "Pepe Reina": 1815084,
+    "Edwin van der Sar": 2602648,
+    "Joe Hart": 3443996,
+    "Wojciech Szczęsny": 3520587,
+    "Thibaut Courtois": 6178648,
+    "David de Gea": 5959556,
+    "Alisson": 3272109,
+    "Ederson": 2889016,
+    "David Raya": 3639784,
+    "Matz Sels": 665742
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that finished in the Premier League top four since 2016/17",
+   "rule": "Finished 1st to 4th in the final Premier League table in any season from 2016/17 to 2025/26.",
+   "a": {
+    "Chelsea": 26566270,
+    "Tottenham": 17865772,
+    "Manchester City": 26274079,
+    "Liverpool": 26449840,
+    "Manchester United": 34479376,
+    "Arsenal": 24736609,
+    "Newcastle United": 11435012,
+    "Aston Villa": 10900775
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who coached in both a World Cup final and a European Cup or Champions League final",
+   "rule": "Head coach of a team in a men's World Cup final and, at any time, of a club in a European Cup or Champions League final. Winning or losing both count.",
+   "a": {
+    "Rinus Michels": 627901,
+    "Ernst Happel": 247843,
+    "Arrigo Sacchi": 815507,
+    "Marcello Lippi": 776550,
+    "Vicente del Bosque": 1204198,
+    "Didier Deschamps": 3938682
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that has been No. 1 in the FIFA men's world ranking",
+   "rule": "Any nation that topped the FIFA men's world ranking at any point since it began in 1992.",
+   "a": {
+    "Germany": 10049029,
+    "Italy": 7469126,
+    "Brazil": 14872978,
+    "Spain": 11605926,
+    "Netherlands": 7393955,
+    "Argentina": 17360569,
+    "France": 12481809,
+    "Belgium": 5371419
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored a hat-trick for England since 2000",
+   "rule": "Three or more goals in one match for the England men's senior team, from 1 January 2000 to today. Friendlies count.",
+   "a": {
+    "Michael Owen": 7327750,
+    "Peter Crouch": 5493621,
+    "Theo Walcott": 3011617,
+    "Jermain Defoe": 2732806,
+    "Harry Kane": 24273104,
+    "Raheem Sterling": 8727012,
+    "Bukayo Saka": 9493396
+   }
+  },
+  {
+   "type": "club",
+   "title": "European Cup or Champions League winner that was later relegated",
+   "rule": "Club relegated from its country's top division at any time after its first European Cup or Champions League title, on the pitch or as a punishment.",
+   "a": {
+    "Manchester United": 34479376,
+    "Aston Villa": 10900775,
+    "Nottingham Forest": 9981734,
+    "Hamburger SV": 2397346,
+    "Marseille": 4795797,
+    "Juventus": 6054007,
+    "Milan": 6743685
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation Spain played at the 2026 World Cup",
+   "rule": "All eight opponents on Spain's way to the 2026 title: three group matches, then round of 32 to the final.",
+   "a": {
+    "Cape Verde": 3164621,
+    "Saudi Arabia": 3159831,
+    "Uruguay": 5020822,
+    "Austria": 2191420,
+    "Portugal": 10316924,
+    "Belgium": 5371419,
+    "France": 12481809,
+    "Argentina": 17360569
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year the defending champion went out in the World Cup group stage",
+   "rule": "World Cup at which the holders were eliminated in the first round (first group stage), up to 2026.",
+   "a": {
+    "1950": 2560854,
+    "1966": 4180997,
+    "2002": 9880132,
+    "2010": 11954308,
+    "2014": 13379989,
+    "2018": 30000000
+   }
+  }
  ]
 }
