@@ -3859,5 +3859,196 @@
     "Portman Road": 464301
    }
   }
+ ],
+ "2026-12-12": [
+  {
+   "type": "player",
+   "title": "Player who played for both PSG and Barcelona",
+   "rule": "First-team competitive matches for both clubs count (youth and B teams don't).",
+   "a": {
+    "Ronaldinho": 12756554,
+    "Neymar": 26403550,
+    "Lionel Messi": 72708936,
+    "Zlatan Ibrahimović": 19909761,
+    "Dani Alves": 5728685,
+    "Maxwell": 560398,
+    "Lucas Digne": 1796855,
+    "Ludovic Giuly": 539301,
+    "Ousmane Dembélé": 8695560,
+    "Rafinha Alcântara": 700000,
+    "Juan Pablo Sorín": 310255,
+    "Frédéric Déhu": 39649,
+    "Thiago Motta": 2031462
+   }
+  },
+  {
+   "type": "player",
+   "title": "Golden Foot award winner",
+   "rule": "Men's Golden Foot, the Monaco award for a player's career and personality (since 2003; a player can win it only once).",
+   "a": {
+    "Roberto Baggio": 3924036,
+    "Pavel Nedvěd": 1682280,
+    "Andriy Shevchenko": 3206654,
+    "Ronaldo (Brazil)": 17117979,
+    "Alessandro Del Piero": 2792550,
+    "Roberto Carlos": 3916668,
+    "Ronaldinho": 12756554,
+    "Francesco Totti": 3311004,
+    "Ryan Giggs": 4627624,
+    "Zlatan Ibrahimović": 19909761,
+    "Didier Drogba": 5755755,
+    "Andrés Iniesta": 5697014,
+    "Samuel Eto'o": 4786103,
+    "Gianluigi Buffon": 5816461,
+    "Iker Casillas": 3578821,
+    "Edinson Cavani": 4525572,
+    "Luka Modrić": 12440344,
+    "Cristiano Ronaldo": 85085416,
+    "Mohamed Salah": 16953722,
+    "Robert Lewandowski": 15147457,
+    "Lautaro Martínez": 4614901,
+    "Antoine Griezmann": 8352524
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Ballon d'Or winner who later worked as a head coach",
+   "rule": "Men's Ballon d'Or winners who were later head coach or manager of a club or national team (caretaker spells count).",
+   "a": {
+    "Stanley Matthews": 1401568,
+    "Alfredo Di Stéfano": 3238505,
+    "Luis Suárez (Spain)": 1017552,
+    "Omar Sívori": 344170,
+    "Josef Masopust": 252318,
+    "Bobby Charlton": 4758363,
+    "Johan Cruyff": 6002085,
+    "Franz Beckenbauer": 4076245,
+    "Oleg Blokhin": 549050,
+    "Allan Simonsen": 377417,
+    "Kevin Keegan": 4802959,
+    "Michel Platini": 2448061,
+    "Ruud Gullit": 3408209,
+    "Marco van Basten": 3242591,
+    "Lothar Matthäus": 2368901,
+    "Jean-Pierre Papin": 1104347,
+    "Hristo Stoichkov": 1992575,
+    "Matthias Sammer": 839635,
+    "Zinédine Zidane": 13868893,
+    "Andriy Shevchenko": 3206654,
+    "Fabio Cannavaro": 2998119
+   }
+  },
+  {
+   "type": "country",
+   "title": "UEFA nation that has never played at a World Cup or a Euro",
+   "rule": "Current UEFA members whose national team has never reached the finals of either tournament under its own name (up to the 2026 World Cup).",
+   "a": {
+    "Andorra": 566030,
+    "Armenia": 918382,
+    "Azerbaijan": 668834,
+    "Belarus": 544566,
+    "Cyprus": 612195,
+    "Estonia": 1248561,
+    "Faroe Islands": 686804,
+    "Gibraltar": 868268,
+    "Kazakhstan": 752370,
+    "Kosovo": 1032909,
+    "Liechtenstein": 664936,
+    "Lithuania": 602742,
+    "Luxembourg": 855900,
+    "Malta": 692899,
+    "Moldova": 572532,
+    "Montenegro": 766266,
+    "San Marino": 1567559
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that knocked Real Madrid out of the Champions League since 2010",
+   "rule": "Every Champions League knockout tie Real Madrid lost from 2010 to 2026.",
+   "a": {
+    "Lyon": 3955657,
+    "Barcelona": 26356375,
+    "Bayern Munich": 15277923,
+    "Borussia Dortmund": 9390545,
+    "Juventus": 6054007,
+    "Ajax": 6981366,
+    "Manchester City": 26274079,
+    "Chelsea": 26566270,
+    "Arsenal": 24736609
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a club from outside the top-five leagues won the European Cup or Champions League",
+   "rule": "Top-five leagues = England, Spain, Italy, Germany, France. Winners like Benfica, Celtic, Ajax, Porto or Red Star count.",
+   "a": {
+    "1961": 112673,
+    "1962": 125836,
+    "1967": 266456,
+    "1970": 137452,
+    "1971": 133935,
+    "1972": 507929,
+    "1973": 105104,
+    "1986": 294578,
+    "1987": 185380,
+    "1988": 163100,
+    "1991": 317792,
+    "1995": 270161,
+    "2004": 818927
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club in the 2026/27 Serie A",
+   "rule": "The 20 clubs playing in Italy's top flight this season.",
+   "a": {
+    "Atalanta": 2806519,
+    "Bologna": 1486324,
+    "Cagliari": 1451720,
+    "Como": 4473616,
+    "Fiorentina": 3840111,
+    "Frosinone": 836443,
+    "Genoa": 1290628,
+    "Inter": 11623850,
+    "Juventus": 6054007,
+    "Lazio": 2249988,
+    "Lecce": 732168,
+    "Milan": 6743685,
+    "Monza": 801868,
+    "Napoli": 4034728,
+    "Parma": 2169572,
+    "Roma": 3848250,
+    "Sassuolo": 998891,
+    "Torino": 996492,
+    "Udinese": 1947663,
+    "Venezia": 899961
+   }
+  },
+  {
+   "type": "player",
+   "title": "FIFA World Cup Best Young Player",
+   "rule": "Best young player of each World Cup, 1958–2026 (FIFA's list, including the retroactive winners before 2006).",
+   "a": {
+    "Pelé": 18461923,
+    "Flórián Albert": 279179,
+    "Franz Beckenbauer": 4076245,
+    "Teófilo Cubillas": 337368,
+    "Władysław Żmuda": 74185,
+    "Antonio Cabrini": 205686,
+    "Manuel Amoros": 163620,
+    "Enzo Scifo": 328107,
+    "Robert Prosinečki": 689064,
+    "Marc Overmars": 1009670,
+    "Michael Owen": 7327750,
+    "Landon Donovan": 3289848,
+    "Lukas Podolski": 2452495,
+    "Thomas Müller": 6798460,
+    "Paul Pogba": 9139739,
+    "Kylian Mbappé": 39627548,
+    "Enzo Fernández": 6449620,
+    "Pau Cubarsí": 2384932
+   }
+  }
  ]
 }
