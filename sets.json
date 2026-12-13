@@ -4169,5 +4169,184 @@
     "2018": 30000000
    }
   }
+ ],
+ "2026-12-14": [
+  {
+   "type": "player",
+   "title": "Player who played for both Everton and Liverpool",
+   "rule": "Competitive first-team appearances for both clubs, any era (e.g. Peter Beardsley, Conor Coady). Being on a club's books without playing doesn't count.",
+   "a": {
+    "Gary Ablett": 218597,
+    "Nick Barmby": 364296,
+    "Peter Beardsley": 1068244,
+    "David Burrows": 68625,
+    "Edgar Chadwick": 11483,
+    "Dick Forshaw": 4978,
+    "Don Hutchison": 322242,
+    "David Johnson (born 1951)": 220480,
+    "Tommy Johnson (born 1901)": 25679,
+    "Bill Lacey": 13113,
+    "Steve McMahon": 300936,
+    "Abel Xavier": 311057,
+    "Arthur Berry": 9862,
+    "Conor Coady": 1765772,
+    "Abe Hartley": 2662,
+    "Dave Hickson": 27984,
+    "Neil McBain": 13175,
+    "Frank Mitchell": 1354,
+    "Johnny Morrissey": 35014,
+    "Kevin Sheedy": 174383,
+    "Fred Geary": 9632,
+    "Tom Gracie": 5290,
+    "Andrew Hannah": 22495,
+    "Duncan McLean": 1000,
+    "David Murray": 1253,
+    "Jimmy Payne": 3000,
+    "Harold Uren": 3449,
+    "Sander Westerveld": 229495,
+    "Patrick Gordon": 2503,
+    "Billy Hartill": 3219,
+    "Tony McNamara": 3185,
+    "Don Sloan": 1380,
+    "John Whitehead": 1256,
+    "Tom Wyllie": 2201
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won both the Copa Libertadores and the Champions League",
+   "rule": "Member of the title-winning squad in both the Copa Libertadores (South America's club championship) and the European Cup/Champions League, any order, up to the 2026 editions.",
+   "a": {
+    "Juan Pablo Sorín": 310255,
+    "Roque Júnior": 267423,
+    "Cafu": 2525034,
+    "Dida": 944747,
+    "Carlos Tevez": 3766712,
+    "Walter Samuel": 697894,
+    "Ronaldinho": 12756554,
+    "Neymar": 26403550,
+    "Danilo": 1774693,
+    "Rafinha (Bayern/Flamengo)": 386235,
+    "Ramires": 880678,
+    "Willy Caballero": 841069,
+    "David Luiz": 3155845,
+    "Julián Álvarez": 1384663,
+    "Marcelo": 4167954,
+    "Jorginho": 3937772
+   }
+  },
+  {
+   "type": "coach",
+   "title": "World Cup winner as a player who later coached a nation at a World Cup",
+   "rule": "Was in a World Cup-winning squad, then was head coach at a later men's World Cup finals tournament (1930–2026).",
+   "a": {
+    "Mário Zagallo": 905584,
+    "Didi": 386666,
+    "Jack Charlton": 1411812,
+    "Franz Beckenbauer": 4076245,
+    "Berti Vogts": 357629,
+    "Daniel Passarella": 712626,
+    "Ricardo La Volpe": 187594,
+    "Diego Maradona": 16528048,
+    "Rudi Völler": 1084811,
+    "Jürgen Klinsmann": 2562995,
+    "Dunga": 849505,
+    "Didier Deschamps": 3938682,
+    "Fabio Cannavaro": 2998119,
+    "Giovanni Ferrari": 80659,
+    "Alfredo Foni": 26206
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that lost a World Cup penalty shoot-out",
+   "rule": "Men's World Cup finals, 1982–2026, any knockout round. Yugoslavia (1990) counts as Yugoslavia; West Germany never lost one, Germany lost in 2026.",
+   "a": {
+    "France": 12481809,
+    "Brazil": 14872978,
+    "Mexico": 6067598,
+    "Spain": 11605926,
+    "Romania": 1787077,
+    "Yugoslavia": 919970,
+    "Italy": 7469126,
+    "England": 15542162,
+    "Republic of Ireland": 2950535,
+    "Ghana": 3176603,
+    "Japan": 5706153,
+    "Switzerland": 3398547,
+    "Germany": 10049029,
+    "Chile": 1739506,
+    "Greece": 2163898,
+    "Netherlands": 7393955,
+    "Costa Rica": 1764287,
+    "Argentina": 17360569,
+    "Colombia": 3193976,
+    "Denmark": 2979464,
+    "Russia": 2001444,
+    "Australia": 3950375
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation whose club played in a European Cup or Champions League final",
+   "rule": "Winners or runners-up, 1956–2026. Count the club's country: Yugoslav clubs (Partizan, Red Star) = Serbia, West German clubs = Germany, Monaco counts as France.",
+   "a": {
+    "England": 15542162,
+    "Spain": 11605926,
+    "Italy": 7469126,
+    "Germany": 10049029,
+    "France": 12481809,
+    "Portugal": 10316924,
+    "Netherlands": 7393955,
+    "Scotland": 3590898,
+    "Serbia": 2763359,
+    "Greece": 2163898,
+    "Belgium": 5371419,
+    "Sweden": 1882651,
+    "Romania": 1787077
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that has played in every Premier League season",
+   "rule": "Ever-present in the top flight from 1992/93 up to and including 2026/27.",
+   "a": {
+    "Arsenal": 24736609,
+    "Chelsea": 26566270,
+    "Everton": 8313707,
+    "Liverpool": 26449840,
+    "Manchester United": 34479376,
+    "Tottenham": 17865772
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Football stadium that has hosted an NFL regular-season game",
+   "rule": "American football's NFL games abroad, up to the 2026 season. Football (soccer) grounds only: Twickenham, Croke Park, the MCG and Toronto's Rogers Centre don't count.",
+   "a": {
+    "Wembley": 5983029,
+    "Tottenham Hotspur Stadium": 2671801,
+    "Allianz Arena": 1610088,
+    "Deutsche Bank Park Frankfurt": 844687,
+    "Estadio Azteca": 2762820,
+    "Neo Química Arena": 600000,
+    "Santiago Bernabéu": 2684642,
+    "Olympiastadion (Berlin)": 1737856,
+    "Maracanã": 1695652,
+    "Stade de France": 2414542
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year the World Cup winner lost a group-stage match",
+   "rule": "The champion lost at least one match in a group round (including the second group rounds of 1974–1982), 1930–2026.",
+   "a": {
+    "1954": 2299927,
+    "1974": 3116479,
+    "1978": 472756,
+    "2010": 11954308,
+    "2022": 64220006
+   }
+  }
  ]
 }
