@@ -4348,5 +4348,186 @@
     "2022": 64220006
    }
   }
+ ],
+ "2026-12-15": [
+  {
+   "type": "player",
+   "title": "Footballer of the Year in Germany since 2000",
+   "rule": "The German 'Fußballer des Jahres' award (kicker/VDS sports journalists' vote, men), winners from 2000 to 2026. Non-German players at Bundesliga clubs are eligible.",
+   "a": {
+    "Oliver Kahn": 2269062,
+    "Michael Ballack": 2044089,
+    "Aílton": 196573,
+    "Miroslav Klose": 3411638,
+    "Mario Gómez": 1124420,
+    "Franck Ribéry": 3209889,
+    "Grafite": 322591,
+    "Arjen Robben": 3368044,
+    "Manuel Neuer": 5349253,
+    "Marco Reus": 3619502,
+    "Bastian Schweinsteiger": 2494286,
+    "Kevin De Bruyne": 10088440,
+    "Jérôme Boateng": 1882776,
+    "Philipp Lahm": 1532989,
+    "Toni Kroos": 6460399,
+    "Robert Lewandowski": 15147457,
+    "Christopher Nkunku": 3811871,
+    "İlkay Gündoğan": 5441743,
+    "Florian Wirtz": 3886275,
+    "Harry Kane": 24273104
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who played for both Arsenal and Tottenham",
+   "rule": "Senior competitive appearances for both North London clubs, in either order, since 1919. Youth-only, trial or friendly-only spells don't count.",
+   "a": {
+    "Jimmy Brain": 14625,
+    "Laurie Brown": 20882,
+    "David Jenkins": 9172,
+    "Rohan Ricketts": 98893,
+    "David Bentley": 870063,
+    "William Gallas": 920357,
+    "Emmanuel Adebayor": 2425358,
+    "George Hunt": 11941,
+    "Freddie Cox": 9858,
+    "Vic Groves": 17691,
+    "Jimmy Robertson": 30162,
+    "Steve Walford": 22231,
+    "Willie Young": 118744,
+    "Pat Jennings": 623149,
+    "Sol Campbell": 2147950
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player in the UEFA Team of the Tournament at Euro 2024",
+   "rule": "The official best XI of Euro 2024 (Germany), chosen by UEFA's technical observers: 1 goalkeeper, 4 defenders, 3 midfielders, 3 forwards.",
+   "a": {
+    "Mike Maignan": 2132897,
+    "Kyle Walker": 5637866,
+    "Manuel Akanji": 2587260,
+    "William Saliba": 3981027,
+    "Marc Cucurella": 5653925,
+    "Dani Olmo": 4158604,
+    "Rodri": 28000000,
+    "Fabián Ruiz": 2355499,
+    "Lamine Yamal": 27181955,
+    "Jamal Musiala": 7379392,
+    "Nico Williams": 6442812
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Head coach at three or more World Cups",
+   "rule": "Men's World Cup final tournaments 1930–2026, with any nation(s). A coach who took over during a tournament counts for that tournament.",
+   "a": {
+    "Carlos Alberto Parreira": 390913,
+    "Bora Milutinović": 364862,
+    "Carlos Queiroz": 2049902,
+    "Sepp Herberger": 118925,
+    "Helmut Schön": 151250,
+    "Walter Winterbottom": 165151,
+    "Henri Michel": 107526,
+    "Didier Deschamps": 3938682,
+    "Óscar Tabárez": 261226,
+    "Lajos Baróti": 16647,
+    "Mário Zagallo": 905584,
+    "Luiz Felipe Scolari": 1135629,
+    "Joachim Löw": 1565013,
+    "Marcelo Bielsa": 2639429,
+    "José Pékerman": 282624,
+    "Enzo Bearzot": 153401,
+    "Ignacio Trelles": 27991,
+    "Javier Aguirre": 1007652,
+    "Sven-Göran Eriksson": 3320792,
+    "Guy Thys": 34489,
+    "Roberto Martínez": 3251575,
+    "Lars Lagerbäck": 113138,
+    "Karl Rappan": 37073,
+    "Dick Advocaat": 1175887,
+    "Guus Hiddink": 965149,
+    "Gavriil Kachalin": 18459,
+    "Fernando Santos": 1040291,
+    "Hernán Darío Gómez": 113265,
+    "Zlatko Dalić": 686917,
+    "Hervé Renard": 2782831,
+    "Constantin Rădulescu": 17814,
+    "Luis Fernando Suárez": 136239
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that has played at 10 or more World Cups",
+   "rule": "Men's World Cup final tournaments 1930–2026 (2026 included), counted the FIFA way: Germany includes West Germany, Russia the Soviet Union, Serbia Yugoslavia, Czech Republic Czechoslovakia.",
+   "a": {
+    "Brazil": 14872978,
+    "Germany": 10049029,
+    "Argentina": 17360569,
+    "Italy": 7469126,
+    "Mexico": 6067598,
+    "Spain": 11605926,
+    "England": 15542162,
+    "France": 12481809,
+    "Belgium": 5371419,
+    "Uruguay": 5020822,
+    "Switzerland": 3398547,
+    "Sweden": 1882651,
+    "Serbia": 2763359,
+    "South Korea": 4522410,
+    "USA": 9000408,
+    "Netherlands": 7393955,
+    "Russia": 2001444,
+    "Czech Republic": 2052124
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club with 'City' in its name that has played in the Premier League",
+   "rule": "Any club whose name contains the word 'City' and that has played at least one Premier League season (1992/93–2026/27).",
+   "a": {
+    "Manchester City": 26274079,
+    "Leicester City": 8677352,
+    "Stoke City": 2526303,
+    "Hull City": 3271151,
+    "Swansea City": 2619592,
+    "Cardiff City": 2358787,
+    "Norwich City": 2958412,
+    "Coventry City": 4032317,
+    "Bradford City": 1612338,
+    "Birmingham City": 4090570
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a Premier League champion finished with 92 or more points",
+   "rule": "Give the calendar year in which the season ended (2017/18 = 2018). Premier League era only (from 1992/93).",
+   "a": {
+    "1994": 603437,
+    "2005": 1004602,
+    "2017": 1683727,
+    "2018": 1676195,
+    "2019": 1782973,
+    "2020": 2192010,
+    "2022": 4813332
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that qualified for the World Cup through an inter-confederation play-off since 2002",
+   "rule": "Winners of the intercontinental play-offs (between teams from different confederations) for the World Cups 2002–2026. 'Ireland' = Republic of Ireland.",
+   "a": {
+    "Ireland": 2950535,
+    "Uruguay": 5020822,
+    "Australia": 3950375,
+    "Trinidad and Tobago": 741507,
+    "New Zealand": 1244939,
+    "Mexico": 6067598,
+    "Peru": 1338667,
+    "Costa Rica": 1764287,
+    "DR Congo": 2389067,
+    "Iraq": 2011964
+   }
+  }
  ]
 }
