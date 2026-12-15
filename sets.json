@@ -4529,5 +4529,184 @@
     "Iraq": 2011964
    }
   }
+ ],
+ "2026-12-16": [
+  {
+   "type": "player",
+   "title": "Player who played for both Manchester United and Barcelona",
+   "rule": "Competitive first-team games for both clubs, in any order, up to today; loans count (Marcus Rashford's loan at Barcelona counts). Youth and B-team spells don't.",
+   "a": {
+    "Alexis Sánchez": 4879389,
+    "Gerard Piqué": 10812482,
+    "Henrik Larsson": 2452226,
+    "Jordi Cruyff": 1303977,
+    "Laurent Blanc": 1643366,
+    "Marcus Rashford": 10950308,
+    "Mark Hughes": 2249912,
+    "Memphis Depay": 6225869,
+    "Víctor Valdés": 1299001,
+    "Zlatan Ibrahimović": 19909761
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored three or more goals at the 2026 World Cup",
+   "rule": "Goals at the 2026 FIFA World Cup in Canada, Mexico and the USA (own goals and shoot-out penalties don't count). 28 players scored at least three.",
+   "a": {
+    "Kylian Mbappé": 39627548,
+    "Lionel Messi": 72708936,
+    "Jude Bellingham": 22901049,
+    "Erling Haaland": 38315469,
+    "Harry Kane": 24273104,
+    "Ousmane Dembélé": 8695560,
+    "Mikel Oyarzabal": 2604003,
+    "Vinícius Júnior": 10499485,
+    "Julián Quiñones": 2737725,
+    "Ismaïla Sarr": 1577339,
+    "Lautaro Martínez": 4614901,
+    "Charles De Ketelaere": 1645527,
+    "Romelu Lukaku": 10717636,
+    "Matheus Cunha": 3981530,
+    "Jonathan David": 3348978,
+    "Yoane Wissa": 1790141,
+    "Bukayo Saka": 9493396,
+    "Bradley Barcola": 2758654,
+    "Kai Havertz": 5761342,
+    "Deniz Undav": 2616981,
+    "Raúl Jiménez": 3036155,
+    "Ismael Saibari": 1213746,
+    "Brian Brobbey": 1847683,
+    "Cody Gakpo": 5042542,
+    "Elijah Just": 637736,
+    "Cristiano Ronaldo": 85085416,
+    "Johan Manzambi": 748611,
+    "Folarin Balogun": 7513891
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who played in both the 2022 and 2026 World Cup finals",
+   "rule": "Started or came on as a substitute in both finals: Argentina v France (2022, Lusail) and Spain v Argentina (2026, New Jersey). Unused substitutes don't count.",
+   "a": {
+    "Emiliano Martínez": 7981253,
+    "Gonzalo Montiel": 1200112,
+    "Cristian Romero": 859720,
+    "Nicolás Tagliafico": 1157057,
+    "Rodrigo De Paul": 3628053,
+    "Enzo Fernández": 6449620,
+    "Alexis Mac Allister": 9199843,
+    "Lionel Messi": 72708936,
+    "Julián Álvarez": 1384663,
+    "Nicolás Otamendi": 2649131,
+    "Leandro Paredes": 3190399,
+    "Nahuel Molina": 1210806
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club in the top 20 of the Deloitte Football Money League",
+   "rule": "The 2026 edition (published January 2026), which ranks clubs by total revenue in the 2024/25 season.",
+   "a": {
+    "Real Madrid": 28891662,
+    "Barcelona": 26356375,
+    "Bayern Munich": 15277923,
+    "PSG": 13431001,
+    "Liverpool": 26449840,
+    "Manchester City": 26274079,
+    "Arsenal": 24736609,
+    "Manchester United": 34479376,
+    "Tottenham": 17865772,
+    "Chelsea": 26566270,
+    "Inter": 11623850,
+    "Borussia Dortmund": 9390545,
+    "Atlético Madrid": 8180077,
+    "Aston Villa": 10900775,
+    "Milan": 6743685,
+    "Juventus": 6054007,
+    "Newcastle United": 11435012,
+    "VfB Stuttgart": 2325014,
+    "Benfica": 5669381,
+    "West Ham": 9065925
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Premier League manager right now",
+   "rule": "Head coach of one of the 20 Premier League clubs as of 15 December 2026 (permanent or interim).",
+   "a": {
+    "Mikel Arteta": 9575290,
+    "Unai Emery": 4668965,
+    "Marco Rose": 1236822,
+    "Keith Andrews": 1196506,
+    "Fabian Hürzeler": 1872039,
+    "Xabi Alonso": 8961736,
+    "Frank Lampard": 7733930,
+    "Thomas Frank": 2579533,
+    "David Moyes": 4023757,
+    "Álvaro Arbeloa": 2251774,
+    "Sergej Jakirović": 562227,
+    "Gary O'Neil": 1912635,
+    "Daniel Farke": 1741721,
+    "Andoni Iraola": 3576132,
+    "Enzo Maresca": 5273867,
+    "Mauricio Pochettino": 7169439,
+    "Matthias Jaissle": 1331035,
+    "Oliver Glasner": 2488873,
+    "Régis Le Bris": 876868,
+    "Roberto De Zerbi": 4648966
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation from outside South America that has played at the Copa América",
+   "rule": "CONMEBOL's Copa América is South America's championship; guest nations from other confederations have been invited since 1993. Every edition up to 2024.",
+   "a": {
+    "Mexico": 6067598,
+    "USA": 8955942,
+    "Canada": 4621902,
+    "Costa Rica": 1764287,
+    "Jamaica": 1685905,
+    "Panama": 1248561,
+    "Honduras": 1248561,
+    "Haiti": 1260734,
+    "Japan": 5706153,
+    "Qatar": 3350777
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that won its group at the 2026 World Cup",
+   "rule": "The 12 group winners (groups A to L) of the 2026 FIFA World Cup.",
+   "a": {
+    "Mexico": 6067598,
+    "Switzerland": 3398547,
+    "Brazil": 14872978,
+    "USA": 8955942,
+    "Germany": 10049029,
+    "Netherlands": 7393955,
+    "Belgium": 5371419,
+    "Spain": 11605926,
+    "France": 12481809,
+    "Argentina": 17360569,
+    "Colombia": 3193976,
+    "England": 15542162
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a World Cup final was an all-European match",
+   "rule": "Men's World Cup finals 1930–2026 in which both teams were European; West Germany and Czechoslovakia count. Type the year, e.g. 1966.",
+   "a": {
+    "1934": 2304658,
+    "1938": 2287736,
+    "1954": 2299927,
+    "1966": 4180997,
+    "1974": 3116479,
+    "1982": 4160912,
+    "2006": 9787648,
+    "2010": 11954308,
+    "2018": 30000000
+   }
+  }
  ]
 }
