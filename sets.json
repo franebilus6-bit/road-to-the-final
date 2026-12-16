@@ -4708,5 +4708,157 @@
     "2018": 30000000
    }
   }
+ ],
+ "2026-12-17": [
+  {
+   "type": "player",
+   "title": "Player who played for both Milan and Real Madrid",
+   "rule": "Senior competitive first-team appearances for both AC Milan and Real Madrid, loans included (youth and reserve teams don't count), up to December 2026.",
+   "a": {
+    "Kaká": 6721887,
+    "Ronaldo (Brazil)": 17117979,
+    "Clarence Seedorf": 2960271,
+    "David Beckham": 27903808,
+    "Robinho": 2927310,
+    "Christian Panucci": 406961,
+    "Fernando Redondo": 802767,
+    "Antonio Cassano": 905784,
+    "Gonzalo Higuaín": 3132103,
+    "Klaas-Jan Huntelaar": 1075008,
+    "Michael Essien": 1499665,
+    "Diego López": 232726,
+    "Emerson": 856235,
+    "Júlio César (defender)": 51422,
+    "Pablo García": 114618,
+    "Théo Hernandez": 2644806,
+    "Brahim Díaz": 4935622,
+    "Álvaro Morata": 5194222,
+    "Luka Jović": 2147466,
+    "Luka Modrić": 12440344
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored in a World Cup opening match since 1974",
+   "rule": "Goals in the single opening match of each World Cup from 1974 to 2026; own goals don't count (the 1974 and 1978 openers ended 0–0).",
+   "a": {
+    "Erwin Vandenbergh": 50412,
+    "Alessandro Altobelli": 200416,
+    "Nasko Sirakov": 94281,
+    "François Omam-Biyik": 117044,
+    "Jürgen Klinsmann": 2562995,
+    "César Sampaio": 130054,
+    "John Collins": 199717,
+    "Papa Bouba Diop": 672837,
+    "Philipp Lahm": 1532989,
+    "Miroslav Klose": 3411638,
+    "Torsten Frings": 284069,
+    "Paulo Wanchope": 328391,
+    "Siphiwe Tshabalala": 531176,
+    "Rafael Márquez": 1595871,
+    "Neymar": 26403550,
+    "Oscar": 2788526,
+    "Yury Gazinsky": 30609,
+    "Denis Cheryshev": 512653,
+    "Artem Dzyuba": 592277,
+    "Aleksandr Golovin": 620251,
+    "Enner Valencia": 2701663,
+    "Julián Quiñones": 2737725,
+    "Raúl Jiménez": 3036155
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored a golden goal at a World Cup or Euro",
+   "rule": "A golden goal was an extra-time goal that ended the match on the spot; it was used at the men's World Cup and Euro from 1996 to 2002. Silver goals (Euro 2004) don't count.",
+   "a": {
+    "Oliver Bierhoff": 576584,
+    "Laurent Blanc": 1643366,
+    "David Trezeguet": 1521395,
+    "Zinédine Zidane": 13868893,
+    "Henri Camara": 260882,
+    "Ahn Jung-hwan": 511279,
+    "İlhan Mansız": 134949
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that has won the English league and FA Cup double",
+   "rule": "Won the English top flight (First Division or Premier League) and the FA Cup in the same season, up to 2025/26.",
+   "a": {
+    "Preston North End": 2505846,
+    "Aston Villa": 10900775,
+    "Tottenham": 17865772,
+    "Arsenal": 24736609,
+    "Liverpool": 26449840,
+    "Manchester United": 34479376,
+    "Chelsea": 26566270,
+    "Manchester City": 26274079
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that won the World Cup third-place match",
+   "rule": "Winners of the match for third place from 1934 to 2026 (there was no such match in 1930 or 1950). West Germany counts as Germany.",
+   "a": {
+    "Germany": 10049029,
+    "Brazil": 14872978,
+    "Austria": 2191420,
+    "France": 12481809,
+    "Chile": 1739506,
+    "Portugal": 10316924,
+    "Poland": 3101884,
+    "Italy": 7469126,
+    "Sweden": 1882651,
+    "Croatia": 5411352,
+    "Turkey": 2941536,
+    "Netherlands": 7393955,
+    "Belgium": 5371419,
+    "England": 15542162
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played at every Euro from 1996 to 2024",
+   "rule": "Qualified for all eight European Championship final tournaments from Euro 1996 to Euro 2024.",
+   "a": {
+    "Germany": 10049029,
+    "Spain": 11605926,
+    "France": 12481809,
+    "Italy": 7469126,
+    "Portugal": 10316924,
+    "Czech Republic": 2052124
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager with 400+ Premier League matches",
+   "rule": "Premier League matches managed, all clubs combined, as of December 2026.",
+   "a": {
+    "Arsène Wenger": 3894448,
+    "Alex Ferguson": 8494944,
+    "David Moyes": 4023757,
+    "Harry Redknapp": 2121544,
+    "Sam Allardyce": 2364635,
+    "Steve Bruce": 1878190,
+    "Mark Hughes": 2249912,
+    "Roy Hodgson": 3092047
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a nation won the World Cup for the first time",
+   "rule": "World Cup years in which the champion won its first-ever title (1930–2026).",
+   "a": {
+    "1930": 4281733,
+    "1934": 2304658,
+    "1954": 2299927,
+    "1958": 2849094,
+    "1966": 4180997,
+    "1978": 472756,
+    "1998": 20000000,
+    "2010": 11954308
+   }
+  }
  ]
 }
