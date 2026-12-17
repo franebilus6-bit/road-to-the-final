@@ -4860,5 +4860,173 @@
     "2010": 11954308
    }
   }
+ ],
+ "2026-12-18": [
+  {
+   "type": "player",
+   "title": "Player who played for both Bayern Munich and Real Madrid",
+   "rule": "Senior first-team players of both clubs, any order, any era, up to December 2026. Youth and reserve teams (Bayern II, Real Madrid Castilla) do not count.",
+   "a": {
+    "Arjen Robben": 3368044,
+    "David Alaba": 3189588,
+    "Hamit Altıntop": 389715,
+    "James Rodríguez": 7333090,
+    "Paul Breitner": 440276,
+    "Toni Kroos": 6460399,
+    "Xabi Alonso": 8961736,
+    "Zé Roberto": 741931,
+    "Álvaro Odriozola": 519297
+   }
+  },
+  {
+   "type": "player",
+   "title": "FIFA Club World Cup Golden Ball winner",
+   "rule": "Best player of the FIFA Club World Cup (including the 2000 Club World Championship), every edition from 2000 to 2025. The Intercontinental Cup does not count.",
+   "a": {
+    "Edílson": 120727,
+    "Rogério Ceni": 1049991,
+    "Deco": 1766019,
+    "Kaká": 6721887,
+    "Wayne Rooney": 12213622,
+    "Lionel Messi": 72708936,
+    "Samuel Eto'o": 4786103,
+    "Cássio": 171400,
+    "Franck Ribéry": 3209889,
+    "Sergio Ramos": 8734208,
+    "Luis Suárez (Uruguay)": 11602987,
+    "Cristiano Ronaldo": 85085416,
+    "Luka Modrić": 12440344,
+    "Gareth Bale": 10100146,
+    "Mohamed Salah": 16953722,
+    "Robert Lewandowski": 15147457,
+    "Thiago Silva": 5378499,
+    "Vinícius Júnior": 10499485,
+    "Rodri": 28000000,
+    "Cole Palmer": 9013089
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player inducted into the Premier League Hall of Fame",
+   "rule": "Players inducted from the first class in 2021 up to December 2026. The two managers inducted (Ferguson, Wenger) do not count.",
+   "a": {
+    "Alan Shearer": 24273104,
+    "Thierry Henry": 12773832,
+    "Eric Cantona": 4221204,
+    "Roy Keane": 7283939,
+    "Frank Lampard": 7733930,
+    "Dennis Bergkamp": 2683234,
+    "Steven Gerrard": 7343767,
+    "David Beckham": 27903808,
+    "Wayne Rooney": 12213622,
+    "Patrick Vieira": 4098317,
+    "Sergio Agüero": 6423124,
+    "Didier Drogba": 5755755,
+    "Vincent Kompany": 4850580,
+    "Peter Schmeichel": 3283568,
+    "Paul Scholes": 3413799,
+    "Ian Wright": 6049351,
+    "Tony Adams": 2067381,
+    "Petr Čech": 2538873,
+    "Rio Ferdinand": 3891422,
+    "Ashley Cole": 3657502,
+    "Andy Cole": 2645272,
+    "John Terry": 3352266,
+    "Gary Neville": 4826631,
+    "Eden Hazard": 7884245,
+    "Sol Campbell": 2147950,
+    "Cesc Fàbregas": 5528991
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that was a member of the G-14",
+   "rule": "The G-14 was a group of Europe's leading clubs (1998–2008). Count the 14 founding members and the 4 clubs that joined in 2002.",
+   "a": {
+    "Real Madrid": 28891662,
+    "Barcelona": 26356375,
+    "Manchester United": 34479376,
+    "Liverpool": 26449840,
+    "Inter": 11623850,
+    "Juventus": 6054007,
+    "Milan": 6743685,
+    "Marseille": 4795797,
+    "PSG": 13431001,
+    "Bayern Munich": 15277923,
+    "Borussia Dortmund": 9390545,
+    "Ajax": 6981366,
+    "PSV": 4762883,
+    "Porto": 4302880,
+    "Arsenal": 24736609,
+    "Bayer Leverkusen": 7247889,
+    "Lyon": 3955657,
+    "Valencia": 3642483
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that scored seven or more goals in a World Cup match",
+   "rule": "Men's World Cup finals tournaments 1930–2026, goals scored by one team in a single match. West Germany counts as Germany.",
+   "a": {
+    "Hungary": 2111318,
+    "Yugoslavia": 919970,
+    "Sweden": 1882651,
+    "Uruguay": 5020822,
+    "Germany": 10049029,
+    "Turkey": 2941536,
+    "Poland": 3101884,
+    "Portugal": 10316924,
+    "Spain": 11605926,
+    "Italy": 7469126,
+    "Brazil": 14872978,
+    "France": 12481809,
+    "Austria": 2191420
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that won the World Cup Fair Play Trophy",
+   "rule": "FIFA's award for the most sportsmanlike team at a men's World Cup, 1970–2026 (shared twice). West Germany counts as Germany.",
+   "a": {
+    "Peru": 1338667,
+    "Germany": 10049029,
+    "Argentina": 17360569,
+    "Brazil": 14872978,
+    "England": 15542162,
+    "France": 12481809,
+    "Belgium": 5371419,
+    "Spain": 11605926,
+    "Colombia": 3193976,
+    "Netherlands": 7393955
+   }
+  },
+  {
+   "type": "coach",
+   "title": "PSG head coach since the 2011 Qatari takeover",
+   "rule": "Head coaches of Paris Saint-Germain since Qatar Sports Investments (QSI) bought the club in 2011, including Antoine Kombouaré, who was in charge at the time, up to December 2026.",
+   "a": {
+    "Antoine Kombouaré": 239116,
+    "Carlo Ancelotti": 12622773,
+    "Laurent Blanc": 1643366,
+    "Unai Emery": 4668965,
+    "Thomas Tuchel": 8328448,
+    "Mauricio Pochettino": 7169439,
+    "Christophe Galtier": 1563459,
+    "Luis Enrique": 6657904
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a penalty was awarded in a World Cup final",
+   "rule": "A penalty awarded during normal or extra time of a men's World Cup final, scored or missed (1930–2026). Penalty shoot-outs do not count.",
+   "a": {
+    "1974": 3116479,
+    "1982": 4160912,
+    "1990": 5426250,
+    "2006": 9787648,
+    "2018": 30000000,
+    "2022": 64220006
+   }
+  }
  ]
 }
