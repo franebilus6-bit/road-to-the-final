@@ -5028,5 +5028,195 @@
     "2022": 64220006
    }
   }
+ ],
+ "2026-12-19": [
+  {
+   "type": "player",
+   "title": "Player who played for both Atlético Madrid and Chelsea",
+   "rule": "First-team players of both clubs (loans count); youth/B teams only do not count. Up to December 2026.",
+   "a": {
+    "Conor Gallagher": 3876636,
+    "César Azpilicueta": 2259983,
+    "Diego Costa": 3799382,
+    "Fernando Torres": 4986814,
+    "Filipe Luís": 1375167,
+    "Jesper Grønkjær": 239962,
+    "Jimmy Floyd Hasselbaink": 2401371,
+    "João Félix": 6726512,
+    "Maniche": 361864,
+    "Mateja Kežman": 525617,
+    "Radamel Falcao": 2881282,
+    "Saúl": 570914,
+    "Thibaut Courtois": 6178648,
+    "Tiago Mendes": 425598,
+    "Álvaro Morata": 5194222
+   }
+  },
+  {
+   "type": "player",
+   "title": "MLS Most Valuable Player",
+   "rule": "Winner of Major League Soccer's (MLS, the US/Canadian league) season MVP award (Landon Donovan MVP Award), 1996 to 2026.",
+   "a": {
+    "Carlos Valderrama": 1238480,
+    "Preki": 171939,
+    "Marco Etcheverry": 151370,
+    "Jason Kreis": 92307,
+    "Tony Meola": 313634,
+    "Álex Pineda Chacón": 3977,
+    "Carlos Ruiz": 239536,
+    "Amado Guevara": 66961,
+    "Taylor Twellman": 351410,
+    "Christian Gómez": 18019,
+    "Luciano Emílio": 14089,
+    "Guillermo Barros Schelotto": 165616,
+    "Landon Donovan": 3289848,
+    "David Ferreira": 118037,
+    "Dwayne De Rosario": 221384,
+    "Chris Wondolowski": 454989,
+    "Mike Magee": 40746,
+    "Robbie Keane": 3266521,
+    "Sebastian Giovinco": 750508,
+    "David Villa": 2870697,
+    "Diego Valeri": 125945,
+    "Josef Martínez": 1014425,
+    "Carlos Vela": 1882264,
+    "Alejandro Pozuelo": 204312,
+    "Carles Gil": 307337,
+    "Hany Mukhtar": 662542,
+    "Luciano Acosta": 435808,
+    "Lionel Messi": 72708936
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club owned or part-owned by City Football Group",
+   "rule": "Clubs in which City Football Group (the Manchester City owners' multi-club company) holds or has held an ownership stake; partner clubs without a stake do not count.",
+   "a": {
+    "Manchester City": 26274079,
+    "New York City FC": 2319707,
+    "Melbourne City": 1237142,
+    "Montevideo City Torque": 444202,
+    "Girona": 3887780,
+    "Shenzhen Peng City": 272257,
+    "Lommel": 151228,
+    "Troyes": 973457,
+    "Palermo": 823642,
+    "Bahia": 919086,
+    "Mumbai City": 1815897,
+    "Yokohama F. Marinos": 1483076
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that has played at exactly one World Cup",
+   "rule": "Men's World Cup finals, 1930 to 2026. Indonesia counts (played in 1938 as the Dutch East Indies); East Germany counts.",
+   "a": {
+    "Cape Verde": 3164621,
+    "Curaçao": 2585243,
+    "Jordan": 1488181,
+    "Uzbekistan": 1958886,
+    "Cuba": 433218,
+    "Indonesia": 4502979,
+    "Israel": 1625157,
+    "East Germany": 391807,
+    "Kuwait": 889082,
+    "United Arab Emirates": 1117387,
+    "Jamaica": 1685905,
+    "China": 1866946,
+    "Angola": 648908,
+    "Togo": 481723,
+    "Trinidad and Tobago": 741507,
+    "Ukraine": 1881391,
+    "Iceland": 1312151
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation whose football association joined UEFA in 1990 or later",
+   "rule": "Year of full UEFA membership. Successor teams that inherited an older membership (Russia, Czech Republic, Serbia) do not count.",
+   "a": {
+    "Andorra": 566030,
+    "Armenia": 918382,
+    "Azerbaijan": 668834,
+    "Belarus": 544566,
+    "Bosnia and Herzegovina": 2248192,
+    "Croatia": 5411352,
+    "Estonia": 1248561,
+    "Faroe Islands": 686804,
+    "Georgia": 1830303,
+    "Gibraltar": 868268,
+    "Israel": 1625157,
+    "Kazakhstan": 752370,
+    "Kosovo": 1032909,
+    "Latvia": 619423,
+    "Lithuania": 602742,
+    "Moldova": 572532,
+    "Montenegro": 766266,
+    "North Macedonia": 1060985,
+    "Slovakia": 1259860,
+    "Slovenia": 1320874,
+    "Ukraine": 1881391
+   }
+  },
+  {
+   "type": "coach",
+   "title": "LMA Manager of the Year",
+   "rule": "The League Managers Association's (LMA, English managers' union) award, voted by fellow managers, 1993 to 2026. Any English division counts.",
+   "a": {
+    "Alex Ferguson": 8494944,
+    "Joe Kinnear": 441844,
+    "Frank Clark": 174790,
+    "Peter Reid": 586267,
+    "Danny Wilson": 122241,
+    "Dave Jones": 178277,
+    "Alan Curbishley": 330447,
+    "George Burley": 257236,
+    "Arsène Wenger": 3894448,
+    "David Moyes": 4023757,
+    "Steve Coppell": 506961,
+    "Roy Hodgson": 3092047,
+    "Alan Pardew": 889270,
+    "Brendan Rodgers": 2736811,
+    "Eddie Howe": 3221600,
+    "Claudio Ranieri": 2476291,
+    "Antonio Conte": 5254207,
+    "Pep Guardiola": 15948138,
+    "Chris Wilder": 1181645,
+    "Jürgen Klopp": 10557532,
+    "Kieran McKenna": 2272480,
+    "Arne Slot": 5615971,
+    "Frank Lampard": 7733930
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a South American nation won Olympic men's football gold",
+   "rule": "Type the year of the Olympics, e.g. 1924. Men's tournament only, 1900 to 2024.",
+   "a": {
+    "1924": 226164,
+    "1928": 225653,
+    "2004": 177710,
+    "2008": 248198,
+    "2016": 353431,
+    "2020": 722249
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Main Olympic stadium of a Summer Games held in Europe since 1936",
+   "rule": "The stadium that hosted the athletics events, Berlin 1936 to Paris 2024. Old Wembley (1948) counts as Wembley.",
+   "a": {
+    "Olympiastadion (Berlin)": 1737856,
+    "Wembley": 1296118,
+    "Helsinki Olympic Stadium": 342560,
+    "Stadio Olimpico": 1149444,
+    "Olympiastadion (Munich)": 603914,
+    "Luzhniki": 786279,
+    "Estadi Olímpic Lluís Companys": 1862212,
+    "Olympic Stadium (Atena)": 570091,
+    "London Stadium": 1868895,
+    "Stade de France": 2414542
+   }
+  }
  ]
 }
