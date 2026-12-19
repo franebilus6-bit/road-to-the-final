@@ -5218,5 +5218,182 @@
     "Stade de France": 2414542
    }
   }
+ ],
+ "2026-12-20": [
+  {
+   "type": "player",
+   "title": "Ligue 1 Player of the Year since 2000",
+   "rule": "Winners of the UNFP award (voted by France's professional players' union) for the best player in Ligue 1, from 1999–2000 to 2025–26. The 2019–20 award was not given.",
+   "a": {
+    "Marcelo Gallardo": 915974,
+    "Eric Carrière": 36208,
+    "Pauleta": 531835,
+    "Didier Drogba": 5755755,
+    "Michael Essien": 1499665,
+    "Juninho Pernambucano": 1538588,
+    "Florent Malouda": 740059,
+    "Karim Benzema": 13228782,
+    "Yoann Gourcuff": 544977,
+    "Lisandro López": 202598,
+    "Eden Hazard": 7884245,
+    "Zlatan Ibrahimović": 19909761,
+    "Alexandre Lacazette": 2260197,
+    "Edinson Cavani": 4525572,
+    "Neymar": 26403550,
+    "Kylian Mbappé": 39627548,
+    "Ousmane Dembélé": 8695560
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player with two or more Champions League hat-tricks",
+   "rule": "Players who scored three or more goals in a single match at least twice in the UEFA Champions League (since 1992/93, qualifying rounds not counted), up to December 2026.",
+   "a": {
+    "Cristiano Ronaldo": 85085416,
+    "Lionel Messi": 72708936,
+    "Robert Lewandowski": 15147457,
+    "Kylian Mbappé": 39627548,
+    "Karim Benzema": 13228782,
+    "Neymar": 26403550,
+    "Filippo Inzaghi": 3338169,
+    "Mario Gómez": 1124420,
+    "Luiz Adriano": 350122,
+    "Roberto Soldado": 480539,
+    "Marco Simone": 220025,
+    "Andriy Shevchenko": 3253430,
+    "Michael Owen": 7327750,
+    "Ruud van Nistelrooy": 5652884,
+    "Roy Makaay": 920203,
+    "Harry Kane": 24273104,
+    "Gabriel Jesus": 4857686,
+    "Erling Haaland": 38315469,
+    "Olivier Giroud": 7944430,
+    "Samuel Eto'o": 4786103,
+    "Didier Drogba": 5755755,
+    "Andy Cole": 2645272,
+    "Sergio Agüero": 6423124,
+    "Adriano": 2075276
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won the Euro and the European Cup or Champions League in the same year",
+   "rule": "Players who were in the squad of the Euro-winning nation and of the European Cup/Champions League-winning club in the same summer (Euro 2020 was played in 2021). Unused squad members count.",
+   "a": {
+    "Luis Suárez (Spain)": 1113320,
+    "Hans van Breukelen": 133793,
+    "Ronald Koeman": 2625686,
+    "Berry van Aerle": 46173,
+    "Gerald Vanenburg": 150583,
+    "Wim Kieft": 128743,
+    "Nicolas Anelka": 3399992,
+    "Christian Karembeu": 599987,
+    "Fernando Torres": 4986814,
+    "Juan Mata": 3667474,
+    "Cristiano Ronaldo": 85085416,
+    "Pepe": 4674607,
+    "Jorginho": 3937772,
+    "Emerson Palmieri": 1054161,
+    "Dani Carvajal": 3357222,
+    "Nacho": 2199213,
+    "Joselu": 3256248
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a European Cup or Champions League final was played between two clubs from the same country",
+   "rule": "Years (season ending) in which both finalists came from the same country, up to the 2026 final.",
+   "a": {
+    "2000": 671211,
+    "2003": 569492,
+    "2008": 1163945,
+    "2013": 1017901,
+    "2014": 13379989,
+    "2016": 1174651,
+    "2019": 3000000,
+    "2021": 5000000
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that finished a Premier League season with 20 points or fewer",
+   "rule": "Final points total in any Premier League season, points deductions included, up to 2025/26.",
+   "a": {
+    "Derby County": 3384782,
+    "Southampton": 5021706,
+    "Sunderland": 6185011,
+    "Sheffield United": 3796867,
+    "Huddersfield Town": 2031095,
+    "Aston Villa": 10900775,
+    "Portsmouth": 2507358,
+    "Wolves": 6601430
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who won both the English league title and the European Cup or Champions League",
+   "rule": "Managers who have won the English top flight (First Division or Premier League) and the European Cup/Champions League, not necessarily with the same club. Up to 2026.",
+   "a": {
+    "Matt Busby": 1445705,
+    "Bob Paisley": 1052024,
+    "Brian Clough": 3346772,
+    "Joe Fagan": 375300,
+    "Alex Ferguson": 8494944,
+    "José Mourinho": 15410684,
+    "Carlo Ancelotti": 12622773,
+    "Pep Guardiola": 15948138,
+    "Jürgen Klopp": 10557532
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who won the European Cup or Champions League with a club from another country",
+   "rule": "The manager's nationality differs from the club's country (England and Scotland count as different countries). Up to the 2026 final.",
+   "a": {
+    "Luis Carniglia": 38847,
+    "Béla Guttmann": 242753,
+    "Helenio Herrera": 411256,
+    "Matt Busby": 1445705,
+    "Ernst Happel": 247843,
+    "Ștefan Kovács": 108729,
+    "Johan Cruyff": 6002085,
+    "Raymond Goethals": 106563,
+    "Jupp Heynckes": 989331,
+    "Alex Ferguson": 8494944,
+    "Rafael Benítez": 3194607,
+    "Frank Rijkaard": 2124218,
+    "José Mourinho": 15410684,
+    "Roberto Di Matteo": 1199099,
+    "Carlo Ancelotti": 12622773,
+    "Zinédine Zidane": 13868893,
+    "Jürgen Klopp": 10557532,
+    "Thomas Tuchel": 8328448,
+    "Pep Guardiola": 15948138,
+    "Luis Enrique": 6657904
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played in the opening match of a Euro since 1984",
+   "rule": "Both teams in the first match of each European Championship from 1984 to 2024. West Germany (1988) and Germany (2024) are separate answers.",
+   "a": {
+    "France": 12481809,
+    "Denmark": 2979464,
+    "West Germany": 10049029,
+    "Italy": 7469126,
+    "Sweden": 1882651,
+    "England": 15542162,
+    "Switzerland": 3398547,
+    "Belgium": 5371419,
+    "Portugal": 10316924,
+    "Greece": 2163898,
+    "Czech Republic": 2052124,
+    "Poland": 3101884,
+    "Romania": 1787077,
+    "Turkey": 2941536,
+    "Germany": 10049029,
+    "Scotland": 3590898
+   }
+  }
  ]
 }
