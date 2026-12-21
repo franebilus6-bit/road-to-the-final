@@ -5604,5 +5604,198 @@
     "1970": 137452
    }
   }
+ ],
+ "2026-12-22": [
+  {
+   "type": "player",
+   "title": "Player who played for both Liverpool and Manchester United",
+   "rule": "Any era. Counts only players who made at least one competitive first-team appearance for both clubs (youth or reserve spells don't count).",
+   "a": {
+    "Paul Ince": 1914060,
+    "Michael Owen": 7327750,
+    "Peter Beardsley": 1068244,
+    "Phil Chisnall": 29981,
+    "Tommy McNulty": 6000,
+    "Tommy Reid": 5000,
+    "Fred Hopkin": 3089,
+    "Tom Miller": 6047,
+    "Jackie Sheldon": 4000,
+    "Tom Chorlton": 4207,
+    "Ted Savage": 49405,
+    "George Livingstone": 6268,
+    "Tommy Robertson": 3000
+   }
+  },
+  {
+   "type": "player",
+   "title": "Official Player of the Match in a Champions League final",
+   "rule": "UEFA's official Player of the Match award in the UEFA Champions League final, 2001 to 2026.",
+   "a": {
+    "Oliver Kahn": 2269062,
+    "Zinédine Zidane": 13868893,
+    "Paolo Maldini": 5271610,
+    "Deco": 1766019,
+    "Steven Gerrard": 7343767,
+    "Samuel Eto'o": 4786103,
+    "Filippo Inzaghi": 3338169,
+    "Edwin van der Sar": 2602648,
+    "Xavi": 6500000,
+    "Diego Milito": 3200000,
+    "Lionel Messi": 72708936,
+    "Didier Drogba": 5755755,
+    "Arjen Robben": 3368044,
+    "Ángel Di María": 7342604,
+    "Andrés Iniesta": 5697014,
+    "Sergio Ramos": 8734208,
+    "Cristiano Ronaldo": 85085416,
+    "Gareth Bale": 10100146,
+    "Virgil van Dijk": 7770853,
+    "Kingsley Coman": 2671771,
+    "N'Golo Kanté": 6438797,
+    "Thibaut Courtois": 6178648,
+    "Rodri": 28000000,
+    "Dani Carvajal": 3357222,
+    "Désiré Doué": 2846691,
+    "Vitinha": 2248932
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player named in the FIFPRO men's World 11 three or more times",
+   "rule": "FIFPRO World 11 = the team of the year voted by professional footballers (FIFA FIFPRO World 11). Men's team, editions 2005 to 2026; at least three selections.",
+   "a": {
+    "Lionel Messi": 72708936,
+    "Cristiano Ronaldo": 85085416,
+    "Sergio Ramos": 8734208,
+    "Andrés Iniesta": 5697014,
+    "Dani Alves": 5728685,
+    "Kylian Mbappé": 39627548,
+    "Marcelo": 4167954,
+    "Luka Modrić": 12440344,
+    "Xavi": 6500000,
+    "Iker Casillas": 3578821,
+    "Kevin De Bruyne": 10088440,
+    "John Terry": 3352266,
+    "Virgil van Dijk": 7770853,
+    "Erling Haaland": 38315469,
+    "Toni Kroos": 6460399,
+    "Manuel Neuer": 5349253,
+    "Gerard Piqué": 10812482,
+    "Jude Bellingham": 22901049,
+    "Gianluigi Buffon": 5816461,
+    "Steven Gerrard": 7343767,
+    "Kaká": 6721887,
+    "Carles Puyol": 2343572,
+    "Ronaldinho": 12756554,
+    "Thiago Silva": 5378499,
+    "Achraf Hakimi": 7552361
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation in League A of the 2026/27 UEFA Nations League",
+   "rule": "League A is the top division of the Nations League; the 16 teams drawn into groups A1 to A4 for 2026/27.",
+   "a": {
+    "France": 12481809,
+    "Italy": 7469126,
+    "Belgium": 5371419,
+    "Turkey": 2941536,
+    "Germany": 10049029,
+    "Netherlands": 7393955,
+    "Serbia": 2763359,
+    "Greece": 2163898,
+    "Spain": 11605926,
+    "Croatia": 5411352,
+    "England": 15542162,
+    "Czech Republic": 2052124,
+    "Portugal": 10316924,
+    "Denmark": 2979464,
+    "Norway": 4674027,
+    "Wales": 3148956
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation in the top 10 of the FIFA men's world ranking (December 2026)",
+   "rule": "FIFA/Coca-Cola Men's World Ranking, December 2026 release: positions 1 to 10.",
+   "a": {
+    "Spain": 11605926,
+    "Argentina": 17360569,
+    "France": 12481809,
+    "England": 15542162,
+    "Portugal": 10316924,
+    "Brazil": 14872978,
+    "Morocco": 6505302,
+    "Belgium": 5371419,
+    "Netherlands": 7393955,
+    "Colombia": 3193976
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that won the European Cup or Champions League with a Spanish head coach",
+   "rule": "Head coach in the winning final was Spanish (1956 to 2026).",
+   "a": {
+    "Real Madrid": 28891662,
+    "Barcelona": 26356375,
+    "Liverpool": 26449840,
+    "Manchester City": 26274079,
+    "PSG": 13431001
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Current home stadium of a European Cup or Champions League winner",
+   "rule": "The stadium where each club that has won the European Cup or Champions League plays its home matches in 2026/27. Steaua: both FCSB's Arena Națională and CSA Steaua's Stadionul Steaua count.",
+   "a": {
+    "Santiago Bernabéu": 2684642,
+    "Camp Nou": 3585575,
+    "San Siro": 2845627,
+    "Allianz Arena": 1610088,
+    "Anfield": 2294465,
+    "Old Trafford": 2518312,
+    "Stamford Bridge": 2047953,
+    "Etihad Stadium": 2379342,
+    "Villa Park": 1058778,
+    "City Ground": 816457,
+    "Celtic Park": 721308,
+    "Juventus Stadium": 818290,
+    "Johan Cruyff Arena": 866891,
+    "De Kuip": 598531,
+    "Philips Stadion": 348808,
+    "Estádio da Luz": 804104,
+    "Estádio do Dragão": 499523,
+    "Parc des Princes": 1458708,
+    "Stade Vélodrome": 665398,
+    "Signal Iduna Park": 1319465,
+    "Volksparkstadion": 538116,
+    "Red Star Stadium": 407864,
+    "Arena Națională": 361707,
+    "Stadionul Steaua": 40473
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year the holders retained the European Cup or Champions League",
+   "rule": "Years in which the reigning champion won the trophy again (year of the final).",
+   "a": {
+    "1957": 86939,
+    "1958": 98239,
+    "1959": 79668,
+    "1960": 163351,
+    "1962": 125836,
+    "1965": 93727,
+    "1972": 112855,
+    "1973": 105104,
+    "1975": 212346,
+    "1976": 111184,
+    "1978": 163773,
+    "1980": 229092,
+    "1990": 180237,
+    "2017": 848560,
+    "2018": 962684,
+    "2026": 1488926
+   }
+  }
  ]
 }
