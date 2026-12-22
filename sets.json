@@ -5797,5 +5797,193 @@
     "2026": 1488926
    }
   }
+ ],
+ "2026-12-23": [
+  {
+   "type": "player",
+   "title": "Goalkeeper nominated for the Yashin Trophy",
+   "rule": "Any of the ten men's nominees in any edition of France Football's Yashin Trophy (the Ballon d'Or goalkeeper award, renamed Men's Goalkeeper of the Year in 2026), 2019 to 2026. There was no award in 2020.",
+   "a": {
+    "Alisson": 3272109,
+    "Marc-André ter Stegen": 2932745,
+    "Ederson": 2889016,
+    "Jan Oblak": 1868935,
+    "Hugo Lloris": 3873207,
+    "Manuel Neuer": 5349253,
+    "André Onana": 4970571,
+    "Kepa Arrizabalaga": 3300792,
+    "Wojciech Szczęsny": 3520587,
+    "Samir Handanović": 857451,
+    "Gianluigi Donnarumma": 4520250,
+    "Édouard Mendy": 2750093,
+    "Emiliano Martínez": 7981253,
+    "Kasper Schmeichel": 4146560,
+    "Thibaut Courtois": 6178648,
+    "Keylor Navas": 3193834,
+    "Mike Maignan": 2132897,
+    "Kevin Trapp": 852270,
+    "Yassine Bounou": 3627213,
+    "Dominik Livaković": 1617211,
+    "Aaron Ramsdale": 3354979,
+    "Brice Samba": 848322,
+    "Unai Simón": 2161541,
+    "Andriy Lunin": 1579552,
+    "Yann Sommer": 2426173,
+    "Giorgi Mamardashvili": 1465049,
+    "Diogo Costa": 1677165,
+    "Ronwen Williams": 623169,
+    "Gregor Kobel": 794098,
+    "David Raya": 3639784,
+    "Lucas Chevalier": 744988,
+    "Matz Sels": 665742,
+    "Matvey Safonov": 959943,
+    "Vozinha": 2568745,
+    "Joan Garcia": 368140
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who captained his team in a 2026 World Cup match from the round of 16 onwards",
+   "rule": "The player who started a 2026 World Cup round of 16, quarter-final, semi-final, third-place match or final wearing the captain's armband.",
+   "a": {
+    "Stephen Eustáquio": 1483705,
+    "Achraf Hakimi": 7552361,
+    "Gustavo Gómez": 296071,
+    "Kylian Mbappé": 39627548,
+    "Marquinhos": 2673602,
+    "Martin Ødegaard": 5705892,
+    "César Montes": 469641,
+    "Harry Kane": 24273104,
+    "Cristiano Ronaldo": 85085416,
+    "Rodri": 28000000,
+    "Tim Ream": 1610972,
+    "Youri Tielemans": 2660953,
+    "Lionel Messi": 72708936,
+    "Mohamed Salah": 16953722,
+    "Granit Xhaka": 4599317,
+    "James Rodríguez": 7333090,
+    "Kevin De Bruyne": 10088440,
+    "Declan Rice": 8338849
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won the league title in three or more of Europe's Big Five leagues",
+   "rule": "League champion in at least three of England, Spain, Italy, Germany and France (top flights), having played at least one league game in each title-winning season.",
+   "a": {
+    "João Cancelo": 4824202,
+    "Jens Lehmann": 918048,
+    "Claude Makélélé": 1760020,
+    "Thierry Henry": 12773832,
+    "Arjen Robben": 3368044,
+    "Gabriel Heinze": 1202979,
+    "Mark van Bommel": 1128437,
+    "David Beckham": 27903808,
+    "Maxwell": 560398,
+    "Zlatan Ibrahimović": 19909761,
+    "Thiago Motta": 2031462,
+    "Tiago Mendes": 425598,
+    "Sami Khedira": 1661937,
+    "Kingsley Coman": 2671771,
+    "Dani Alves": 5728685,
+    "Cristiano Ronaldo": 85085416,
+    "Lassana Diarra": 991511,
+    "Arturo Vidal": 2008063,
+    "Eden Hazard": 7884245,
+    "Danilo": 1774693,
+    "Brahim Díaz": 4935622
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club eliminated in the 2025/26 Champions League league phase",
+   "rule": "The 12 clubs that finished 25th to 36th in the 36-team league phase of the 2025/26 Champions League and went out of all European competition.",
+   "a": {
+    "Marseille": 4795797,
+    "Pafos": 1169803,
+    "Union Saint-Gilloise": 2997429,
+    "PSV": 4762883,
+    "Athletic Bilbao": 4404678,
+    "Napoli": 4034728,
+    "Copenhagen": 1899797,
+    "Ajax": 6981366,
+    "Eintracht Frankfurt": 3470367,
+    "Slavia Prague": 2202202,
+    "Villarreal": 3808089,
+    "Kairat": 951265
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who left a Premier League club in 2026/27",
+   "rule": "Outgoing manager in the 2026/27 Premier League managerial changes, from the end of the 2025/26 season (24 May 2026) to 22 December 2026: sacked, resigned, contract ended or interim spell ended.",
+   "a": {
+    "Andoni Iraola": 3576132,
+    "Calum McFarlane": 455195,
+    "Pep Guardiola": 15948138,
+    "Oliver Glasner": 2488873,
+    "Arne Slot": 5615971,
+    "Marco Silva": 1698723,
+    "Kieran McKenna": 2272480,
+    "Vítor Pereira": 1257907,
+    "Eddie Howe": 3221600,
+    "Michael Carrick": 5439818,
+    "Pierre Sage": 564743,
+    "Gary O'Neil": 1912635
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played at Euro 2024 but not at the 2026 World Cup",
+   "rule": "One of the 24 teams at UEFA Euro 2024 in Germany that did not take part in the 2026 World Cup finals.",
+   "a": {
+    "Hungary": 2111318,
+    "Italy": 7469126,
+    "Albania": 1862889,
+    "Slovenia": 1320874,
+    "Denmark": 2979464,
+    "Serbia": 2763359,
+    "Poland": 3101884,
+    "Slovakia": 1259860,
+    "Romania": 1787077,
+    "Ukraine": 1881391,
+    "Georgia": 1830303
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that has scored 80 or more goals at the men's World Cup",
+   "rule": "All-time goals scored at men's World Cup finals tournaments, 1930 to 2026 (West Germany counts as Germany).",
+   "a": {
+    "Brazil": 14872978,
+    "Germany": 10049029,
+    "Argentina": 17360569,
+    "France": 12481809,
+    "Italy": 7469126,
+    "England": 15542162,
+    "Spain": 11605926,
+    "Netherlands": 7393955,
+    "Uruguay": 5020822,
+    "Sweden": 1882651,
+    "Hungary": 2111318,
+    "Belgium": 5371419
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year of a men's World Cup or Euro hosted by more than one nation",
+   "rule": "Use the year in the tournament's name (Euro 2020 was played in 2021). Includes tournaments already awarded up to 2032.",
+   "a": {
+    "2000": 671211,
+    "2002": 9880132,
+    "2008": 1163945,
+    "2012": 20000000,
+    "2020": 2192010,
+    "2026": 76957637,
+    "2028": 6543941,
+    "2030": 15910965,
+    "2032": 1994603
+   }
+  }
  ]
 }
