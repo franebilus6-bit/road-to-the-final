@@ -5985,5 +5985,191 @@
     "2032": 1994603
    }
   }
+ ],
+ "2026-12-24": [
+  {
+   "type": "club",
+   "title": "Club that conceded a Champions League hat-trick to Lionel Messi or Cristiano Ronaldo",
+   "rule": "Champions League era (1992/93 onwards), up to today. Any match in which Messi or Ronaldo scored three or more goals against the club counts (Messi for Barcelona, Ronaldo for Real Madrid or Juventus).",
+   "a": {
+    "Arsenal": 24736609,
+    "Viktoria Plzeň": 783187,
+    "Bayer Leverkusen": 7247889,
+    "Ajax": 6981366,
+    "Galatasaray": 5085400,
+    "APOEL": 1007309,
+    "Shakhtar Donetsk": 3071254,
+    "Malmö": 1231429,
+    "VfL Wolfsburg": 1972346,
+    "Celtic": 7758869,
+    "Manchester City": 26274079,
+    "Bayern Munich": 15277923,
+    "Atlético Madrid": 8180077,
+    "PSV": 4762883
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club Paris Saint-Germain played against in the 2025/26 Champions League",
+   "rule": "PSG's winning 2025/26 campaign: the eight league-phase opponents, the knockout play-off, round of 16, quarter-final, semi-final and the final (won on penalties against Arsenal).",
+   "a": {
+    "Atalanta": 2806519,
+    "Barcelona": 26356375,
+    "Bayer Leverkusen": 7247889,
+    "Bayern Munich": 15277923,
+    "Tottenham": 17865772,
+    "Athletic Bilbao": 4404678,
+    "Sporting CP": 5203825,
+    "Newcastle United": 11435012,
+    "Monaco": 4591091,
+    "Chelsea": 26566270,
+    "Liverpool": 26449840,
+    "Arsenal": 24736609
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who played for both Juventus and Barcelona",
+   "rule": "Men's senior first team only, at least one competitive appearance for each club; loans count. Youth and reserve (B) teams don't count. Up to today.",
+   "a": {
+    "Michael Laudrup": 1427059,
+    "Thierry Henry": 12773832,
+    "Edgar Davids": 2404472,
+    "Lilian Thuram": 2672391,
+    "Gianluca Zambrotta": 815598,
+    "Zlatan Ibrahimović": 19909761,
+    "Juan Pablo Sorín": 310255,
+    "Martín Cáceres": 582508,
+    "Dani Alves": 5728685,
+    "Arturo Vidal": 2008063,
+    "Miralem Pjanić": 1494703,
+    "Arthur Melo": 1983421,
+    "Neto": 918517,
+    "João Cancelo": 4824202,
+    "Wojciech Szczęsny": 3520587
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player aged 38 or older in a 2026 World Cup squad",
+   "rule": "Age on 11 June 2026, the opening day. Any player in a final 26-man squad (including injury replacements) counts, whether or not he played.",
+   "a": {
+    "Alberto Quintero": 40354,
+    "Gatito Fernández": 84076,
+    "Johny Placide": 182223,
+    "Lionel Messi": 72708936,
+    "Nicolás Otamendi": 2649131,
+    "Stopira": 136218,
+    "Weverton": 408420,
+    "El Mahdy Soliman": 28162,
+    "Fernando Muslera": 1199582,
+    "Hernán Galíndez": 191307,
+    "Yuto Nagatomo": 432772,
+    "Edin Džeko": 4461616,
+    "Guillermo Ochoa": 4036124,
+    "Luka Modrić": 12440344,
+    "Manuel Neuer": 5349253,
+    "Vozinha": 2568745,
+    "Cristiano Ronaldo": 85085416,
+    "Craig Gordon": 989846,
+    "Tim Ream": 1610972
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation with a foreign head coach at the 2026 World Cup",
+   "rule": "Head coach of a different nationality from the team he led at the 2026 World Cup (nationality as registered with FIFA). Tunisia counts (two French coaches during the tournament).",
+   "a": {
+    "South Africa": 2233824,
+    "Canada": 4621902,
+    "Qatar": 3350777,
+    "Brazil": 14872978,
+    "Haiti": 1260734,
+    "Paraguay": 1812424,
+    "Turkey": 2941536,
+    "USA": 9000408,
+    "Curaçao": 2585243,
+    "Ecuador": 2846818,
+    "Sweden": 1882651,
+    "Tunisia": 1811280,
+    "Belgium": 5371419,
+    "New Zealand": 1244939,
+    "Saudi Arabia": 3159831,
+    "Uruguay": 5020822,
+    "Iraq": 2011964,
+    "Algeria": 2336290,
+    "Austria": 2191420,
+    "Jordan": 1488181,
+    "Colombia": 3193976,
+    "DR Congo": 2389067,
+    "Portugal": 10316924,
+    "Uzbekistan": 1958886,
+    "England": 15542162,
+    "Ghana": 3176603,
+    "Panama": 1248561
+   }
+  },
+  {
+   "type": "player",
+   "title": "Premier League Player of the Month winner since August 2025",
+   "rule": "Official monthly award, from August 2025 up to the latest announced award (November 2026).",
+   "a": {
+    "Jack Grealish": 7688462,
+    "Erling Haaland": 38315469,
+    "Bryan Mbeumo": 3983959,
+    "Igor Thiago": 1535432,
+    "Dominic Calvert-Lewin": 2253196,
+    "Antoine Semenyo": 3653145,
+    "Bruno Fernandes": 6313748,
+    "Morgan Gibbs-White": 2386088,
+    "João Pedro": 3395849,
+    "Pascal Groß": 1434406,
+    "Nicolas Jackson": 4698930,
+    "Florian Wirtz": 3886275
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a goalkeeper captained a team in a men's World Cup or Euro final",
+   "rule": "Men's FIFA World Cup or UEFA European Championship final; the captain who started the final for either team was a goalkeeper (e.g. Zoff, Casillas, Lloris, Kahn).",
+   "a": {
+    "1934": 2304658,
+    "1982": 4160912,
+    "1984": 828880,
+    "1988": 163100,
+    "2002": 9880132,
+    "2008": 1163945,
+    "2010": 11954308,
+    "2012": 20000000,
+    "2016": 1174651,
+    "2018": 30000000,
+    "2022": 64220006
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club founded in 1880 or earlier that has played in the Premier League",
+   "rule": "Founding year as given on the club's Wikipedia page, including years under an earlier name (e.g. Newton Heath 1878, St. Mark's 1880). The club must have played at least one Premier League season (1992/93 onwards).",
+   "a": {
+    "Stoke City": 2526303,
+    "Nottingham Forest": 9981734,
+    "Sheffield Wednesday": 4248392,
+    "Reading": 2154137,
+    "Aston Villa": 10900775,
+    "Bolton Wanderers": 2677396,
+    "Blackburn Rovers": 4434968,
+    "Birmingham City": 4090570,
+    "Middlesbrough": 3606221,
+    "Wolves": 6601430,
+    "Everton": 8313707,
+    "Ipswich Town": 4679184,
+    "Manchester United": 34479376,
+    "West Brom": 2982271,
+    "Fulham": 5769870,
+    "Sunderland": 6185011,
+    "Swindon Town": 1371759,
+    "Manchester City": 26274079
+   }
+  }
  ]
 }
