@@ -6171,5 +6171,153 @@
     "Manchester City": 26274079
    }
   }
+ ],
+ "2026-12-25": [
+  {
+   "type": "player",
+   "title": "Player who played for both Barcelona and Bayern Munich",
+   "rule": "Competitive first-team appearances for both clubs, any era; loan spells count.",
+   "a": {
+    "Robert Lewandowski": 15147457,
+    "Thiago Alcântara": 4208041,
+    "Arturo Vidal": 2008063,
+    "Philippe Coutinho": 5219657,
+    "Mark van Bommel": 1128437,
+    "Pepe Reina": 1815084,
+    "João Cancelo": 4824202,
+    "Patrik Andersson": 138338,
+    "Mark Hughes": 2249912
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club from a capital city that won the European Cup or Champions League",
+   "rule": "Every winner from 1956 to 2026 whose home city is its country's capital (Madrid, Lisbon, Amsterdam, Bucharest, Belgrade, London, Paris).",
+   "a": {
+    "Real Madrid": 28891662,
+    "Benfica": 5669381,
+    "Ajax": 6981366,
+    "Steaua Bucharest": 2163290,
+    "Red Star Belgrade": 3003426,
+    "Chelsea": 26566270,
+    "PSG": 13431001
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played a 2026 World Cup match at MetLife Stadium",
+   "rule": "Any match at New York New Jersey Stadium (MetLife, East Rutherford), from the group stage to the final.",
+   "a": {
+    "Brazil": 14872978,
+    "Morocco": 6505302,
+    "France": 12481809,
+    "Senegal": 3927572,
+    "Norway": 4674027,
+    "Ecuador": 2846818,
+    "Germany": 10049029,
+    "Panama": 1248561,
+    "England": 15542162,
+    "Sweden": 1882651,
+    "Spain": 11605926,
+    "Argentina": 17360569
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Barcelona head coach who also coached a nation at a World Cup",
+   "rule": "Barcelona head coaches from 1970 to today who were head coach of a national team at a men's World Cup finals, before or after their Barcelona spell.",
+   "a": {
+    "Rinus Michels": 627901,
+    "Helenio Herrera": 411256,
+    "László Kubala": 302076,
+    "César Luis Menotti": 404043,
+    "Luis Aragonés": 506534,
+    "Bobby Robson": 1843837,
+    "Louis van Gaal": 2857691,
+    "Radomir Antić": 201734,
+    "Gerardo Martino": 1625320,
+    "Luis Enrique": 6657904,
+    "Hansi Flick": 4826608,
+    "Ronald Koeman": 2625686
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a Champions League final ended 1–0",
+   "rule": "Champions League era finals, 1992/93 to 2025/26; score after 90 or 120 minutes. Type the year of the final, e.g. 2018.",
+   "a": {
+    "1993": 463029,
+    "1995": 415681,
+    "1998": 380872,
+    "2020": 1166958,
+    "2021": 1805329,
+    "2022": 1646770,
+    "2023": 2623681
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Former Premier League ground its club has left",
+   "rule": "Permanent home grounds where a club played Premier League home matches (1992/93 onwards) and which that club no longer uses. Temporary or shared homes (e.g. Wembley for Spurs, Selhurst Park for Wimbledon) don't count.",
+   "a": {
+    "Highbury": 769453,
+    "White Hart Lane": 871110,
+    "Boleyn Ground": 805887,
+    "Maine Road": 612119,
+    "The Dell": 151401,
+    "Filbert Street": 108867,
+    "Roker Park": 186364,
+    "Ayresome Park": 152827,
+    "Burnden Park": 111844,
+    "Baseball Ground": 141247,
+    "Highfield Road": 149139,
+    "Goodison Park": 1310724
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club with a player in Spain's 2026 World Cup-winning squad",
+   "rule": "The 26-man squad; each player's club when the squad was announced in May 2026.",
+   "a": {
+    "Athletic Bilbao": 4404678,
+    "Arsenal": 24736609,
+    "Barcelona": 26356375,
+    "Chelsea": 26566270,
+    "Bayer Leverkusen": 7247889,
+    "Atlético Madrid": 8180077,
+    "Tottenham": 17865772,
+    "PSG": 13431001,
+    "Manchester City": 26274079,
+    "Osasuna": 1421373,
+    "Crystal Palace": 8618667,
+    "Celta Vigo": 2217886,
+    "Real Sociedad": 3655077
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that lost a Champions League final",
+   "rule": "Runners-up in every final of the Champions League era, 1992/93 to 2025/26.",
+   "a": {
+    "Milan": 6743685,
+    "Barcelona": 26356375,
+    "Ajax": 6981366,
+    "Juventus": 6054007,
+    "Bayern Munich": 15277923,
+    "Valencia": 3642483,
+    "Bayer Leverkusen": 7247889,
+    "Monaco": 4591091,
+    "Arsenal": 24736609,
+    "Liverpool": 26449840,
+    "Chelsea": 26566270,
+    "Manchester United": 34479376,
+    "Borussia Dortmund": 9390545,
+    "Atlético Madrid": 8180077,
+    "Tottenham": 17865772,
+    "PSG": 13431001,
+    "Manchester City": 26274079,
+    "Inter": 11623850
+   }
+  }
  ]
 }
