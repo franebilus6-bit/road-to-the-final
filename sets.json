@@ -6319,5 +6319,148 @@
     "Inter": 11623850
    }
   }
+ ],
+ "2026-12-26": [
+  {
+   "type": "player",
+   "title": "Player of the Match in a 2026 World Cup knockout match",
+   "rule": "Official FIFA Player of the Match in any 2026 World Cup match from the round of 16 to the final, including the third-place match.",
+   "a": {
+    "Azzedine Ounahi": 1109287,
+    "Orlando Gill": 558389,
+    "Erling Haaland": 38315469,
+    "Jude Bellingham": 22901049,
+    "Rodri": 28000000,
+    "Charles De Ketelaere": 1645527,
+    "Lionel Messi": 72708936,
+    "Gregor Kobel": 794098,
+    "Kylian Mbappé": 39627548,
+    "Lamine Yamal": 27181955,
+    "Julián Álvarez": 1384663,
+    "Pedro Porro": 2339925,
+    "Bukayo Saka": 9493396,
+    "Ferran Torres": 5631210
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored an own goal at the 2026 World Cup",
+   "rule": "Any match of the 2026 World Cup (USA, Canada, Mexico), group stage or knockout stage.",
+   "a": {
+    "Damián Bobadilla": 91777,
+    "Miro Muheim": 138562,
+    "Mohamed Hany": 138231,
+    "Aymen Hussein": 445419,
+    "Yazan Al-Arab": 161603,
+    "Mohamed Manai": 30799,
+    "Cameron Burgess": 392327,
+    "Hassan Al-Tambakti": 89007,
+    "Abduvohid Nematov": 56116,
+    "Mahmud Abunada": 87029,
+    "Yassine Bounou": 3627213,
+    "Ellyes Skhiri": 177055,
+    "Diney": 118887
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager who has managed five or more different Premier League clubs",
+   "rule": "Permanent or caretaker spells in charge of a club during a Premier League season, 1992/93 to today.",
+   "a": {
+    "Sam Allardyce": 2364635,
+    "Roy Hodgson": 3092047,
+    "Mark Hughes": 2249912,
+    "Harry Redknapp": 2121544,
+    "Steve Bruce": 1878190,
+    "Alan Pardew": 889270
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that won its domestic league title five or more seasons in a row",
+   "rule": "Top flight of England, Spain, Italy, Germany or France only; any era up to 2025/26. Torino's run (1943 and 1946–49) counts, as no league was played in between.",
+   "a": {
+    "Juventus": 6054007,
+    "Torino": 996492,
+    "Inter": 11623850,
+    "Real Madrid": 28891662,
+    "Bayern Munich": 15277923,
+    "Lyon": 3955657,
+    "PSG": 13431001
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club from outside the top five leagues that played in a European Cup or Champions League final",
+   "rule": "Winners or runners-up, 1956–2026. Top five leagues = England, Spain, Italy, Germany, France.",
+   "a": {
+    "Benfica": 5669381,
+    "Partizan": 1552287,
+    "Celtic": 7758869,
+    "Ajax": 6981366,
+    "Feyenoord": 4098038,
+    "Panathinaikos": 2534697,
+    "Club Brugge": 2202202,
+    "Malmö": 1231429,
+    "Steaua București": 642869,
+    "Porto": 4302880,
+    "PSV": 4762883,
+    "Red Star Belgrade": 3003426
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that has hosted a European Cup or Champions League final",
+   "rule": "Finals 1956–2026, by today's country of the host city (Belgrade 1973 = Serbia, Stuttgart/Munich before 1990 = Germany).",
+   "a": {
+    "France": 12481809,
+    "Spain": 11605926,
+    "Belgium": 5371419,
+    "Germany": 10049029,
+    "Scotland": 3590898,
+    "Switzerland": 3398547,
+    "Netherlands": 7393955,
+    "England": 15542162,
+    "Austria": 2191420,
+    "Italy": 7469126,
+    "Portugal": 10316924,
+    "Serbia": 2763359,
+    "Greece": 2163898,
+    "Turkey": 2941536,
+    "Russia": 2001444,
+    "Wales": 3148956,
+    "Ukraine": 1881391,
+    "Hungary": 2111318
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that reached the round of 16 at both the 2022 and the 2026 World Cup",
+   "rule": "Men's World Cup; in 2026 the round of 16 came after the round of 32.",
+   "a": {
+    "USA": 9000408,
+    "Argentina": 17360569,
+    "Brazil": 14872978,
+    "England": 15542162,
+    "France": 12481809,
+    "Morocco": 6505302,
+    "Spain": 11605926,
+    "Portugal": 10316924,
+    "Switzerland": 3398547
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a manager won the Premier League in his first season in charge of the club",
+   "rule": "Seasons are named by the year they ended (2004/05 = 2005); only a manager's first season at that club counts.",
+   "a": {
+    "2005": 1705521,
+    "2010": 11954308,
+    "2014": 13379989,
+    "2016": 1174651,
+    "2017": 1683727,
+    "2025": 529238
+   }
+  }
  ]
 }
