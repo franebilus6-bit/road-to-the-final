@@ -6462,5 +6462,174 @@
     "2025": 529238
    }
   }
+ ],
+ "2026-12-27": [
+  {
+   "type": "player",
+   "title": "Player who played for both Paris Saint-Germain and Real Madrid",
+   "rule": "Senior first-team appearances for both clubs, in any order; loan spells count. Youth or reserve teams (such as Real Madrid Castilla) don't count.",
+   "a": {
+    "Achraf Hakimi": 7552361,
+    "Alphonse Areola": 1585040,
+    "Claude Makélélé": 1760020,
+    "David Beckham": 27903808,
+    "Gabriel Heinze": 1202979,
+    "Jesé": 849116,
+    "Keylor Navas": 3193834,
+    "Kylian Mbappé": 39627548,
+    "Lassana Diarra": 991511,
+    "Marco Asensio": 3349829,
+    "Nicolas Anelka": 3399992,
+    "Pablo Sarabia": 958591,
+    "Sergio Ramos": 8734208,
+    "Ángel Di María": 7342604
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player in France Football's all-time Dream Team (2020)",
+   "rule": "Any of the three all-time XIs (first, second or third team) that the magazine France Football published in December 2020 after a fan and correspondent vote: 33 players.",
+   "a": {
+    "Lev Yashin": 2645717,
+    "Cafu": 2525034,
+    "Franz Beckenbauer": 4076245,
+    "Paolo Maldini": 5271610,
+    "Lothar Matthäus": 2368901,
+    "Xavi": 6500000,
+    "Diego Maradona": 16528048,
+    "Pelé": 18461923,
+    "Lionel Messi": 72708936,
+    "Ronaldo (Brazil)": 17117979,
+    "Cristiano Ronaldo": 85085416,
+    "Gianluigi Buffon": 5816461,
+    "Carlos Alberto": 759487,
+    "Franco Baresi": 1917904,
+    "Roberto Carlos": 3916668,
+    "Andrea Pirlo": 3640648,
+    "Michel Platini": 2470590,
+    "Garrincha": 1613146,
+    "Zinédine Zidane": 13868893,
+    "Alfredo Di Stéfano": 3238505,
+    "Johan Cruyff": 6002085,
+    "Ronaldinho": 12756554,
+    "Manuel Neuer": 5349253,
+    "Philipp Lahm": 1532989,
+    "Sergio Ramos": 8734208,
+    "Paul Breitner": 440276,
+    "Frank Rijkaard": 2124218,
+    "Didi": 386666,
+    "Andrés Iniesta": 5697014,
+    "Johan Neeskens": 506560,
+    "George Best": 4799480,
+    "Marco van Basten": 3242591,
+    "Thierry Henry": 12773832
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that joined Major League Soccer in 2017 or later",
+   "rule": "Expansion clubs whose first MLS (Major League Soccer, the top league of the USA and Canada) season was 2017 or later, up to the 2026 season.",
+   "a": {
+    "Atlanta United": 1640447,
+    "Minnesota United": 1043164,
+    "Los Angeles FC": 3490747,
+    "FC Cincinnati": 1160139,
+    "Inter Miami": 15208392,
+    "Nashville SC": 1157175,
+    "Austin FC": 1054646,
+    "Charlotte FC": 1567571,
+    "St. Louis City SC": 1233716,
+    "San Diego FC": 1118941
+   }
+  },
+  {
+   "type": "club",
+   "title": "German club that has played in the Champions League group stage or league phase",
+   "rule": "Since the Champions League began in 1992/93, up to and including the 2026/27 league phase. Losing in the qualifying or play-off rounds doesn't count.",
+   "a": {
+    "Bayern Munich": 15277923,
+    "Borussia Dortmund": 9390545,
+    "Bayer Leverkusen": 7247889,
+    "Schalke": 3153564,
+    "Werder Bremen": 1748167,
+    "VfB Stuttgart": 2325014,
+    "Hamburger SV": 2397346,
+    "VfL Wolfsburg": 1972346,
+    "Hertha": 1688541,
+    "Kaiserslautern": 1201759,
+    "Hoffenheim": 1772957,
+    "Borussia Mönchengladbach": 2549369,
+    "RB Leipzig": 4949455,
+    "Eintracht Frankfurt": 3470367,
+    "Union Berlin": 2338079
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation of the referee of a World Cup final",
+   "rule": "The referee's nation at the time of the final, 1930 to 2026. For 1950 the decisive final-round match Uruguay v Brazil counts.",
+   "a": {
+    "Belgium": 5371419,
+    "Sweden": 1882651,
+    "France": 12481809,
+    "England": 15542162,
+    "Soviet Union": 751708,
+    "Switzerland": 3398547,
+    "East Germany": 391807,
+    "Italy": 7469126,
+    "Brazil": 14872978,
+    "Mexico": 6067598,
+    "Hungary": 2111318,
+    "Morocco": 6505302,
+    "Argentina": 17360569,
+    "Poland": 3101884,
+    "Slovenia": 1320874
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year the Premier League champions also played in the Champions League final",
+   "rule": "The same club won the Premier League and played in that season's Champions League final (won or lost). The year is that of the final, e.g. 1999 for 1998/99. Up to 2026.",
+   "a": {
+    "1999": 343996,
+    "2008": 1163945,
+    "2009": 1067326,
+    "2011": 999454,
+    "2021": 5000000,
+    "2023": 30000000,
+    "2026": 76957637
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a former world champion failed to qualify for the World Cup",
+   "rule": "A nation that had already won the World Cup before that edition did not qualify for it (choosing not to enter doesn't count). 1930 to 2026.",
+   "a": {
+    "1958": 2849094,
+    "1974": 3116479,
+    "1978": 472756,
+    "1982": 4160912,
+    "1994": 912668,
+    "1998": 20000000,
+    "2006": 9787648,
+    "2018": 30000000,
+    "2022": 64220006,
+    "2026": 76957637
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Stadium that has hosted both a World Cup final and a European Cup or Champions League final",
+   "rule": "Men's World Cup final (1950: the decisive match) and a European Cup or Champions League final, in any order, up to 2026. Old and new Wembley count as one answer.",
+   "a": {
+    "Wembley": 5983029,
+    "Olympiastadion (Berlin)": 1737856,
+    "Stade de France": 2414542,
+    "Santiago Bernabéu": 2684642,
+    "Olympiastadion (Munich)": 603914,
+    "Stadio Olimpico": 1149444,
+    "Wankdorf": 119967
+   }
+  }
  ]
 }
