@@ -6631,5 +6631,194 @@
     "Wankdorf": 119967
    }
   }
+ ],
+ "2026-12-28": [
+  {
+   "type": "player",
+   "title": "Player who played for both Arsenal and Manchester City",
+   "rule": "Any first-team or loan spell at each club counts, in any era.",
+   "a": {
+    "Andy Cole": 2645272,
+    "Bacary Sagna": 715250,
+    "Billy Blyth": 3793,
+    "Brian Kidd": 527358,
+    "Charlie Williams": 11978,
+    "Clive Allen": 373508,
+    "Dave Bacuzzi": 10851,
+    "Dave Halliday": 52285,
+    "David Rocastle": 718266,
+    "David Seaman": 1685691,
+    "Denis Suárez": 489440,
+    "Denzeil Boadu": 9582,
+    "Eddie McGoldrick": 75436,
+    "Emmanuel Adebayor": 2425358,
+    "Frank Dyer": 1340,
+    "Gabriel Jesus": 4857686,
+    "Gaël Clichy": 756319,
+    "Ian Poveda": 448552,
+    "Jack Angus": 1713,
+    "James Blair": 2391,
+    "James Buchan": 2644,
+    "Joe Clare": 1000,
+    "John Ryan": 13285,
+    "Kolo Touré": 1666817,
+    "Neil Heaney": 19404,
+    "Niall Quinn": 531600,
+    "Nicolas Anelka": 3399992,
+    "Oleksandr Zinchenko": 2701221,
+    "Omar Rekik": 264563,
+    "Pablo Marí": 692936,
+    "Patrick Vieira": 4098317,
+    "Paul Dickov": 385267,
+    "Raheem Sterling": 8727012,
+    "Richard Wright": 254186,
+    "Samir Nasri": 1652776,
+    "Stuart Taylor": 131276,
+    "Sylvinho": 835276,
+    "Tommy Caton": 76018,
+    "Tommy Farrell": 1000,
+    "Tommy Hynds": 2203
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won the Champions League with two or more different clubs",
+   "rule": "Champions League era only (1992/93 to 2025/26). Being in the winning squad counts, even without playing in the final.",
+   "a": {
+    "Toni Kroos": 6460399,
+    "Cristiano Ronaldo": 85085416,
+    "Clarence Seedorf": 2960271,
+    "Gerard Piqué": 10812482,
+    "Mateo Kovačić": 3145127,
+    "David Alaba": 3189588,
+    "Fernando Redondo": 802767,
+    "Samuel Eto'o": 4786103,
+    "Achraf Hakimi": 7552361,
+    "Lucas Hernandez": 2838452,
+    "Marcel Desailly": 1223525,
+    "Didier Deschamps": 3938682,
+    "Paulo Sousa": 621308,
+    "Christian Panucci": 406961,
+    "Deco": 1766019,
+    "Edwin van der Sar": 2602648,
+    "Owen Hargreaves": 1984072,
+    "Thiago Motta": 2031462,
+    "José Bosingwa": 351242,
+    "Paulo Ferreira": 360404,
+    "Xabi Alonso": 8961736,
+    "Daniel Sturridge": 3177229,
+    "Xherdan Shaqiri": 3811106,
+    "Thiago Alcântara": 4208041,
+    "Scott Carson": 2564583,
+    "Antonio Rüdiger": 4751291,
+    "Kepa Arrizabalaga": 3300792
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that finished runner-up in the Premier League",
+   "rule": "Second place in any Premier League season from 1992/93 to 2025/26.",
+   "a": {
+    "Aston Villa": 10900775,
+    "Blackburn Rovers": 4434968,
+    "Manchester United": 34479376,
+    "Newcastle United": 11435012,
+    "Arsenal": 24736609,
+    "Liverpool": 26449840,
+    "Chelsea": 26566270,
+    "Manchester City": 26274079,
+    "Tottenham": 17865772
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that signed up to the European Super League in April 2021",
+   "rule": "The 12 founding clubs announced on 18 April 2021, even if they withdrew days later.",
+   "a": {
+    "Arsenal": 24736609,
+    "Chelsea": 26566270,
+    "Liverpool": 26449840,
+    "Manchester City": 26274079,
+    "Manchester United": 34479376,
+    "Tottenham": 17865772,
+    "Milan": 6743685,
+    "Inter": 11623850,
+    "Juventus": 6054007,
+    "Atlético Madrid": 8180077,
+    "Barcelona": 26356375,
+    "Real Madrid": 28891662
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that faced Germany or West Germany in a World Cup or Euro final",
+   "rule": "Men's World Cup and European Championship (Euro) finals only, won or lost by Germany.",
+   "a": {
+    "Hungary": 2111318,
+    "England": 15542162,
+    "Netherlands": 7393955,
+    "Italy": 7469126,
+    "Argentina": 17360569,
+    "Brazil": 14872978,
+    "Soviet Union": 751708,
+    "Czechoslovakia": 1254588,
+    "Belgium": 5371419,
+    "Denmark": 2979464,
+    "Czech Republic": 2052124,
+    "Spain": 11605926
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Manager of an English club in a European Cup or Champions League final",
+   "rule": "Head coach on the bench in the final, won or lost, from 1968 to 2026.",
+   "a": {
+    "Matt Busby": 1445705,
+    "Jimmy Armfield": 216932,
+    "Bob Paisley": 1052024,
+    "Brian Clough": 3346772,
+    "Tony Barton": 101857,
+    "Joe Fagan": 375300,
+    "Alex Ferguson": 8494944,
+    "Rafael Benítez": 3194607,
+    "Arsène Wenger": 3894448,
+    "Avram Grant": 720945,
+    "Roberto Di Matteo": 1199099,
+    "Jürgen Klopp": 10557532,
+    "Mauricio Pochettino": 7169439,
+    "Pep Guardiola": 15948138,
+    "Thomas Tuchel": 8328448,
+    "Mikel Arteta": 9575290
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Head coach of a 2025/26 Champions League quarter-finalist",
+   "rule": "The coach in charge of each of the eight clubs at the April 2026 quarter-finals.",
+   "a": {
+    "Luis Enrique": 6657904,
+    "Arne Slot": 5615971,
+    "Álvaro Arbeloa": 2251774,
+    "Vincent Kompany": 4850580,
+    "Hansi Flick": 4826608,
+    "Diego Simeone": 4863084,
+    "Rui Borges": 81156,
+    "Mikel Arteta": 9575290
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation with two or more different European Cup or Champions League winners",
+   "rule": "Counts nations whose clubs have won the European Cup or Champions League with at least two different clubs (1956–2026).",
+   "a": {
+    "England": 15542162,
+    "Spain": 11605926,
+    "Italy": 7469126,
+    "Germany": 10049029,
+    "Netherlands": 7393955,
+    "Portugal": 10316924,
+    "France": 12481809
+   }
+  }
  ]
 }
