@@ -6820,5 +6820,175 @@
     "France": 12481809
    }
   }
+ ],
+ "2026-12-29": [
+  {
+   "type": "player",
+   "title": "Player who played for both Real Madrid and Atlético Madrid",
+   "rule": "Official first-team matches for both clubs, with his move between them (direct or via other clubs, either direction) in 1985 or later. Youth and B teams don't count.",
+   "a": {
+    "Hugo Sánchez": 1494943,
+    "Paco Llorente": 86093,
+    "Joaquín Parra": 1989,
+    "Bernd Schuster": 528491,
+    "Sebastián Losada": 16720,
+    "Jorge Alberto Rajado": 1000,
+    "Miquel Soler": 38706,
+    "Juan Esnáider": 93482,
+    "Pedro Jaro": 4546,
+    "Santiago Solari": 759313,
+    "José García Calvo": 9143,
+    "Rodrigo Fabri": 11394,
+    "Pablo García": 114618,
+    "José Manuel Jurado": 66881,
+    "José Antonio Reyes": 1696455,
+    "Juanfran": 312105,
+    "Antonio Adán": 293416,
+    "Thibaut Courtois": 6178648,
+    "Álvaro Morata": 5194222,
+    "Marcos Llorente": 1361200,
+    "Sergio Reguilón": 1800957
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored 15 or more league goals in 2025/26",
+   "rule": "League goals only, in one of the top five leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) in the 2025/26 season. Cups and European matches don't count.",
+   "a": {
+    "Erling Haaland": 38315469,
+    "Igor Thiago": 1535432,
+    "Antoine Semenyo": 3653145,
+    "Ollie Watkins": 4273268,
+    "Morgan Gibbs-White": 2386088,
+    "João Pedro": 3395849,
+    "Kylian Mbappé": 39627548,
+    "Vedat Muriqi": 779172,
+    "Ante Budimir": 555402,
+    "Ferran Torres": 5631210,
+    "Vinícius Júnior": 10499485,
+    "Lamine Yamal": 27181955,
+    "Mikel Oyarzabal": 2604003,
+    "Lautaro Martínez": 4614901,
+    "Harry Kane": 24273104,
+    "Deniz Undav": 2616981,
+    "Serhou Guirassy": 1852567,
+    "Patrik Schick": 1500523,
+    "Luis Díaz": 3304608,
+    "Michael Olise": 9423962,
+    "Esteban Lepaul": 219521,
+    "Mason Greenwood": 8851391,
+    "Joaquín Panichelli": 231263
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club from the former East Germany that has played in the Bundesliga",
+   "rule": "Clubs based in the territory of the former GDR (East Germany, incl. East Berlin) with at least one Bundesliga season since reunification. Hertha BSC (West Berlin) doesn't count.",
+   "a": {
+    "Hansa Rostock": 491251,
+    "Dynamo Dresden": 732531,
+    "VfB Leipzig": 371024,
+    "Energie Cottbus": 354782,
+    "RB Leipzig": 4949455,
+    "Union Berlin": 2338079
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club promoted to a top-five league for 2026/27",
+   "rule": "Promoted into the Premier League, La Liga, Serie A, Bundesliga or Ligue 1 for the 2026/27 season, including via play-offs.",
+   "a": {
+    "Coventry City": 4032317,
+    "Ipswich Town": 4679184,
+    "Hull City": 3271151,
+    "Racing Santander": 995975,
+    "Deportivo La Coruña": 2132592,
+    "Málaga": 1371326,
+    "Venezia": 899961,
+    "Frosinone": 836443,
+    "Monza": 801868,
+    "Schalke": 3153564,
+    "SV Elversberg": 638250,
+    "SC Paderborn": 441509,
+    "Troyes": 973457,
+    "Le Mans": 300758
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that has never won a match at the men's World Cup",
+   "rule": "Must have played at the finals at least once (1930–2026). Penalty shoot-outs count as draws. Former names count with today's nation (Dutch East Indies = Indonesia; Zaire = DR Congo, who won a match in 2026).",
+   "a": {
+    "New Zealand": 1244939,
+    "Cape Verde": 3164621,
+    "Honduras": 1248561,
+    "Angola": 648908,
+    "Israel": 1625157,
+    "Iceland": 1312151,
+    "Kuwait": 1248561,
+    "Trinidad and Tobago": 741507,
+    "Curaçao": 2585243,
+    "Qatar": 3350777,
+    "Bolivia": 1084757,
+    "Jordan": 1488181,
+    "Togo": 481723,
+    "Indonesia": 4502979,
+    "United Arab Emirates": 1117387,
+    "Uzbekistan": 1958886,
+    "China": 1866946,
+    "Panama": 1248561,
+    "Iraq": 2011964,
+    "Haiti": 1260734,
+    "El Salvador": 830951
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that has played at the Women's World Cup but never at the men's",
+   "rule": "Played at a Women's World Cup finals (1991–2023) and has never appeared at a men's World Cup finals (up to 2026). Qualifiers don't count.",
+   "a": {
+    "Equatorial Guinea": 567785,
+    "Philippines": 1687733,
+    "Thailand": 2052088,
+    "Chinese Taipei": 552751,
+    "Vietnam": 1682754,
+    "Zambia": 847493
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year of a men's World Cup hosted by a nation that had hosted it before",
+   "rule": "Any host or co-host that had already hosted an earlier edition, up to 2026. Germany 2006 counts (West Germany hosted in 1974).",
+   "a": {
+    "1986": 294578,
+    "1990": 5426250,
+    "1998": 20000000,
+    "2006": 9787648,
+    "2014": 13379989,
+    "2026": 76957637
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "European football stadium with a retractable roof",
+   "rule": "Stadiums in UEFA countries (incl. Russia and Kazakhstan) whose roof can close over the pitch and that host football matches. Fixed domes don't count. Other names: Gazprom Arena (Krestovsky), Decathlon Arena (Pierre-Mauroy), Strawberry Arena (Friends Arena), 3Arena (Tele2 Arena), Kazimierz Górski National Stadium (Stadion Narodowy).",
+   "a": {
+    "Santiago Bernabéu": 2684642,
+    "Principality Stadium": 1203741,
+    "Krestovsky Stadium": 356320,
+    "Stadion Narodowy": 413970,
+    "Johan Cruyff Arena": 866891,
+    "Arena Națională": 362265,
+    "Veltins-Arena": 650656,
+    "Merkur Spiel-Arena Düsseldorf": 470885,
+    "Deutsche Bank Park Frankfurt": 844687,
+    "Friends Arena": 653132,
+    "Stade Pierre-Mauroy": 538042,
+    "Parken Stadium": 435845,
+    "Astana Arena": 154413,
+    "Tele2 Arena": 131470,
+    "GelreDome": 213864
+   }
+  }
  ]
 }
