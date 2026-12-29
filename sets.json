@@ -6990,5 +6990,158 @@
     "GelreDome": 213864
    }
   }
+ ],
+ "2026-12-30": [
+  {
+   "type": "player",
+   "title": "Player who played for both Chelsea and Liverpool",
+   "rule": "Senior competitive first-team appearances for both clubs, in any order and any era; loan spells count. Youth, reserve or academy teams don't count.",
+   "a": {
+    "Fernando Torres": 4986814,
+    "Mohamed Salah": 16953722,
+    "Raheem Sterling": 8727012,
+    "Daniel Sturridge": 3177229,
+    "Joe Cole": 2256186,
+    "Glen Johnson": 571439,
+    "Jordan Henderson": 5487208,
+    "Nicolas Anelka": 3399992,
+    "Yossi Benayoun": 918878,
+    "Raul Meireles": 611003,
+    "Victor Moses": 1451423,
+    "Dominic Solanke": 3188188,
+    "Fabio Borini": 880059,
+    "Boudewijn Zenden": 397815,
+    "Joey Jones": 370396,
+    "David Speedie": 184235,
+    "Nigel Spackman": 127641,
+    "Tony Hateley": 91044,
+    "Alf Hanson": 4766
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who scored 12 or more goals in a single European Cup or Champions League season",
+   "rule": "At least 12 goals in one season of the European Cup (1955–1992) or Champions League (1992/93–2025/26), as listed in UEFA's records. Each player counts once, however many such seasons he had.",
+   "a": {
+    "Cristiano Ronaldo": 85085416,
+    "Robert Lewandowski": 15147457,
+    "Karim Benzema": 13228782,
+    "Kylian Mbappé": 39627548,
+    "Lionel Messi": 72708936,
+    "Harry Kane": 24273104,
+    "José Altafini": 329018,
+    "Serhou Guirassy": 1852567,
+    "Raphinha": 5951987,
+    "Ferenc Puskás": 3014393,
+    "Gerd Müller": 2523994,
+    "Ruud van Nistelrooy": 5652884,
+    "Mario Gómez": 1124420,
+    "Erling Haaland": 38315469
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that knocked the reigning world champions out of a World Cup",
+   "rule": "Beat the defending champions in a knockout match (round of 16 up to the final; penalty shoot-outs count) at a men's World Cup, 1930–2026. Group stages and second-round groups don't count. West Germany counts separately from Germany.",
+   "a": {
+    "Hungary": 2111318,
+    "Sweden": 1882651,
+    "West Germany": 10049029,
+    "France": 12481809,
+    "Bulgaria": 1254588,
+    "Argentina": 17360569,
+    "Spain": 11605926
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that won all six of its Champions League group matches",
+   "rule": "Six wins out of six in a Champions League group stage, 1992/93 to 2023/24 (when groups had six matches). The 36-team league phase used since 2024/25 doesn't count.",
+   "a": {
+    "Milan": 6743685,
+    "PSG": 13431001,
+    "Spartak Moscow": 1450600,
+    "Barcelona": 26356375,
+    "Real Madrid": 28891662,
+    "Bayern Munich": 15277923,
+    "Liverpool": 26449840,
+    "Ajax": 6981366,
+    "Manchester City": 26274079
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that has won both the European Cup or Champions League and the UEFA Cup or Europa League",
+   "rule": "At least one title in each competition, up to 2025/26. The Inter-Cities Fairs Cup, the Cup Winners' Cup and the Conference League don't count.",
+   "a": {
+    "Real Madrid": 28891662,
+    "Liverpool": 26449840,
+    "Bayern Munich": 15277923,
+    "Juventus": 6054007,
+    "Inter": 11623850,
+    "Ajax": 6981366,
+    "Chelsea": 26566270,
+    "Manchester United": 34479376,
+    "Porto": 4302880,
+    "PSV": 4762883,
+    "Feyenoord": 4098038,
+    "Aston Villa": 10900775
+   }
+  },
+  {
+   "type": "club",
+   "title": "Former English champion that has played in the third tier since 2000",
+   "rule": "Has won the English top-flight title (old First Division or Premier League) and spent at least one season in the third tier (Second Division / League One) or lower from 2000/01 to 2026/27.",
+   "a": {
+    "Leeds United": 7751328,
+    "Nottingham Forest": 9981734,
+    "Sheffield Wednesday": 4248392,
+    "Ipswich Town": 4679184,
+    "Portsmouth": 2507358,
+    "Sunderland": 6185011,
+    "Huddersfield Town": 2031095,
+    "Sheffield United": 3796867,
+    "Wolves": 6601430,
+    "Leicester City": 8677352,
+    "Derby County": 3384782,
+    "Preston North End": 2505846,
+    "Blackburn Rovers": 4434968
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Head coach at the 2026 World Cup who has managed a Premier League club",
+   "rule": "In charge of a nation at the 2026 World Cup and has been manager (interim spells included) of a club in at least one Premier League match, before or since.",
+   "a": {
+    "Thomas Tuchel": 8328448,
+    "Carlo Ancelotti": 12622773,
+    "Mauricio Pochettino": 7169439,
+    "Ronald Koeman": 2625686,
+    "Roberto Martínez": 3251575,
+    "Graham Potter": 4874232,
+    "Marcelo Bielsa": 2639429,
+    "Ralf Rangnick": 5382729,
+    "Julen Lopetegui": 2518766,
+    "Jesse Marsch": 3547131,
+    "Steve Clarke": 1012368,
+    "Dick Advocaat": 1175887
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a nation won the Euro before it had ever won the World Cup",
+   "rule": "The European Championship (Euro) winner had never won a men's World Cup at that point, 1960–2024. Spain 2008 counts: their first World Cup title came in 2010.",
+   "a": {
+    "1960": 248396,
+    "1964": 494625,
+    "1976": 111184,
+    "1984": 828880,
+    "1988": 163100,
+    "1992": 324342,
+    "2004": 818927,
+    "2008": 1163945,
+    "2016": 1174651
+   }
+  }
  ]
 }
