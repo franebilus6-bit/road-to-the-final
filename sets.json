@@ -7143,5 +7143,168 @@
     "2016": 1174651
    }
   }
+ ],
+ "2026-12-31": [
+  {
+   "type": "player",
+   "title": "Player who played for both Tottenham Hotspur and Real Madrid",
+   "rule": "Senior first-team spells at both clubs, in any order; loans count. Youth or academy spells and Real Madrid Castilla only do not count.",
+   "a": {
+    "Gareth Bale": 10100146,
+    "Luka Modrić": 12440344,
+    "Rafael van der Vaart": 1318290,
+    "Sergio Reguilón": 1800957,
+    "Emmanuel Adebayor": 2425358,
+    "Jonathan Woodgate": 1121248,
+    "Roberto Soldado": 480539,
+    "John Metgod": 64916,
+    "César Sánchez": 142741
+   }
+  },
+  {
+   "type": "player",
+   "title": "Player who won the World Cup and also played for Arsenal",
+   "rule": "Member of a men's World Cup-winning squad (1930–2026), and had a senior spell at Arsenal at any point in his career, before or after.",
+   "a": {
+    "Thierry Henry": 12773832,
+    "Patrick Vieira": 4098317,
+    "Robert Pires": 1262905,
+    "Emmanuel Petit": 1172009,
+    "Gilberto Silva": 778648,
+    "Cesc Fàbregas": 5528991,
+    "Mesut Özil": 6350103,
+    "Per Mertesacker": 866341,
+    "Lukas Podolski": 2452495,
+    "Shkodran Mustafi": 781932,
+    "Olivier Giroud": 7944430,
+    "Emiliano Martínez": 7981253,
+    "David Raya": 3639784,
+    "Martín Zubimendi": 2100466,
+    "Mikel Merino": 3176642,
+    "Alan Ball": 723076,
+    "George Eastham": 215115
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that has been national champion 10 or more times in England, Spain, Italy, Germany or France",
+   "rule": "Top-flight national titles in Europe's Big Five countries, counting all eras (before the Premier League, Serie A, Bundesliga etc. too), as listed on Wikipedia, up to 2025/26.",
+   "a": {
+    "Juventus": 6054007,
+    "Real Madrid": 28891662,
+    "Bayern Munich": 15277923,
+    "Barcelona": 26356375,
+    "Inter": 11623850,
+    "Milan": 6743685,
+    "Liverpool": 26449840,
+    "Manchester United": 34479376,
+    "Arsenal": 24736609,
+    "PSG": 13431001,
+    "Manchester City": 26274079,
+    "Atlético Madrid": 8180077,
+    "Saint-Étienne": 1788475,
+    "Marseille": 4795797
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that has spent only one or two seasons in the Premier League",
+   "rule": "Completed Premier League seasons from 1992/93 to 2025/26; total of one or two seasons, consecutive or not.",
+   "a": {
+    "Swindon Town": 1371759,
+    "Barnsley": 1578990,
+    "Blackpool": 1736726,
+    "Luton Town": 4823346,
+    "Oldham Athletic": 1530032,
+    "Bradford City": 1612338,
+    "Huddersfield Town": 2031095,
+    "Cardiff City": 2358787
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played at a European Championship final tournament when it had only four teams (1960–1976)",
+   "rule": "The four-team finals of 1960, 1964, 1968, 1972 and 1976 (qualifying does not count). Former nations count under their name at the time.",
+   "a": {
+    "Soviet Union": 751708,
+    "Yugoslavia": 919970,
+    "Czechoslovakia": 1254588,
+    "France": 12481809,
+    "Spain": 11605926,
+    "Hungary": 2111318,
+    "Denmark": 2979464,
+    "Italy": 7469126,
+    "England": 15542162,
+    "West Germany": 10049029,
+    "Belgium": 5371419,
+    "Netherlands": 7393955
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation that played in the men's football tournament at the Paris 2024 Olympics",
+   "rule": "The 16 teams at the 2024 Summer Olympics men's tournament (an under-23 competition).",
+   "a": {
+    "France": 12481809,
+    "Spain": 11605926,
+    "Morocco": 6505302,
+    "Egypt": 3514597,
+    "Argentina": 17360569,
+    "Paraguay": 1812424,
+    "Japan": 5706153,
+    "Ukraine": 1881391,
+    "Iraq": 2011964,
+    "Israel": 1625157,
+    "Mali": 910169,
+    "New Zealand": 1244939,
+    "Guinea": 776946,
+    "Uzbekistan": 1958886,
+    "Dominican Republic": 502761,
+    "USA": 9000408
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a German club played in a European Cup or Champions League final",
+   "rule": "Year the final was played (1956–2026). Finals merely hosted in Germany do not count.",
+   "a": {
+    "1960": 163351,
+    "1974": 138768,
+    "1975": 212346,
+    "1976": 111184,
+    "1977": 186169,
+    "1980": 229092,
+    "1982": 368826,
+    "1983": 186962,
+    "1987": 185380,
+    "1997": 454564,
+    "1999": 1189900,
+    "2001": 474247,
+    "2002": 624193,
+    "2010": 1043444,
+    "2012": 1138831,
+    "2013": 1025942,
+    "2020": 1166958,
+    "2024": 2447699
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Stadium with 'Park' in its name that has hosted Premier League football",
+   "rule": "Grounds used as a club's home in the Premier League from 1992/93 to now, former grounds included. West Ham's Boleyn Ground (Upton Park) does not count: its official name has no 'Park'.",
+   "a": {
+    "Villa Park": 1058778,
+    "Goodison Park": 1310724,
+    "St James' Park": 1099650,
+    "Selhurst Park": 985365,
+    "Ewood Park": 356505,
+    "Fratton Park": 300884,
+    "Pride Park": 347394,
+    "Ayresome Park": 152827,
+    "Roker Park": 186364,
+    "Burnden Park": 111844,
+    "Boundary Park": 210971
+   }
+  }
  ]
 }
