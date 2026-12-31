@@ -7306,5 +7306,162 @@
     "Boundary Park": 210971
    }
   }
+ ],
+ "2027-01-01": [
+  {
+   "type": "player",
+   "title": "Player who played for both Juventus and Manchester United",
+   "rule": "Senior first-team spells (loans count) at both clubs, up to December 2026.",
+   "a": {
+    "Cristiano Ronaldo": 85085416,
+    "Paul Pogba": 9139739,
+    "Zlatan Ibrahimović": 19909761,
+    "Ángel Di María": 7342604,
+    "Carlos Tevez": 3766712,
+    "Patrice Evra": 2371576,
+    "Edwin van der Sar": 2602648,
+    "Matthijs de Ligt": 3254413
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that took points off Arsenal in the 2025/26 Premier League",
+   "rule": "Beat or drew with Arsenal in a 2025/26 Premier League match, the season Arsenal won the title.",
+   "a": {
+    "Liverpool": 26449840,
+    "Manchester City": 26274079,
+    "Sunderland": 6185011,
+    "Chelsea": 26566270,
+    "Aston Villa": 10900775,
+    "Nottingham Forest": 9981734,
+    "Manchester United": 34479376,
+    "Brentford": 5594263,
+    "Wolves": 6601430,
+    "Bournemouth": 5689203
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation of a player who played in the 2026 Champions League final",
+   "rule": "PSG v Arsenal, 30 May 2026 (PSG won on penalties): starters and substitutes who came on, by the national team each player represents.",
+   "a": {
+    "France": 12481809,
+    "Portugal": 10316924,
+    "Brazil": 14872978,
+    "Spain": 11605926,
+    "England": 15542162,
+    "Morocco": 6505302,
+    "Ecuador": 2846818,
+    "Russia": 2001444,
+    "Georgia": 1830303,
+    "Norway": 4674027,
+    "Belgium": 5371419,
+    "Germany": 10049029,
+    "Ukraine": 1881391,
+    "Netherlands": 7393955,
+    "Sweden": 1882651
+   }
+  },
+  {
+   "type": "coach",
+   "title": "Liverpool manager since 1959",
+   "rule": "From Bill Shankly (appointed December 1959) to today. Caretakers Ronnie Moran (1991) and Phil Thompson (2001/02, while Gérard Houllier was ill) count; second spells count once.",
+   "a": {
+    "Bill Shankly": 1229265,
+    "Bob Paisley": 1052024,
+    "Joe Fagan": 375300,
+    "Kenny Dalglish": 3525013,
+    "Ronnie Moran": 132179,
+    "Graeme Souness": 2332942,
+    "Roy Evans": 258552,
+    "Gérard Houllier": 649273,
+    "Phil Thompson": 294752,
+    "Rafael Benítez": 3194607,
+    "Roy Hodgson": 3092047,
+    "Brendan Rodgers": 2736811,
+    "Jürgen Klopp": 10557532,
+    "Arne Slot": 5615971,
+    "Andoni Iraola": 3576132
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that played in the first European Cup (1955/56)",
+   "rule": "The 16 clubs in the 1955/56 European Cup, the first edition of today's Champions League. MTK Budapest played under the name Vörös Lobogó; Rapid Beč is Rapid Vienna.",
+   "a": {
+    "Real Madrid": 28891662,
+    "Reims": 1749716,
+    "Milan": 6743685,
+    "Hibernian": 2177347,
+    "Partizan": 1552287,
+    "Rapid Beč": 935529,
+    "MTK Budapest": 349994,
+    "Anderlecht": 233651,
+    "Sporting CP": 5203825,
+    "PSV": 4762883,
+    "Rot-Weiss Essen": 340161,
+    "Djurgården": 864018,
+    "AGF": 1096211,
+    "Servette": 831142,
+    "Saarbrücken": 410381,
+    "Gwardia Warsaw": 39530
+   }
+  },
+  {
+   "type": "player",
+   "title": "Real Madrid player who has also played in the Saudi Pro League",
+   "rule": "Played for Real Madrid's first team (Castilla alone doesn't count) and for a club in the Saudi Pro League, Saudi Arabia's top division, at any time up to December 2026.",
+   "a": {
+    "Cristiano Ronaldo": 85085416,
+    "Karim Benzema": 13228782,
+    "Fabinho": 2265296,
+    "Nacho": 2199213,
+    "Théo Hernandez": 2644806,
+    "José Manuel Jurado": 66881,
+    "Omar Mascarell": 117715,
+    "Fernando Pacheco": 58272,
+    "Álvaro Medrán": 164926,
+    "Javi Balboa": 36558,
+    "Dejan Petković": 191792,
+    "Rolando Zárate": 37686
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year a club other than Bayern Munich won the Bundesliga",
+   "rule": "Seasons 1990/91 to 2025/26; give the year the season ended (2023/24 = 2024).",
+   "a": {
+    "1991": 317792,
+    "1992": 324342,
+    "1993": 463029,
+    "1995": 415681,
+    "1996": 1984521,
+    "1998": 20000000,
+    "2002": 9880132,
+    "2004": 818927,
+    "2007": 360846,
+    "2009": 1067326,
+    "2011": 999454,
+    "2012": 20000000,
+    "2024": 12000000
+   }
+  },
+  {
+   "type": "stadium",
+   "title": "Stadium that has hosted both a Super Bowl and a men's World Cup match",
+   "rule": "Super Bowls up to LX (February 2026); World Cup matches at USA 1994 and the 2026 World Cup. A renamed stadium counts once.",
+   "a": {
+    "Rose Bowl": 2389501,
+    "Stanford Stadium": 354582,
+    "Pontiac Silverdome": 929983,
+    "MetLife Stadium": 4787971,
+    "SoFi Stadium Los Angeles": 6720691,
+    "Levi's Stadium San Francisco": 2064367,
+    "Mercedes-Benz Stadium Atlanta": 2348468,
+    "NRG Stadium Houston": 1603579,
+    "AT&T Stadium Dallas": 2997413,
+    "Hard Rock Stadium Miami": 2958403
+   }
+  }
  ]
 }
