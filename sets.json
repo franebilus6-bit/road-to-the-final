@@ -7463,5 +7463,170 @@
     "Hard Rock Stadium Miami": 2958403
    }
   }
+ ],
+ "2027-01-02": [
+  {
+   "type": "player",
+   "title": "Player who played for both Celtic and Rangers since 1919",
+   "rule": "Senior first-team players for both Glasgow clubs (the Old Firm) from 1919 onwards. Wartime guests and youth-only spells don't count.",
+   "a": {
+    "Tully Craig": 5642,
+    "Alfie Conn": 80401,
+    "Mo Johnston": 394800,
+    "Kenny Miller": 583771,
+    "Steven Pressley": 416069,
+    "Mark Brown": 29167
+   }
+  },
+  {
+   "type": "player",
+   "title": "Footballer or manager who was knighted (became 'Sir')",
+   "rule": "Former players and managers who received a British knighthood (Knight Bachelor), up to 2026. Club chairmen and FA officials don't count, nor do honorary knighthoods (e.g. Pelé).",
+   "a": {
+    "Stanley Matthews": 1403881,
+    "Alf Ramsey": 570580,
+    "Matt Busby": 1445705,
+    "Walter Winterbottom": 165151,
+    "Bobby Charlton": 4758363,
+    "Tom Finney": 301348,
+    "Geoff Hurst": 1867090,
+    "Alex Ferguson": 8494944,
+    "Bobby Robson": 1843837,
+    "Trevor Brooking": 398103,
+    "Kenny Dalglish": 3525013,
+    "Gareth Southgate": 4885020,
+    "David Beckham": 27903808
+   }
+  },
+  {
+   "type": "player",
+   "title": "World Soccer magazine's World Player of the Year",
+   "rule": "Men's World Player of the Year award of the British magazine World Soccer, every winner 1982–2026.",
+   "a": {
+    "Lionel Messi": 72708936,
+    "Cristiano Ronaldo": 85085416,
+    "Ronaldo (Brazil)": 17117979,
+    "Michel Platini": 2470590,
+    "Ruud Gullit": 3408209,
+    "Marco van Basten": 3242591,
+    "Ronaldinho": 12756554,
+    "Robert Lewandowski": 15147457,
+    "Paolo Rossi": 1222873,
+    "Zico": 1716577,
+    "Diego Maradona": 16528048,
+    "Lothar Matthäus": 2368901,
+    "Jean-Pierre Papin": 1104347,
+    "Roberto Baggio": 3924036,
+    "Paolo Maldini": 5271610,
+    "Gianluca Vialli": 2207090,
+    "Zinédine Zidane": 13868893,
+    "Rivaldo": 3386423,
+    "Luís Figo": 4295477,
+    "Michael Owen": 7327750,
+    "Pavel Nedvěd": 1696253,
+    "Fabio Cannavaro": 2998119,
+    "Kaká": 6721887,
+    "Xavi": 6500000,
+    "Luka Modrić": 12440344,
+    "Erling Haaland": 38315469,
+    "Rodri": 28000000,
+    "Ousmane Dembélé": 8695560,
+    "Harry Kane": 24273104
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club from an island that has played in a top-five league",
+   "rule": "Clubs based on an island that have played at least one top-flight season in Spain, Italy, France, Germany or England. Great Britain doesn't count as an island here.",
+   "a": {
+    "Mallorca": 1741755,
+    "Las Palmas": 1558161,
+    "Tenerife": 831247,
+    "Cagliari": 1457853,
+    "Palermo": 823642,
+    "Catania": 203849,
+    "Messina": 99373,
+    "AC Ajaccio": 689223,
+    "Gazélec Ajaccio": 152186,
+    "Bastia": 569043
+   }
+  },
+  {
+   "type": "club",
+   "title": "Club that played in a European final that had to be replayed",
+   "rule": "Finals of UEFA club competitions (European Cup, Cup Winners' Cup) that ended level and were replayed, from the era before penalty shoot-outs. Both winners and losers count.",
+   "a": {
+    "Atlético Madrid": 8180077,
+    "Fiorentina": 3840111,
+    "Sporting CP": 5203825,
+    "MTK Budapest": 349994,
+    "Chelsea": 26566270,
+    "Real Madrid": 28891662,
+    "Bayern Munich": 15277923
+   }
+  },
+  {
+   "type": "year",
+   "title": "Year Real Madrid and Barcelona met in a Copa del Rey final",
+   "rule": "El Clásico in the final of the Spanish cup, including its older names (Copa del Presidente de la República, Copa del Generalísimo). Up to 2026.",
+   "a": {
+    "1936": 4076,
+    "1968": 290964,
+    "1974": 3116479,
+    "1983": 186962,
+    "1990": 5426250,
+    "2011": 999454,
+    "2014": 13379989,
+    "2025": 529238
+   }
+  },
+  {
+   "type": "country",
+   "title": "FIFA member that is not a UN member state",
+   "rule": "Current FIFA members (211) whose territory is not one of the 193 United Nations member states. England, Scotland, Wales and Northern Ireland count separately; observer states are not members.",
+   "a": {
+    "England": 15542162,
+    "Scotland": 3590898,
+    "Wales": 3148956,
+    "Northern Ireland": 1579099,
+    "Faroe Islands": 686804,
+    "Gibraltar": 868268,
+    "Kosovo": 1032909,
+    "Palestine": 1376985,
+    "Chinese Taipei": 552751,
+    "Hong Kong": 977947,
+    "Macau": 237794,
+    "Aruba": 284704,
+    "Curaçao": 2585243,
+    "Bermuda": 283716,
+    "Cayman Islands": 164192,
+    "British Virgin Islands": 205587,
+    "US Virgin Islands": 173981,
+    "Puerto Rico": 461437,
+    "Guam": 420864,
+    "American Samoa": 682444,
+    "Cook Islands": 176079,
+    "New Caledonia": 494663,
+    "Tahiti": 293850,
+    "Anguilla": 231620,
+    "Montserrat": 490207,
+    "Turks and Caicos Islands": 168692
+   }
+  },
+  {
+   "type": "country",
+   "title": "Nation whose association founded FIFA in 1904",
+   "rule": "The eight national associations that founded FIFA on 21 May 1904 in Paris (Germany joined by telegram the same day).",
+   "a": {
+    "France": 12481809,
+    "Belgium": 5371419,
+    "Denmark": 2979464,
+    "Netherlands": 7393955,
+    "Spain": 11605926,
+    "Sweden": 1882651,
+    "Switzerland": 3398547,
+    "Germany": 10049029
+   }
+  }
  ]
 }
